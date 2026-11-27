@@ -22964,7 +22964,7 @@
     "Location": "ITC Depok",
     "Comment": "Insert to J-Event List : 20260517 20:55:14\n",
     "Online/Offline": "Offline",
-    "status": "Pending",
+    "status": "Postponed",
     "attended": "No",
     "_id": "depok_otaku_festival_2026",
     "location_address": "Jl. Margonda, Depok, Kec. Pancoran Mas, Kota Depok, Jawa Barat 16431",
@@ -39529,6 +39529,92 @@
             "price": 0,
             "note": "HTM FREE / Gratis"
           }
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20260822",
+    "Start Time": "12:00",
+    "End Date": "20260822",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "KOPJAM VOL. 8 - SPESIAL ALBUM REAL",
+    "Location": "Banko Music Store, Bandung",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "kopjam_vol_8_spesial_album_real_2026_banko_music_store_bandung",
+    "location_address": "Jl. Indah II No.11, Padasuka, Kec. Cimenyan, Kabupaten Bandung, Jawa Barat 40911",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.893049926222114, 107.65455166486673",
+    "location_gmaps": "https://maps.app.goo.gl/GEXeKCcSyc9v6imB8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/larcenciel_bandung/p/Db5_c-BEh5Z/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "L'Arc~Jam Bandung (@larcenciel_bandung)"
+      ],
+      "venue_partner": "Banko Music Store",
+      "edition": "Vol. 8",
+      "theme": "Spesial Album REAL + Encore (L'Arc~en~Ciel)",
+      "ticket_info": {
+        "htm": "Rp 25.000",
+        "registration_method": "QR Code pada Slide 3"
+      },
+      "setlist": {
+        "album_real": [
+          "get out from the shell -asian version-",
+          "THE NEPENTHES",
+          "NEO UNIVERSE",
+          "bravery",
+          "LOVE FLIES",
+          "finale",
+          "STAY AWAY",
+          "ROUTE 666",
+          "TIME SLIP",
+          "a silent letter",
+          "ALL YEAR AROUND FALLING IN LOVE"
+        ],
+        "encore": [
+          "Blame",
+          "Lies and Truth",
+          "Natsu no Yuutsu",
+          "Singing in the Rain",
+          "Shutting from the Sky",
+          "Ibara no Namida",
+          "Cradle",
+          "Honey",
+          "Forbidden Lover",
+          "Shinjitsu to Gensou to"
+        ]
+      },
+      "events": [
+        "Community Jamming Session (L'Arc~en~Ciel - Album REAL & Encore)",
+        "Cielers Community Gathering"
+      ],
+      "social_media": {
+        "instagram": [
+          "@larcenciel_bandung"
+        ],
+        "hashtags": [
+          "#larcenciel",
+          "#real",
+          "#kopjam",
+          "#ラルク",
+          "#bandung"
         ]
       }
     }
@@ -56195,7 +56281,7 @@
     "Location": "Universitas Budi Luhur",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Ongoing",
+    "status": "Finished",
     "attended": "No",
     "_id": "budi_luhur_console_league_2026_universitas_budi_luhur",
     "location_address": "Jl. Ciledug Raya, RT.10/RW.2, Petukangan Utara, Kec. Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12260",
@@ -56264,7 +56350,7 @@
     "Location": "Tangcity Mall",
     "Comment": "Insert to J-Event List : 20260605 17:44:37\n",
     "Online/Offline": "Offline",
-    "status": "Ongoing",
+    "status": "Finished",
     "attended": "",
     "_id": "igex_2026_tangerang",
     "location_address": "Jl. Jenderal Sudirman No.1, Cikokol, Kec. Tangerang, Kota Tangerang, Banten 15117",
@@ -56300,7 +56386,7 @@
     "Location": "CGV BG Junction",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Ongoing",
+    "status": "Finished",
     "attended": "No",
     "_id": "japanese_film_festival_2026_surabaya",
     "location_address": "BG Junction Mall, Jl. Bubutan No.1 - 7, Bubutan, Kec. Bubutan, Surabaya, Jawa Timur 60174",
@@ -56342,7 +56428,7 @@
     "Location": "Malang City Point",
     "Comment": "Insert to J-Event List : 20261017 20:47:57\n",
     "Online/Offline": "Offline",
-    "status": "Ongoing",
+    "status": "Finished",
     "attended": "No",
     "_id": "oni_fest_2026_malang_city_point",
     "location_address": "Jl. Terusan Dieng No.32, Pisang Candi, Kec. Sukun, Kota Malang, Jawa Timur 65115",
@@ -56411,7 +56497,7 @@
     "Location": "Atrium The Park Mall Kendari",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "j_park_matsuri_vol_4_2026_the_park_mall_kendari",
     "location_address": "The Park Mall, Jl. Brigjen M. Yoenoes Lantai 1 Unit 1-0030, Bende, Kec. Kadia, Kota Kendari, Sulawesi Tenggara 93118",
@@ -56465,7 +56551,7 @@
     "Location": "CGV Plaza Balikpapan",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "japanese_film_festival_2026_balikpapan",
     "location_address": "Plaza Balikpapan, Jl. Jenderal Sudirman No.1 Lt. 1, Klandasan Ilir, Kec. Balikpapan Kota, Kota Balikpapan, Kalimantan Timur 76113",
@@ -56507,7 +56593,7 @@
     "Location": "Istana BEC (Bandung Electronic Center) - Lt. USL (Grand Lobby)",
     "Comment": "Insert to J-Event List : 20261118 18:16:21\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "sonobe_kebahasaan_20261121_bec_bandung",
     "location_address": "Jl. Bahureksa No.26, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115",
@@ -56589,7 +56675,7 @@
     "Location": "Estana Gaming",
     "Comment": "Insert to J-Event List : 20261105 16:19:54\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "warplay_vol_4_tekken_8_tournament_2026_estana_gaming_lampung",
     "location_address": "Jl. Pembangunan E No.49, Way Dadi, Kec. Sukarame, Kota Bandar Lampung, Lampung 35131",
@@ -56659,7 +56745,7 @@
     "Location": "Penyetan Sagala, Pajang, Laweyan, Surakarta",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "ichipop_episode_zero_2026_penyetan_sagala_surakarta",
     "location_address": "Jl. Joko Tingkir No.19-36, Dusun I, Pajang, Kec. Laweyan, Kota Surakarta, Jawa Tengah 57161",
@@ -56736,81 +56822,6 @@
   },
   {
     "Start Date": "20261121",
-    "Start Time": "13:00",
-    "End Date": "20261121",
-    "End Time": "",
-    "Reminder On/Off": "No",
-    "Reminder Date": "",
-    "Reminder Time": "",
-    "Importance": "",
-    "Subject": "WIBUFEST: ASOBI NO SEKAI VOL. 3",
-    "Location": "Bagikopi Uber, Bandung",
-    "Comment": "Insert to J-Event List : 20261120 03:24:01\n",
-    "Online/Offline": "Offline",
-    "status": "Scheduled",
-    "attended": "No",
-    "_id": "wibufest_asobi_no_sekai_vol_3_2026_bagikopi_uber_bandung",
-    "location_address": "Jl. AH. Nasution, Cigending, Kec. Ujung Berung, Kota Bandung, Jawa Barat 40614",
-    "location_city": "Bandung",
-    "location_coordinate": "-6.913007160604268, 107.69313871245541",
-    "location_gmaps": "https://maps.app.goo.gl/ZZ5Fa8TiZTd6RS4K8",
-    "location_country": "Indonesia",
-    "links": [
-      "https://www.instagram.com/p/Df43Lwqy3qV/"
-    ],
-    "date_precision": "day",
-    "source_status": "Finished",
-    "Content": {
-      "category": [
-        "Festival / Matsuri",
-        "Cosplay - Competition / Coswalk",
-        "Musik - Idol / Dance Cover",
-        "Musik - Band / Live Performance",
-        "Musik - DJ / Anisong",
-        "Esports / Games",
-        "Gathering / Komunitas"
-      ],
-      "organizer": [
-        "Wibufest",
-        "Bagi Kopi"
-      ],
-      "venue_partner": "Bagikopi Uber Bandung",
-      "edition": "Vol. 3",
-      "theme": "Asobi no Sekai (遊びの世界)",
-      "ticket_info": {
-        "htm": "FREE HTM / Gratis"
-      },
-      "competition": {
-        "categories": [
-          "Coswalk Competition"
-        ]
-      },
-      "events": [
-        "Coswalk Competition",
-        "Idol Performance",
-        "Band Performance",
-        "Community Gathering",
-        "DJ Performance",
-        "Games"
-      ],
-      "media_partners": [
-        "Animerz Bandung",
-        "UNL Wibu",
-        "Para Pencari Event Bandung"
-      ],
-      "social_media": {
-        "hashtags": [
-          "#Wibufest",
-          "#AsobiNoSekai",
-          "#BagiKopi",
-          "#EventJejepangan",
-          "#BandungEvent"
-        ]
-      }
-    }
-  },
-  {
-    "Start Date": "20261121",
     "Start Time": "15:00",
     "End Date": "20261121",
     "End Time": "21:00",
@@ -56822,7 +56833,7 @@
     "Location": "Beams Coffee & Eatery, Colomadu",
     "Comment": "Insert to J-Event List : 20261107 09:59:37\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "ichipop_episode_zero_2026_kra",
     "location_address": "Jl. Adi Sumarmo No.80, Gedongan, Kec. Colomadu, Kabupaten Karanganyar, Jawa Tengah 57173",
@@ -56895,7 +56906,7 @@
     "Location": "Taman Elektrik, Kota Tangerang",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "benteng_culture_festival_2026_mlbb_competition_taman_elektrik_tangerang",
     "location_address": "RJHR+X2Q, Jl. Satria - Sudirman, RT.002/RW.001, Sukaasih, Kec. Tangerang, Kota Tangerang, Banten 15111",
@@ -56968,7 +56979,7 @@
     "Location": "Online (Khusus Medan & Sumatera Utara)",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Online",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "tekken_8_online_mini_rookie_tournament_medan_2026",
     "location_country": "Indonesia",
@@ -57035,7 +57046,7 @@
     "Location": "Museum Mandiri, Jakarta",
     "Comment": "Insert to J-Event List : 20261118 19:40:59\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "anilight_2_5d_pre_event_vol_3_2026_museum_mandiri_jakarta",
     "location_address": "Jalan Lapangan Stasiun No.1, RT.3/RW.6, Pinangsia, Kec. Taman Sari, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11110",
@@ -57092,11 +57103,102 @@
     "Reminder Date": "",
     "Reminder Time": "",
     "Importance": "",
+    "Subject": "GRAND LAUNCHING THE SPHERE J-FEST",
+    "Location": "The Sphere Surabaya, WTC E-Mall Surabaya",
+    "Comment": "Free Entry for All. Free Registration for Coswalk Competition (Hadiah Fresh Money & Sertifikat)",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "grand_launching_the_sphere_j_fest_2026_wtc_emall_surabaya",
+    "location_address": "Jl. Pemuda No.27-31, Embong Kaliasin, Kec. Genteng, Kota SBY, Jawa Timur 60263",
+    "location_city": "Surabaya",
+    "location_coordinate": "-7.264957596634122, 112.74777943631489",
+    "location_gmaps": "https://goo.gl/maps/MxjMJGL98fzdMHqf8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/Df6xNNpI4DO/",
+      "https://bit.ly/COSWALKWTC"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Octaverse (@octaverse)",
+        "WTC E-Mall Surabaya (@wtc_emall)"
+      ],
+      "venue_partner": "The Sphere Surabaya (WTC E-Mall Surabaya)",
+      "description": "GRAND LAUNCHING THE SPHERE J-FEST adalah acara festival pop culture Jepang dengan akses masuk gratis (free entry) pada Minggu, 22 November 2026 yang menghadirkan kompetisi coswalk, penampilan musik/idol, serta kehadiran juri tamu cosplay. Acara ini menjadi bagian dari perayaan peresmian The Sphere Surabaya, sebuah venue multifungsi dan ruang komunitas baru berbentuk dome di kompleks WTC eMall Surabaya yang resmi dibuka sejak 20 November 2026 dengan mengusung empat pilar utama—Connection, Collaboration, Community, dan Creativity—untuk mendukung berbagai kegiatan kreatif dan hiburan.",
+      "theme": "Grand Launching The Sphere Surabaya - Cosplay Event",
+      "performers": [
+        "Counter Attack ID",
+        "Akenohoshi",
+        "Nuvia",
+        "Nonamisty",
+        "HT-ONE",
+        "Shizuna"
+      ],
+      "mc": [
+        "Aura"
+      ],
+      "judges": {
+        "cosplay_guest_judges": [
+          "Akiara (@akiara_day000)",
+          "Yupi Kazuki (@yupi_kazuki)",
+          "Piikappi (@piikappi)"
+        ]
+      },
+      "ticket_info": {
+        "htm": "FREE ENTRY FOR ALL",
+        "coswalk_registration_fee": "FREE / Gratis",
+        "coswalk_registration_link": "https://bit.ly/COSWALKWTC"
+      },
+      "competition": {
+        "categories": [
+          "Coswalk Competition"
+        ],
+        "prizes": "Fresh Money & Sertifikat"
+      },
+      "events": [
+        "Coswalk Competition",
+        "Idol & Music Performances",
+        "Cosplay Event & Gathering"
+      ],
+      "social_media": {
+        "instagram": [
+          "@octaverse",
+          "@wtc_emall"
+        ],
+        "hashtags": [
+          "#coswalk",
+          "#cosplay",
+          "#eventjepang",
+          "#eventjepangsurabaya",
+          "#eventanime"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261122",
+    "Start Time": "",
+    "End Date": "20261122",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
     "Subject": "Kazoku Japan Festival: 18th Anniversary Lucky Cell (Istimewa)",
     "Location": "Outlet Lucky Cell Ciracas, Jakarta Timur",
     "Comment": "Insert to J-Event List : 20261118 17:37:40\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "kazoku_japan_festival_anniversary_lucky_cell_2026_ciracas",
     "location_address": "Jl. Raya Ciracas No.7, RT.1/RW.5, Ciracas, Kec. Ciracas, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13740",
@@ -57292,7 +57394,7 @@
     "Location": "Surabaya",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "koisuru_roadshow_centyl_flower_workshop_2026_surabaya",
     "location_address": "",
@@ -57333,7 +57435,7 @@
     "Location": "Fakultas Ilmu Budaya, Universitas Diponegoro (UNDIP)",
     "Comment": "Insert to J-Event List : 20261101 11:13:12\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "main_event_orenji_2026_undip_semarang",
     "location_address": "Jl. Prof. Soedarto, Tembalang, Tembalang, Kec. Tembalang, Kota Semarang, Jawa Tengah 50275",
@@ -57440,7 +57542,7 @@
     "Location": "Urban Escape Arena",
     "Comment": "Insert to J-Event List : 20261105 11:18:47\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "padelverse_court_of_star_2026_urban_escape_arena_surabaya",
     "location_address": "Jl. Kayoon No.54, Embong Kaliasin, Kec. Genteng, Surabaya, Jawa Timur 60271",
@@ -57538,7 +57640,7 @@
     "Location": "Jatos (Jatinangor Town Square) - Atrium 2, LGF",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "tournament_mobile_legends_2026_jatos_sumedang",
     "location_address": "Jl. Raya Jatinangor No.150, Kabupaten Sumedang, Jawa Barat, Indonesia 45363",
@@ -57606,7 +57708,7 @@
     "Location": "Super Dazzle Gejayan",
     "Comment": "Insert to J-Event List : 20261101 11:13:12\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Finished",
     "attended": "No",
     "_id": "how_japan_goes_rock_5_2026_super_dazzle_gejayan",
     "location_address": "Jl. Affandi No.20, Soropadan, Condongcatur, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281",
@@ -57644,6 +57746,187 @@
     }
   },
   {
+    "Start Date": "20261127",
+    "Start Time": "",
+    "End Date": "20261129",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Incubaland Festival",
+    "Location": "D'Botanica Mall, Bandung",
+    "Comment": "Insert to J-Event List : 20261123 16:57:27\n",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "incubaland_festival_2026_botanica_mall_bandung",
+    "location_address": "Jl. Dr. Djunjunan No.143-149, Pajajaran, Kec. Cicendo, Kota Bandung, Jawa Barat 40173",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.8929450742641025, 107.58513122883544",
+    "location_gmaps": "https://goo.gl/maps/3LWq1NhLifVqTtck9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/incubaland/",
+      "https://www.instagram.com/reel/DgCpAuqsEcf/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Idol / Dance Cover",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Binus Incubator (@incubaland)"
+      ],
+      "venue_partner": "Botanica Mall (BTC Fashion Mall), Bandung",
+      "theme": "Let your creativity bloom! (Season of Bloom)",
+      "idol_group_performances": [
+        "Chorusella",
+        "Fleurine",
+        "SireneStar",
+        "Karafuru",
+        "Merora",
+        "Muses"
+      ],
+      "events": [
+        "Idol Group Performance",
+        "Creative Festival & Bazaar"
+      ],
+      "social_media": {
+        "instagram": [
+          "@incubaland"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261127",
+    "Start Time": "",
+    "End Date": "20261129",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "MOSHI MOSHI 2026",
+    "Location": "The Downtown Walk, Summarecon Mall Bekasi (SMB 1 & SMB 2)",
+    "Comment": "Insert to J-Event List : 20261126 10:35:10\n",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "moshi_moshi_2026_summarecon_mall_bekasi",
+    "location_address": "Sentra Summarecon Bekasi, Jl. Boulevard Ahmad Yani, Marga Mulya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17142",
+    "location_city": "Bekasi",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.225914284389521, 107.00108712527887",
+    "location_gmaps": "https://g.page/summareconmallbekasi",
+    "links": [
+      "https://www.instagram.com/p/DgHNTrLmC30/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Musik - DJ / Anisong",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Summarecon Mall Bekasi (@summareconmall.bekasi)"
+      ],
+      "venue_partner": "Summarecon Mall Bekasi (The Downtown Walk SMB 1 & SMB 2, Drop Off The Oval Garden SMB 1)",
+      "edition": "2026",
+      "theme": "The Biggest Matsuri Parade in Bekasi",
+      "ticket_info": {
+        "htm": "FREE ENTRY!"
+      },
+      "special_performances": [
+        {
+          "performer": "Tempura Girls (Opening Act)",
+          "date": "20261127",
+          "time": "19:00",
+          "stage": "The Downtown Walk, SMB 1"
+        },
+        {
+          "performer": "JKT48 (@jkt48)",
+          "date": "20261127",
+          "time": "20:00",
+          "stage": "The Downtown Walk, SMB 1"
+        },
+        {
+          "performer": "Cosplay Live Show: Gintama",
+          "date": "20261128",
+          "time": "16:30"
+        },
+        {
+          "performer": "Matsuri Night Parade (Dashi, Mikoshi, Wadaiko Benten, U-Maku Eisa Shinka, Yosakoi, Bon Odori)",
+          "date": "20261128",
+          "time": "18:30",
+          "stage": "Drop Off The Oval Garden, SMB 1"
+        },
+        {
+          "performer": "DJ Throoper X Benimaru",
+          "date": "20261128",
+          "time": "20:00",
+          "stage": "The Downtown Walk, SMB 2"
+        },
+        {
+          "performer": "Jakarta Keion Club",
+          "date": "20261129",
+          "time": "19:00",
+          "stage": "The Downtown Walk, SMB 2"
+        },
+        {
+          "performer": "Twenty Nine Teens",
+          "date": "20261129",
+          "time": "19:30",
+          "stage": "The Downtown Walk, SMB 2"
+        }
+      ],
+      "competition": {
+        "categories": [
+          "Dance Cover Competition",
+          "Coswalk Competition"
+        ]
+      },
+      "events": [
+        "Matsuri Night Parade (Dashi, Mikoshi, Wadaiko Benten, U-Maku Eisa Shinka, Yosakoi, Bon Odori)",
+        "Special Idol, Band & DJ Performances",
+        "Cosplay Live Show: Gintama",
+        "Dance Cover & Coswalk Competition",
+        "Japanese Bazaar (F&B, Action Figures, Toys, Fashion & Accessories)"
+      ],
+      "sponsors_and_partners": [
+        "BRImo (Official Mobile Banking Partner)"
+      ],
+      "contact": {
+        "phone": [
+          "0818-0865-0620"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@jkt48"
+        ],
+        "hashtags": [
+          "#MoshiMoshi2026",
+          "#YourMallYourHome",
+          "#TheNextLevelLifestyle",
+          "#SMBRumahKe2ku",
+          "#SummareconMallBekasi"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20261128",
     "Start Time": "",
     "End Date": "20261129",
@@ -57656,7 +57939,7 @@
     "Location": "Artos Mall (Armada Town Square)",
     "Comment": "Insert to J-Event List : 20261104 17:25:48\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "fuyu_no_matsuri_2026_artos_mall_magelang",
     "location_address": "Jl. Mayjen Bambang Soegeng No.1, Kedungdowo, Mertoyudan, Kec. Mertoyudan, Kabupaten Magelang, Jawa Tengah 56172",
@@ -57778,7 +58061,7 @@
     "Location": "Gramedia Samrat Kota Manado",
     "Comment": "Insert to J-Event List : 20261118 17:51:40\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "gramedia_monthly_cosplay_2026_gramedia_samrat_manado",
     "location_address": "Jalan Sam Ratulangi No. 45 Ranotana Sario, Wenang Sel., Kec. Wenang, Kota Manado, Sulawesi Utara",
@@ -57867,7 +58150,7 @@
     "Location": "Plaza Multifungsi, Jakarta International Velodrome",
     "Comment": "Insert to J-Event List : 20261112 10:16:05\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "hajatan_weeaboo_2026_jakarta_international_velodrome",
     "location_address": "Jl. Balap Sepeda No.35, RT.11/RW.6, Jati, Kec. Pulo Gadung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13220",
@@ -57936,6 +58219,149 @@
   },
   {
     "Start Date": "20261128",
+    "Start Time": "",
+    "End Date": "20261128",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "MAGIC HOUR IDOL SHOW 2026",
+    "Location": "Mal Mangga Dua, Jakarta",
+    "Comment": "Insert to J-Event List : 20261125 17:49:43\n",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "magic_hour_idol_show_2026_mal_mangga_dua_jakarta",
+    "location_address": "Mall Mangga Dua, Jl. Mangga Dua Raya No.97, RT.1/RW.12, South Mangga Dua, Sawah Besar, Central Jakarta City, Jakarta 14430",
+    "location_city": "Jakarta Pusat",
+    "location_coordinate": "-6.137169028991622, 106.82313381582158",
+    "location_gmaps": "https://maps.app.goo.gl/cwSGURD3yu8AXh4R9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgIKxZNhhXx/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "ScreamTeens48"
+      ],
+      "venue_partner": "Mal Mangga Dua (@mal_manggadua)",
+      "theme": "One Stage, Many Communities, Endless Magic!",
+      "ticket_info": {
+        "htm": "FREE ENTRY!"
+      },
+      "competition": {
+        "categories": [
+          "Coswalk Competition"
+        ]
+      },
+      "events": [
+        "Idol Performance",
+        "Gathering Community",
+        "Random Play Dance (RPD)",
+        "Tenant Bazaar",
+        "Karaoke Party",
+        "Coswalk Competition"
+      ],
+      "sponsors_and_partners": [
+        "Burger Bangor (@burgerbangor)",
+        "Itasha Indonesia / ITA Jakarta (@ita.jakarta)",
+        "MZHN Entertainment (@mzhnentertainment)"
+      ],
+      "social_media": {
+        "instagram": [
+          "@mal_manggadua",
+          "@burgerbangor",
+          "@ita.jakarta",
+          "@mzhnentertainment"
+        ],
+        "hashtags": [
+          "#MagicHourIdolShow",
+          "#screamteens48"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261128",
+    "Start Time": "11:00",
+    "End Date": "20261128",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "SONOBE Kebahasaan",
+    "Location": "Lt. USL (Grand Lobby) BEC Mall, Bandung",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "sonobe_kebahasaan_2026_bec_mall_bandung",
+    "location_address": "Jl. Purnawarman No.13-15, Babakan Ciamis, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40117",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.907847877183496, 107.60884017113183",
+    "location_gmaps": "https://goo.gl/maps/yDj3ttMNeA6ggiK28",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgM-fEQsYyy/",
+      "https://forms.gle/3UDB5PJT6vGui8Qu5"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Workshop / Seminar / Edukasi",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "SONOBE Kebahasaan",
+        "Dispora",
+        "GASPOL"
+      ],
+      "venue_partner": "Istana Bandung Electronic Center (BEC Mall)",
+      "theme": "Belajar & Berdaya Bersama SONOBE Kebahasaan",
+      "ticket_info": {
+        "htm": "Gratis (terbuka untuk semua tingkatan)",
+        "registration_link": "https://forms.gle/3UDB5PJT6vGui8Qu5",
+        "benefits": [
+          "Kesempatan memenangkan Info Kit"
+        ]
+      },
+      "events": [
+        "Sesi Pembelajaran: Aktualisasi Diri & Budaya Jepang",
+        "Sesi Pembelajaran: Studi Lanjut ke Jepang",
+        "Sesi Pembelajaran: Aisatsu & Ojigi Dunia Kerja (Alih Situasi & Kondisi Dunia Kerja)"
+      ],
+      "media_partners": [
+        "Akar Project",
+        "Bandung Anime-kan (バンドン・アニメ館)",
+        "Coser",
+        "Para Pencari Event Bandung",
+        "Ritme",
+        "SWBS"
+      ],
+      "social_media": {
+        "hashtags": [
+          "#SonobeKebahasaan",
+          "#DariOlehdanUntukJC",
+          "#PrideJCBandungRaya"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261128",
     "Start Time": "12:00",
     "End Date": "20261128",
     "End Time": "",
@@ -57947,7 +58373,7 @@
     "Location": "Banko Music Store",
     "Comment": "Insert to J-Event List : 20261102 20:08:59\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "kopjam_vol_09_special_album_smile_2026_banko_musicstore",
     "location_address": "Jl. Indah II No.11, Padasuka, Kec. Cimenyan, Kabupaten Bandung, Jawa Barat 40911",
@@ -58023,6 +58449,159 @@
         "Special Album SMILE Session (Kuchizuke, Ready Steady Go, Lover Boy, Feeling Fine, Spirit Dreams Inside)",
         "Cielers Community Gathering & Sing Along"
       ],
+      "performers": [
+        {
+          "song": "FEELING FINE",
+          "lineup": [
+            "Erick",
+            "Fahri",
+            "Boy",
+            "Kevin"
+          ]
+        },
+        {
+          "song": "KUCHIZUKE",
+          "lineup": [
+            "Risal",
+            "Fahri",
+            "Boy",
+            "Doni"
+          ]
+        },
+        {
+          "song": "READY STEADY GO",
+          "lineup": [
+            "Risal",
+            "Doni",
+            "Azhu",
+            "Adit"
+          ]
+        },
+        {
+          "song": "LOVER BOY",
+          "lineup": [
+            "Dzil",
+            "Syarif",
+            "Adhit",
+            "Adit"
+          ]
+        },
+        {
+          "song": "TIME GOES ON",
+          "lineup": [
+            "Dzil",
+            "Angga",
+            "Akbar",
+            "Ovick"
+          ]
+        },
+        {
+          "song": "COMING CLOSER",
+          "lineup": [
+            "Prima",
+            "Doni",
+            "Boy",
+            "Adit"
+          ]
+        },
+        {
+          "song": "EIEN",
+          "lineup": [
+            "Dzil",
+            "Okai",
+            "Jeni",
+            "Ovick"
+          ]
+        },
+        {
+          "song": "REVELATION",
+          "lineup": [
+            "Prima",
+            "Agah",
+            "Azhu",
+            "Doni"
+          ]
+        },
+        {
+          "song": "HITOMI NO JYUUNIN",
+          "lineup": [
+            "Dzil",
+            "Enda",
+            "Fai",
+            "Obi"
+          ]
+        },
+        {
+          "song": "SPIRIT DREAM INSIDE",
+          "lineup": [
+            "Erick",
+            "Genta",
+            "Adhit",
+            "Obi"
+          ]
+        },
+        {
+          "song": "ALL DEAD",
+          "lineup": [
+            "Risal",
+            "Genta",
+            "Adhit",
+            "Kevin"
+          ]
+        },
+        {
+          "song": "BLURRY EYES",
+          "lineup": [
+            "Ferdy",
+            "Agah",
+            "Fai",
+            "Obi"
+          ]
+        },
+        {
+          "song": "ENTICHERS",
+          "lineup": [
+            "Prima",
+            "Hygow",
+            "Akbar",
+            "Doni"
+          ]
+        },
+        {
+          "song": "HITOMINI UTSURUMONO",
+          "lineup": [
+            "Syarif",
+            "Fai"
+          ]
+        },
+        {
+          "song": "IN THE AIR",
+          "lineup": [
+            "Abqori",
+            "Enda",
+            "Boy",
+            "Adit"
+          ]
+        },
+        {
+          "song": "INNER CORE",
+          "lineup": [
+            "Erick",
+            "Fahri",
+            "Jeni",
+            "Adit"
+          ]
+        },
+        {
+          "song": "SHUTTING FROM THE SKY",
+          "lineup": [
+            "Ferdy",
+            "Abay",
+            "Fai",
+            "Obi"
+          ]
+        }
+      ],
       "contact": {
         "phone": [
           "+62 813-9420-8623 (Markus)"
@@ -58049,7 +58628,7 @@
     "Location": "LPK LivCo",
     "Comment": "Insert to J-Event List : 20261111 17:18:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "livco_matsuri_2026_lpk_livco_bandung_barat",
     "location_address": "Jl. Cihanjuang No.06, RT.01/RW.08, Cihanjuang, Kec. Parongpong, Kabupaten Bandung Barat, Jawa Barat 40559",
@@ -58102,6 +58681,290 @@
   },
   {
     "Start Date": "20261128",
+    "Start Time": "14:30",
+    "End Date": "20261128",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Event Womas Cikupa Cardinal Space VI",
+    "Location": "Womas Cikupa (sebelah Mall Citra Raya Cikupa), Tangerang",
+    "Comment": "Insert to J-Event List : 20261126 10:35:10\n",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "womas_cikupa_cardinal_space_vi_2026_tangerang",
+    "location_address": "Ruko Grand Boulevard Blok S1A/05-S1A/07 Citra Raya Samping Mall Ciputra, Ciakar, Kec. Panongan, Kabupaten Tangerang, Banten 15710",
+    "location_city": "Tangerang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.2623119405427365, 106.5249933468692",
+    "location_gmaps": "https://maps.app.goo.gl/K7FaVAuGYoFq6qFn7",
+    "links": [
+      "https://www.instagram.com/p/DgK5L2lyC7b/",
+      "https://docs.google.com/forms/d/1C48FJd2hlC7qkXN7cTJcaz2clDRlqxsx1KlDZAZiNmU/viewform"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Rising Sun Cosplay Corp (@risingsuncosplaycorp)",
+        "Womas Busana Cikupa (@womasbusanacikupa)",
+        "Cardinal Movement (@cardinal.movement)"
+      ],
+      "powered_by": [
+        "Pungki Cosrent (@pungkicosrent)"
+      ],
+      "venue_partner": "Womas Busana Cikupa",
+      "edition": "VI",
+      "guest_stars": [
+        "DJ Banzai Squad (@dj_banzaisquad)",
+        "Hana Miraishi (@hana_miraishi)",
+        "Duo Singer NVA (@nvaduo)",
+        "Ikkyuusan Okita (@ikkyuusan_okita)"
+      ],
+      "mc": [
+        "Hana Miraishi (@hana_miraishi)"
+      ],
+      "judges": {
+        "coswalk_contest": [
+          "Ikkyuusan Okita (@ikkyuusan_okita)"
+        ]
+      },
+      "ticket_info": {
+        "htm": "FREE / Gratis",
+        "coswalk_registration_fee": "FREE Registration Fee (Online & On The Spot)",
+        "coswalk_registration_link": "https://docs.google.com/forms/d/1C48FJd2hlC7qkXN7cTJcaz2clDRlqxsx1KlDZAZiNmU/viewform"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Lomba Coswalk",
+            "total_prize_value": "Total jutaan rupiah",
+            "winner_categories": [
+              {
+                "title": "Favorite Cosplayer",
+                "prize": "Cash + Sertifikat + Voucher 100k + Merchandise"
+              },
+              {
+                "title": "Best Movie",
+                "prize": "Cash + Sertifikat + Voucher 100k + Merchandise"
+              },
+              {
+                "title": "Best Anime",
+                "prize": "Cash + Sertifikat + Voucher 100k + Merchandise"
+              },
+              {
+                "title": "Best Game",
+                "prize": "Cash + Sertifikat + Voucher 100k + Merchandise"
+              },
+              {
+                "title": "Best Stage Act",
+                "prize": "Cash + Sertifikat + Voucher 100k + Merchandise"
+              }
+            ],
+            "rules": [
+              "Cosplay bebas (anime, manga, game, movie, original character) tanpa unsur SARA dan pornografi",
+              "Penilaian berdasarkan estetika kostum, unsur pendukung, dan penampilan panggung",
+              "Daftar online melalui form atau OTS dan wajib daftar ulang di hari H untuk mengambil nomor peserta",
+              "Durasi tampil minimal 30 detik sampai 1 menit di area panggung"
+            ]
+          }
+        ]
+      },
+      "rundown": [
+        {
+          "time": "14:30 - 15:00",
+          "activity": "Duo Singer NVA"
+        },
+        {
+          "time": "15:00 - 15:30",
+          "activity": "Coswalk Contest"
+        },
+        {
+          "time": "15:30 - 16:00",
+          "activity": "RPD & DJ Banzai Squad Show"
+        },
+        {
+          "time": "16:00 - selesai",
+          "activity": "Pengumuman Lomba"
+        }
+      ],
+      "events": [
+        "Cosplay Party",
+        "Lomba Coswalk",
+        "DJ Anisong",
+        "Random Dance Play (RPD)",
+        "Free For All Karaoke Party",
+        "Idol Dance Show",
+        "Bon Odori",
+        "Bazaar Merchandise Wibu",
+        "Silaturahmi Cosplayer, Idol dan Otaku"
+      ],
+      "media_and_community_partners": [
+        "Cosclip.id",
+        "Avalanche"
+      ],
+      "contact": {
+        "whatsapp": [
+          "0813-8930-7687 (Umi - Info Lomba, Tenant Booth, Open Performers)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@risingsuncosplaycorp",
+          "@womasbusanacikupa",
+          "@cardinal.movement",
+          "@pungkicosrent",
+          "@dj_banzaisquad",
+          "@hana_miraishi",
+          "@nvaduo",
+          "@ikkyuusan_okita"
+        ],
+        "hashtags": [
+          "#cosplay",
+          "#event",
+          "#womas",
+          "#cardinal",
+          "#risingsun"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261128",
+    "Start Time": "15:00",
+    "End Date": "20261128",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "BNI X REI EXPO 2026: COSPLAY TIME",
+    "Location": "Mall Ciputra Semarang",
+    "Comment": "Insert to J-Event List : 20261126 15:26:44\n",
+    "Online/Offline": "Offline",
+    "status": "Ongoing",
+    "attended": "No",
+    "_id": "bni_x_rei_expo_2026_cosplay_time_mall_ciputra_semarang",
+    "location_address": "Jl. Simpang Lima No.1, Pekunden, Kec. Semarang Tengah, Kota Semarang, Jawa Tengah 50125",
+    "location_city": "Semarang",
+    "location_coordinate": "-6.988769288107725, 110.42387448256878",
+    "location_gmaps": "https://goo.gl/maps/fXcfm9fuwK2PDguy5",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgLtMNqiIt1/",
+      "https://forms.gle/uccRTnJsXmoP81y99",
+      "https://bni.id/BNI-REIEXPO2026"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Pameran / Exhibition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "BNI (@bni46)",
+        "DPD REI Jawa Tengah",
+        "Danantara Indonesia",
+        "Hocer Cosplay Semarang (@hocer.cosplaysemarang)",
+        "Himovers (@himovers.05)"
+      ],
+      "venue_partner": "Mall Ciputra Semarang (@clsemarang)",
+      "theme": "BNI X REI EXPO 2026 - Cosplay Time",
+      "special_performances": [
+        "Equivalent (Idol Perform)",
+        "Kak Zain (Sing Party / J-Song Party)"
+      ],
+      "mc": [
+        "Sash"
+      ],
+      "judges": {
+        "coswalk_competition": [
+          "Tora"
+        ]
+      },
+      "ticket_info": {
+        "coswalk_registration_fee": "FREE / Gratis",
+        "coswalk_registration_link": "https://forms.gle/uccRTnJsXmoP81y99"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition",
+            "award_categories": [
+              "Best Costume",
+              "Best Action",
+              "Best Make Up",
+              "Best Armour",
+              "Best Female Character",
+              "Best Male Character"
+            ]
+          }
+        ]
+      },
+      "rundown": [
+        {
+          "time": "16:00",
+          "activity": "Opening"
+        },
+        {
+          "time": "16:15",
+          "activity": "J-Song Party With Kak Zain"
+        },
+        {
+          "time": "16:45",
+          "activity": "Coswalk Competition"
+        },
+        {
+          "time": "17:00",
+          "activity": "Special Perform Equivalent"
+        },
+        {
+          "time": "17:30",
+          "activity": "Awarding"
+        }
+      ],
+      "events": [
+        "Coswalk Competition",
+        "Special Perform Equivalent (Idol Performance)",
+        "J-Song / Sing Party With Kak Zain"
+      ],
+      "contact": {
+        "whatsapp": [
+          "0877-3178-1464 (CP Competition)",
+          "0881-3899-339 (CP Admin)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@bni46",
+          "@himovers.05",
+          "@clsemarang",
+          "@hocer.cosplaysemarang"
+        ],
+        "hashtags": [
+          "#MelayaniSepenuhHati"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261128",
     "Start Time": "17:00",
     "End Date": "20261128",
     "End Time": "",
@@ -58113,7 +58976,7 @@
     "Location": "Outdoor Jogja City Mall",
     "Comment": "Insert to J-Event List : 20261114 09:46:01\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "jcm_2026_japanese_culture_and_music_jogja_city_mall",
     "location_address": "Jl. Magelang 6 No.18, Kutu Patran, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284",
@@ -58226,7 +59089,7 @@
     "Location": "Citra Xperience",
     "Comment": "Insert to J-Event List : 20260917 17:15:21\n",
     "Online/Offline": "Offline",
-    "status": "Pending",
+    "status": "Postponed",
     "attended": "No",
     "_id": "chorusella_1st_anniversary_party_2026",
     "location_address": "RT.13/RW.6, Kb. Kosong, Jakarta, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10630",
@@ -58282,6 +59145,145 @@
     "Reminder Date": "",
     "Reminder Time": "",
     "Importance": "",
+    "Subject": "Fuyu no Hajimari",
+    "Location": "DOMO.ID Coffee and Resto, Tasikmalaya",
+    "Comment": "Insert to J-Event List : 20261124 17:02:34\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "fuyu_no_hajimari_2026_domo_id_tasikmalaya",
+    "location_address": "Jl. Mayor S.L. Tobing, Tugujaya, Kec. Cihideung, Kota Tasikmalaya, Jawa Barat 46126",
+    "location_city": "Tasikmalaya",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.348307833799023, 108.21039539974103",
+    "location_gmaps": "https://maps.app.goo.gl/UQT6CpuCK8fGRQ2s6",
+    "links": [
+      "https://www.instagram.com/p/DgG3oqqABSG/",
+      "https://www.instagram.com/dmstudio2024/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Musik - DJ / Anisong",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "DM Studio (@dmstudio2024)"
+      ],
+      "venue_partner": "DOMO.ID Coffee and Resto (@domo.id)",
+      "theme": "Fuyu no Hajimari (冬の始まり)",
+      "guest_stars_and_performers": {
+        "guest_cosplayers": [
+          "Konnichi Kurenai",
+          "Mayze Reze"
+        ],
+        "guest_performers": [
+          "KUROTEN",
+          "TSM48",
+          "LUZEL",
+          "DAI-NI NO HIKARI",
+          "A'SEI (Singer)",
+          "RIICHAN (Cosplay Dance)"
+        ],
+        "performers": [
+          "TIMNAUFAL (Singer)",
+          "VYNAIL (Singer)",
+          "GHEEA (Singer)",
+          "HIMA (Singer)",
+          "DOPPO (Singer)",
+          "NANAS (Cosplay Dance)"
+        ],
+        "dj_performers": [
+          "KITSUNE BEATS"
+        ]
+      },
+      "mc": [
+        "ZAARA",
+        "NCEP JUNHYUNG"
+      ],
+      "judges": {
+        "cosplay_judge": [
+          "Konnichi Kurenai"
+        ],
+        "photo_contest_judge": [
+          "Kak Regy"
+        ]
+      },
+      "talkshow": {
+        "title": "Special Talkshow",
+        "host": "Rizuna",
+        "panelists": [
+          "Mayze Reze (Guest Cosplayer)",
+          "Konnichi Kurenai (3D Costume Maker)"
+        ]
+      },
+      "ticket_info": {
+        "status": "Presale Closed",
+        "presale_options": [
+          {
+            "tier": "Ticket A",
+            "price": "IDR 38.000",
+            "include": "Hot Drink (Strawberry Tea / Peach Tea / Lemon Tea)"
+          },
+          {
+            "tier": "Ticket B",
+            "price": "IDR 40.000",
+            "include": "Hot Drink (Kimochi Coffee / Honey Lemon Tea)"
+          }
+        ],
+        "ticket_contact": "Shopia"
+      },
+      "tenant_info": {
+        "category": "Non FnB",
+        "contact": "0831-2731-1123 (Rudi)"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Cosplay Photo Contest",
+            "theme": "The Outdoor Time",
+            "requirement": "Khusus pemegang tiket acara"
+          }
+        ]
+      },
+      "events": [
+        "Idol & Guest Star Performances",
+        "Cosplay Dance & Singer Performances",
+        "DJ Performance (Kitsune Beats)",
+        "Special Talkshow",
+        "Cosplay Photo Contest (Theme: The Outdoor Time)",
+        "Cheki & Handmade Merchandise Booth",
+        "Non-FnB Tenant Bazaar"
+      ],
+      "contact": {
+        "whatsapp": [
+          "0831-2731-1123 (Rudi - Tenant)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@dmstudio2024",
+          "@domo.id"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261129",
+    "Start Time": "",
+    "End Date": "20261129",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
     "Subject": "INOCHI 2026",
     "Location": "Graha ITS, Institut Teknologi Sepuluh Nopember",
     "Comment": "Insert to J-Event List : 20260825 17:09:23\n",
@@ -58295,7 +59297,8 @@
     "location_coordinate": "-7.276937776279425, 112.79162992395813",
     "location_gmaps": "https://maps.app.goo.gl/XzwzMg9VsUZtrSK66",
     "links": [
-      "https://www.instagram.com/p/Db8XyBIE3gF/"
+      "https://www.instagram.com/p/Db8XyBIE3gF/",
+      "https://www.instagram.com/p/DgOo3Fuk18r/"
     ],
     "date_precision": "day",
     "source_status": "Finished",
@@ -58307,7 +59310,27 @@
       "organizer": [
         "IFLS ITS",
         "LMB ITS"
-      ]
+      ],
+      "rundown": {
+        "10:00": "Open Gate & Opening INOCHI",
+        "10:25": "J-SONG Competition",
+        "11:35": "Break Dzuhur",
+        "11:50": "Kanai Band",
+        "12:15": "Be Closer",
+        "12:40": "Kopipa",
+        "13:10": "Kapukeki",
+        "13:50": "Akiba Street",
+        "14:30": "COSWALK Competition",
+        "15:35": "VIEOS",
+        "16:25": "Stellaria",
+        "17:05": "Random Play Dance",
+        "17:35": "Break Maghrib",
+        "18:00": "???",
+        "18:25": "Awarding",
+        "18:55": "Idolize",
+        "19:35": "CRAYON CASE",
+        "20:15": "DJ WAV.BEAT"
+      }
     }
   },
   {
@@ -58426,6 +59449,119 @@
           "#Utsuru"
         ]
       }
+    }
+  },
+  {
+    "Start Date": "20261129",
+    "Start Time": "17:00",
+    "End Date": "20261129",
+    "End Time": "20:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "SHINYUUKAI Sound Stage Volume 1",
+    "Location": "Gen's Burger & Live Music Bar, Jakarta",
+    "Comment": "Insert to J-Event List : 20261128 03:21:12\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "shinyuukai_sound_stage_vol_1_2026_gens_burger_jakarta",
+    "location_address": "3, Jl. Melawai 6 No.3, RT.3/RW.1, Melawai, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12160",
+    "location_city": "Jakarta",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.244376994483593, 106.7988236495129",
+    "location_gmaps": "https://maps.app.goo.gl/WX4WCFSuYCurSZee8",
+    "links": [
+      "https://www.instagram.com/p/DgPAz65SHMQ/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Gen's Burger & Live Music Bar (@gens.jkt)",
+        "J-Band Indonesia (J-Band ID)"
+      ],
+      "venue_partner": "Gen's Burger & Live Music Bar (@gens.jkt)",
+      "edition": "Volume 1",
+      "theme": "Japanese Music Rock the Stage (The Ultimate Japanese Fusion Showcase)",
+      "ticket_info": {
+        "htm": "Free Entry"
+      },
+      "lineup": [
+        "Shujinkou (@shujinkou_ofc)",
+        "Skyfall (@skyfall_idn)",
+        "J.A.V - Jamming A Voice (@j.a.v_band)",
+        "Purei (@pureiband)",
+        "WYZ (@wyz.band)"
+      ],
+      "events": [
+        "J-Band Live Music Showcase"
+      ],
+      "social_media": {
+        "instagram": [
+          "@gens.jkt",
+          "@shujinkou_ofc",
+          "@skyfall_idn",
+          "@j.a.v_band",
+          "@pureiband",
+          "@wyz.band"
+        ],
+        "hashtags": [
+          "#gensbarandresto",
+          "#jbandid",
+          "#eventmusik",
+          "#musikjepang",
+          "#musikjakarta"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261204",
+    "Start Time": "",
+    "End Date": "20261204",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "7th KINGS ANNIVERSARY PARTY: HOUKAGO FESTIVAL",
+    "Location": "The Kings Shopping Center, Bandung",
+    "Comment": "Insert to J-Event List : 20261128 03:21:12\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "houkago_festival_2026_kings_shopping_center_bandung",
+    "location_address": "Jl. Kepatihan No.11-17, Balonggede, Kec. Regol, Kota Bandung, Jawa Barat 40251",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.922858191930972, 107.60495735971976",
+    "location_gmaps": "https://maps.app.goo.gl/XJo1NrUjwXBqoWJT8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgO7jjAIXwE/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Ankoku Fest",
+        "The Kings Shopping Center"
+      ],
+      "venue_partner": "The Kings Shopping Center Bandung",
+      "theme": "7th Kings Anniversary Party (Limit7less)",
+      "events": [
+        "Houkago Festival",
+        "7th Kings Anniversary Party"
+      ]
     }
   },
   {
@@ -58551,7 +59687,8 @@
     "location_coordinate": "-6.283429444569867, 106.79576547241045",
     "location_gmaps": "https://maps.app.goo.gl/ujZ6f3GhNytzkHp8A",
     "links": [
-      "https://www.instagram.com/p/DdbcZt0CZSi/"
+      "https://www.instagram.com/p/DdbcZt0CZSi/",
+      "https://www.instagram.com/p/Dfuco3IlBDd/"
     ],
     "date_precision": "day",
     "source_status": "Finished",
@@ -58560,9 +59697,61 @@
         "Musik - Band / Live Performance",
         "Gathering / Komunitas"
       ],
-      "organizer": "SamiJ",
-      "co_organizer": "Muteuk Production",
+      "organizer": "Ani Jpop & Futsuka Production",
+      "theme": "JAPAN MUSICOLOGY II",
       "edition": "2",
+      "description": "Acara J-Pop Culture berkonsep gigs yang menampilkan 7 performers dengan setlist tribute lagu-lagu J-Pop, kumpul komunitas, serta sesi games berhadiah di Rossi Music Jakarta.",
+      "dates_and_locations": [
+        {
+          "date": "2026-12-05",
+          "time": "Open Gate 15:00, Start Show 15:30 WIB",
+          "location": "Rossi Music, Jakarta"
+        }
+      ],
+      "performers": [
+        "SUPERSUB",
+        "Losers Of Today",
+        "Rendy",
+        "SC93",
+        "90 Horse Power feat. Asian Kung-Fu Generation Indonesia Fanclub",
+        "Project Zero",
+        "SYN.CHORDIA"
+      ],
+      "tribute_list": [
+        "Tokyo Jihen",
+        "7 Segment",
+        "Sakanaction",
+        "Casiopea",
+        "Miki Imai",
+        "Mariya Takeuchi",
+        "AKB48",
+        "Unison Square Garden",
+        "Asian Kung-Fu Generation",
+        "MY FIRST STORY"
+      ],
+      "mc": [
+        "Mar'ah",
+        "Aurel"
+      ],
+      "activities": [
+        "Live Music Performance (J-Pop Tribute)",
+        "Community Gathering",
+        "Interactive Games Berhadiah"
+      ],
+      "ticket_info": {
+        "status": "Limited Ticket",
+        "pricing": [
+          {
+            "type": "Presale / Reguler",
+            "price": "Start from Rp 65.000"
+          },
+          {
+            "type": "On The Spot (OTS)",
+            "price": "Rp 90.000"
+          }
+        ]
+      },
+      "co_organizer": "Muteuk Production",
       "contact": {
         "sani": "085123340969",
         "uza": "085157484818"
@@ -58786,6 +59975,90 @@
           "@7dayskrue",
           "@pungkicosplay",
           "@lootfirst"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261206",
+    "Start Time": "",
+    "End Date": "20261206",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "WIBUFEST COSPLAY COMPETITION x ASTON MALANG",
+    "Location": "Mahameru Ballroom, Aston Malang Hotel & Conference Center, Malang",
+    "Comment": "Insert to J-Event List : 20261128 03:21:12\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "wibufest_cosplay_competition_x_aston_malang_2026",
+    "location_address": "Jl. Sigura - Gura No.19A, Sumbersari, Kec. Lowokwaru, Kota Malang, Jawa Timur 65145",
+    "location_city": "Malang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.957790099345557, 112.60961124049429",
+    "location_gmaps": "https://maps.app.goo.gl/7bBRJoCzotEoqFaM9",
+    "links": [
+      "https://www.instagram.com/p/DgM1zu7Evbz/",
+      "https://s.id/wccregister"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Wibufest",
+        "Aston Malang Hotel & Conference Center",
+        "Cosulagi.id"
+      ],
+      "venue_partner": "Mahameru Ballroom, Aston Malang Hotel & Conference Center",
+      "guest_stars_and_performers": [
+        "Alaricia",
+        "Awaikoi",
+        "Fatiikan",
+        "Xilent",
+        "PonPon"
+      ],
+      "mc": [
+        "Ocha"
+      ],
+      "judges": {
+        "coswalk_competition": [
+          "Yashi",
+          "Senko"
+        ]
+      },
+      "ticket_info": {
+        "htm": "FREE / Gratis",
+        "registration_link": "https://s.id/wccregister"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition",
+            "total_prize_pool": "Rp 900.000",
+            "prizes": {
+              "best_3_coswalk_winners": "Rp 300.000 + Aston Goodiebag (masing-masing)"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Coswalk Competition",
+        "Idol & Cosplay Guest Star Performances"
+      ],
+      "social_media": {
+        "hashtags": [
+          "#WCCMalang",
+          "#WibufestCosplayCompetition",
+          "#WCCxAstonMalang",
+          "#AstonMalang"
         ]
       }
     }
@@ -59033,6 +60306,261 @@
         "instagram": "@indonesiajff",
         "twitter": "@indonesiajff",
         "facebook": "Japanese Film Festival - Indonesia"
+      }
+    }
+  },
+  {
+    "Start Date": "20261212",
+    "Start Time": "13:00",
+    "End Date": "20261212",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "WIBUFEST: ASOBI NO SEKAI VOL. 3",
+    "Location": "Bagikopi Uber, Bandung",
+    "Comment": "Insert to J-Event List : 20261125 17:49:43\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "wibufest_asobi_no_sekai_vol_3_2026_bagikopi_uber_bandung",
+    "location_address": "Jl. AH. Nasution, Cigending, Kec. Ujung Berung, Kota Bandung, Jawa Barat 40614",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.913007160604268, 107.69313871245541",
+    "location_gmaps": "https://maps.app.goo.gl/ZZ5Fa8TiZTd6RS4K8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgGbRqhE--s/",
+      "https://www.instagram.com/p/Df43Lwqy3qV/"
+    ],
+    "date_precision": "day",
+    "source_status": "Finished",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Musik - DJ / Anisong",
+        "Esports / Games",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Wibufest",
+        "Bagi Kopi"
+      ],
+      "previous_date": "20261121",
+      "previous_comment": "Insert to J-Event List : 20261120 03:24:01 -> Updated: 20261124 16:55:59 + 20261124 17:02:34",
+      "venue_partner": "Bagikopi Uber Bandung",
+      "edition": "Vol. 3",
+      "theme": "Asobi no Sekai (遊びの世界)",
+      "ticket_info": {
+        "htm": "FREE HTM / Gratis"
+      },
+      "competition": {
+        "categories": [
+          "Coswalk Competition"
+        ]
+      },
+      "events": [
+        "Coswalk Competition",
+        "Idol Performance",
+        "Band Performance",
+        "Community Gathering",
+        "DJ Performance",
+        "Games"
+      ],
+      "media_partners": [
+        "Animerz Bandung",
+        "UNL Wibu",
+        "Para Pencari Event Bandung"
+      ],
+      "social_media": {
+        "hashtags": [
+          "#Wibufest",
+          "#AsobiNoSekai",
+          "#BagiKopi",
+          "#EventJejepangan",
+          "#BandungEvent"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261213",
+    "Start Time": "",
+    "End Date": "20261213",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "RUSH SENGAN",
+    "Location": "Rush Lush Resto & Cafe",
+    "Comment": "Insert to J-Event List : 20261123 16:57:27\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "rush_sengan_2026_rush_lush_resto_cafe",
+    "location_address": "Jl. Ciwastra No.184A, Mekarjaya, Kec. Rancasari, Kota Bandung, Jawa Barat 40287",
+    "location_city": "Bandung",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.959950338890282, 107.66165409288239",
+    "location_gmaps": "https://maps.app.goo.gl/mmkaXNpjqAoqErKh9",
+    "links": [
+      "https://www.instagram.com/p/Df_GNhWFA6C/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Rush Lush Resto & Cafe (@rushlushresto)"
+      ],
+      "venue_partner": "Rush Lush Resto & Cafe",
+      "theme": "Rush Sengan (アニメの世界へようこそ！)",
+      "guest_star": [
+        "Azuma Ryuu (Guest Cosplay)"
+      ],
+      "mc": [
+        "Isal Januar"
+      ],
+      "judges": {
+        "coswalk": [
+          "Kamen Suki"
+        ],
+        "cover_dance": [
+          "Dami",
+          "Nizar"
+        ]
+      },
+      "ticket_info": {
+        "htm": "Rp 25.000 (termasuk minuman)",
+        "registration_deadline": "20261212",
+        "participant_benefits": [
+          "Minuman",
+          "E-sertifikat",
+          "Pin peserta"
+        ]
+      },
+      "competition": {
+        "total_prize_pool": "Rp 2.000.000",
+        "categories": [
+          "Cover Dance Solo",
+          "Coswalk"
+        ]
+      },
+      "events": [
+        "Cover Dance Solo Competition",
+        "Coswalk Competition",
+        "Random Play Dance (RPD)",
+        "Idol Performance",
+        "Cosplay Gathering"
+      ],
+      "social_media": {
+        "instagram": [
+          "@rushlushresto"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261213",
+    "Start Time": "18:00",
+    "End Date": "20261213",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "TECHNOFEST 2026: Neo-Tokyo Skytree: Tenkū no Kiseki",
+    "Location": "Auditorium UNNES, Semarang",
+    "Comment": "Insert to J-Event List : 20261126 10:35:10\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "technofest_2026_auditorium_unnes_semarang",
+    "location_address": "Gedung Prof. Wuryanto UNNES, Sekaran, Kec. Gn. Pati, Kota Semarang, Jawa Tengah 50229",
+    "location_city": "Semarang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.050762940645527, 110.39150146901497",
+    "location_gmaps": "https://maps.app.goo.gl/Du9XapZmiiDJ35rH9",
+    "links": [
+      "https://www.instagram.com/p/DgHzhTjBHNL/",
+      "https://bit.ly/TiketUmumTechnofest2026",
+      "https://bit.ly/TiketCoswalkTechnofest2026"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "HIMA Ilkom UNNES (@himailkomunnes)",
+        "Technofest Ilkom (@technofest_ilkom)"
+      ],
+      "venue_partner": "Auditorium Universitas Negeri Semarang (UNNES)",
+      "theme": "Neo-Tokyo Skytree: Tenkū no Kiseki (Elevate Innovation, Explore New Horizons)",
+      "ticket_info": {
+        "pre_order_period": "20261122 - 20261129",
+        "tiers": [
+          {
+            "category": "Umum / Cosplayer",
+            "price": "Rp 17.000",
+            "booking_link": "https://bit.ly/TiketUmumTechnofest2026"
+          },
+          {
+            "category": "Coswalk",
+            "price": "Rp 20.000",
+            "booking_link": "https://bit.ly/TiketCoswalkTechnofest2026"
+          }
+        ],
+        "special_offer": "GRATIS tiket Umum/Cosplayer untuk Mahasiswa Ilmu Komputer UNNES (wajib menunjukkan KTM saat acara)",
+        "ticketing_partner": "BeliTicketing",
+        "disclaimer": "Harga tiket dan ketentuan pembelian dapat berubah sewaktu-waktu sesuai kebijakan penyelenggara. Tiket yang telah dibeli tidak dapat dibatalkan atau dialihkan."
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition",
+            "award_categories": [
+              "Best Costume",
+              "Best Female",
+              "Best Male"
+            ]
+          }
+        ]
+      },
+      "events": [
+        "Cosplay Party",
+        "Coswalk Competition",
+        "Random Play Dance",
+        "DJ Performance",
+        "Idol / Dance Cover Performance"
+      ],
+      "contact": {
+        "whatsapp": [
+          "+62 895-2703-5923 (Ryan)",
+          "+62 878-8233-9338 (Raza)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@himailkomunnes",
+          "@technofest_ilkom"
+        ]
       }
     }
   },
@@ -59299,7 +60827,8 @@
     "links": [
       "https://www.instagram.com/aka_fest/",
       "https://linktr.ee/akafest",
-      "https://nipponclub.net"
+      "https://nipponclub.net",
+      "https://www.instagram.com/p/Df7A-XERtCd/"
     ],
     "date_precision": "day",
     "source_status": "archived",

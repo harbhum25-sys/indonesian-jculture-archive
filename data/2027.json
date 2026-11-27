@@ -122,6 +122,228 @@
     }
   },
   {
+    "Start Date": "20270206",
+    "Start Time": "",
+    "End Date": "20270207",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Area Creator 8 Surabaya Edition",
+    "Location": "Convention Hall Tunjungan Plaza 3 Surabaya",
+    "Comment": "Insert to J-Event List : 20261123 16:57:27\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "area_creator_8_surabaya_2027_convention_hall_tp3",
+    "location_address": "Jl. Jenderal Basuki Rachmat.8-12, Tunjungan Plaza IV, UG. 54-55, Kedungdoro, Tegalsari, Surabaya, East Java 60261",
+    "location_city": "Surabaya",
+    "location_coordinate": "-7.263296646953891, 112.7405014817592",
+    "location_gmaps": "https://maps.app.goo.gl/trJPwBBV1q88AuGU6",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/Df1tDo-mIOP/",
+      "https://www.instagram.com/area.creator/",
+      "https://www.instagram.com/crehaproject/",
+      "https://crehaproject.com/event/area-creator-8-surabaya"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - J-Song Competition",
+        "Bazaar / Market",
+        "Turnamen / Competition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Area Creator (@area.creator)",
+        "CreHA Project (@crehaproject)"
+      ],
+      "venue_partner": "Convention Hall Tunjungan Plaza 3 Surabaya",
+      "edition": "8 (Surabaya Edition)",
+      "theme": "#SemuaBisaJadiKreator",
+      "ticket_info": {
+        "registration_link": "https://crehaproject.com/event/area-creator-8-surabaya"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Animation Awards",
+            "registration_deadline": "20261206",
+            "theme": "Dare to Evolve",
+            "details": "Terbuka untuk umum (profesional, mahasiswa, pelajar); Tim atau individu; Karya asli 100% tanpa AI; Produksi 2025 - Desember 2026; Durasi 5-20 menit (termasuk credit); Aspek rasio 16:9 Landscape; Hak kekayaan intelektual 100% milik peserta.",
+            "judging_criteria": {
+              "storytelling": "40%",
+              "visual_and_animation": "30%",
+              "audio_and_mood": "20%",
+              "original_idea": "10%"
+            }
+          },
+          {
+            "name": "Comic Awards",
+            "registration_deadline": "20261206",
+            "details": "Terbuka untuk umum (profesional, mahasiswa, pelajar); Wajib terdaftar di circle space dan menjual karya selama event; Karya asli 100% tanpa AI; Wajib kirim file PDF; Hitam putih dan/atau full color; Tidak ada minimal/maksimal halaman; Minimal A5 atau B5 format portrait; Produksi 2025 - Desember 2026.",
+            "judging_criteria": {
+              "storytelling": "40%",
+              "art_and_panel_flow": "30%",
+              "character_design_and_world_building": "20%",
+              "original_idea": "10%"
+            }
+          },
+          {
+            "name": "Indonesia Cosplay League (ICL) Surabaya",
+            "qualification_for": "Gyeonggi International Cosplay Festival (GICOF) - Korea Selatan",
+            "timeline": {
+              "registration_deadline": "20261226",
+              "document_submission_deadline": "20270109",
+              "visual_performance_video_deadline": "20270116",
+              "event_judging_date": "6 atau 7 Februari 2027"
+            },
+            "details": "Tim 2 cosplayer WNI; Durasi maksimal 3 menit; Bebas genre Eastern/Western (karakter resmi/terpublikasi); Wajib terlibat langsung dalam pembuatan kostum (dilarang beli/sewa jadi); Berat maksimal kostum 20 kg (termasuk properti tangan); Aman untuk semua umur.",
+            "judging_criteria": {
+              "story_and_performance": "40%",
+              "cosplayer_actions": "30%",
+              "costume_craftsmanship": "30%"
+            }
+          },
+          {
+            "name": "Cosplay Walk (Coswalk)",
+            "registration_deadline": "20261226"
+          },
+          {
+            "name": "Japan Song Competition"
+          }
+        ]
+      },
+      "events": [
+        "Animation Awards",
+        "Comic Awards & Circle Space",
+        "Indonesia Cosplay League (ICL) Surabaya",
+        "Cosplay Walk (Coswalk)",
+        "Japan Song Competition"
+      ],
+      "social_media": {
+        "instagram": [
+          "@area.creator",
+          "@crehaproject"
+        ],
+        "hashtags": [
+          "#SemuaBisaJadiKreator",
+          "#AreaCreator",
+          "#AreaCreator8",
+          "#Surabaya",
+          "#EventCreator"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270226",
+    "Start Time": "",
+    "End Date": "20270228",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "JAPAN EXPO THAILAND 2027",
+    "Location": "centralwOrld, Bangkok",
+    "Comment": "Insert to J-Event List : 20261126 17:01:34\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "japan_expo_thailand_2027_centralworld_bangkok",
+    "location_address": "999/9 Rama I Rd, Pathum Wan, Bangkok 10330, Thailand",
+    "location_city": "Bangkok",
+    "location_country": "Thailand",
+    "location_coordinate": "13.746538384716711, 100.53914938876596",
+    "location_gmaps": "https://maps.app.goo.gl/pF3Y5LXPqnSoDfGn8",
+    "links": [
+      "https://www.instagram.com/p/DgMoDZSBqbS/",
+      "https://www.instagram.com/japanexpothailand/",
+      "https://www.gyucreative.com",
+      "https://www.threads.com/share/DOL8wbG7k"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Bazaar / Market",
+        "Pameran / Exhibition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "G-Yu Creative Co., Ltd. (@japanexpothailand)"
+      ],
+      "venue_partner": "centralwOrld, Bangkok (dan centralwOrld Live untuk konser khusus)",
+      "edition": "12th Edition (2027)",
+      "theme": "The Biggest All-Japan Event in Asia (140th Anniversary of Japan-Thailand Diplomatic Relations)",
+      "ticket_info": {
+        "htm": "Free Admission (untuk area pameran umum)",
+        "special_concert_tickets": {
+          "event": "ONE STAGE TWO COUNTRIES: INFINITE ENERGY (ETC. x I Don't Like Mondays.)",
+          "date": "20270226",
+          "venue": "centralwOrld Live, Bangkok",
+          "tiers": [
+            "VVIP 2,000 THB",
+            "VIP 1,500 THB",
+            "STANDARD 1,000 THB"
+          ],
+          "ticket_sale_start": "20261201 (via Ticketmelon)"
+        }
+      },
+      "guest_stars_and_performers": {
+        "indonesian_idol": [
+          "Minerva Land (ミネルバランド / @minerva.land - Yogyakarta)"
+        ],
+        "japanese_artists": [
+          "THE SIXTH LIE",
+          "Takuto Hamaya",
+          "Naomichi Hanazono",
+          "I Don't Like Mondays."
+        ],
+        "thai_artists_and_idols": [
+          "SIN",
+          "Maidreamin Thailand",
+          "FleurVive",
+          "2nd Dimension",
+          "ETC."
+        ]
+      },
+      "events": [
+        "Idol & Artist Live Performances",
+        "Special Concert: ONE STAGE TWO COUNTRIES - INFINITE ENERGY (ETC. x I Don't Like Mondays.)",
+        "Martial Arts (Budo) & Traditional Japanese Culture Showcase",
+        "Travel & Prefecture Exhibition",
+        "Study in Japan Fair",
+        "Food & Beverage, Product/Service & Lifestyle, Anime & IP Licenses Exhibition"
+      ],
+      "social_media": {
+        "instagram": [
+          "@japanexpothailand",
+          "@minerva.land"
+        ],
+        "hashtags": [
+          "#JapanExpoThailand2027",
+          "#ジャパンエキスポタイランド2027",
+          "#เจแปนเอ็กซ์โปไทยแลนด์2027",
+          "#มหกรรมญี่ปุ่น",
+          "#GYUCREATIVE",
+          "#ジーユークリエイティヴ",
+          "#日タイ修好140周年",
+          "#MinervaLand"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270227",
     "Start Time": "",
     "End Date": "20270227",
@@ -160,6 +382,78 @@
         "Kajian / Talkshow",
         "Community Gathering"
       ]
+    }
+  },
+  {
+    "Start Date": "20270320",
+    "Start Time": "",
+    "End Date": "20270321",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "KIZUNA CON 2027",
+    "Location": "Graha I Gede Ardika Poltekpar NHI Bandung",
+    "Comment": "Insert to J-Event List : 20261125 17:49:43\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "kizuna_con_2027_graha_i_gede_ardika_poltekpar_nhi_bandung",
+    "location_address": "Jl. Dr. Setiabudi No.186, Hegarmanah, Kec. Cidadap, Kota Bandung, Jawa Barat 40141",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.868351720849257, 107.59376331231569",
+    "location_gmaps": "https://maps.app.goo.gl/uMEnbqjvVMG8EHPJA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgICMDHy_mf/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - J-Song Competition",
+        "Bazaar / Market",
+        "Doujin / Creator Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Kizuna Con (@kizunacon.id)",
+        "Kitsuki Entertainment",
+        "Ankoku Festival",
+        "Wibu Baleendah"
+      ],
+      "venue_partner": "Graha I Gede Ardika Poltekpar NHI Bandung",
+      "edition": "2027",
+      "highlights": [
+        "40+ Guest Stars",
+        "60+ Booth (Art Market, F&B, Community, Idol, Cosplayer, Corporate)"
+      ],
+      "competition": {
+        "categories": [
+          "Fun Coswalk",
+          "Otaku Battle",
+          "Cover Sing Competition"
+        ]
+      },
+      "events": [
+        "Fun Coswalk",
+        "Otaku Battle",
+        "Cover Sing Competition",
+        "Community Activities",
+        "Random Play Dance",
+        "Karaoke Train",
+        "Idol Collaboration",
+        "Art Market & Bazaar (60+ Booths)"
+      ],
+      "social_media": {
+        "instagram": [
+          "@kizunacon.id"
+        ]
+      }
     }
   },
   {
@@ -224,6 +518,78 @@
           "#cosplaysurabaya",
           "#eventjatim",
           "#anime"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270321",
+    "Start Time": "",
+    "End Date": "20270321",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Purwokerto Weabo Fest (PWF) 2027",
+    "Location": "Taman Andhang Pangrenan Purwokerto, Jawa Tengah",
+    "Comment": "Insert to J-Event List : 20261123 16:57:27\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "purwokerto_weabo_fest_2027_taman_andhang_pangrenan",
+    "location_address": "Jalan Gerilya Purwokerto Selatan, Windusara, Karangklesem, Kec. Banyumas, Kabupaten Banyumas, Jawa Tengah 53142",
+    "location_city": "Purwokerto",
+    "location_coordinate": "-7.44063662812687, 109.24375824194667",
+    "location_gmaps": "https://maps.app.goo.gl/igN67J7wuz6rPWQy5",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/purwokertoweabofest/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Purwokerto Weabo Fest (@purwokertoweabofest)"
+      ],
+      "venue_partner": "Taman Andhang Pangrenan Purwokerto",
+      "theme": "Japanese Pop Culture Festival (One Festival, Thousand Stories)",
+      "special_performances": [
+        "DEZTARS"
+      ],
+      "ticket_info": {
+        "early_bird": "Rp 10.000 (Limited Stock)"
+      },
+      "events": [
+        "Idol Performance",
+        "Cosplay & Coswalk Competition",
+        "Competitions",
+        "Anisong",
+        "Random Play Dance (RPD)",
+        "Costreet",
+        "Bazaar (Merchandise & F&B Tenant)",
+        "Community Gathering"
+      ],
+      "media_partners": [
+        "Tosaku Shita (@tosaku.shita)",
+        "Klipnime (@klipnime.id)"
+      ],
+      "social_media": {
+        "instagram": [
+          "@purwokertoweabofest"
+        ],
+        "hashtags": [
+          "#PWF",
+          "#WeaboFestPwt"
         ]
       }
     }
