@@ -1,5 +1,51 @@
 [
   {
+    "Start Date": "20270103",
+    "Start Time": "",
+    "End Date": "20270103",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "GENESIS MATSURI",
+    "Location": "Plaza Asia Tasikmalaya, Tasikmalaya",
+    "Comment": "Insert to J-Event List : 20261203 17:39:50\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "genesis_matsuri_2027_plaza_asia_tasikmalaya",
+    "location_address": "Jl. HZ. Mustofa No.326, Tugujaya, Kec. Cihideung, Kab. Tasikmalaya, Jawa Barat 46125",
+    "location_city": "Tasikmalaya",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.3430219720818455, 108.21693272101608",
+    "location_gmaps": "https://maps.app.goo.gl/kL7mrWr3w2N9ugqy7",
+    "links": [
+      "https://www.instagram.com/p/Dgengs4Jt4F/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Wibu Aliansi Tasikmalaya / WATASI (@wibu.aliansi.tasikmalaya)"
+      ],
+      "venue_partner": "Plaza Asia Tasikmalaya",
+      "theme": "First Impact, Second Impact, Third Impact",
+      "events": [
+        "Genesis Matsuri"
+      ],
+      "social_media": {
+        "instagram": [
+          "@wibu.aliansi.tasikmalaya"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270110",
     "Start Time": "",
     "End Date": "20270110",
@@ -406,7 +452,9 @@
     "location_gmaps": "https://maps.app.goo.gl/uMEnbqjvVMG8EHPJA",
     "location_country": "Indonesia",
     "links": [
-      "https://www.instagram.com/p/DgICMDHy_mf/"
+      "https://www.instagram.com/p/DgICMDHy_mf/",
+      "https://www.instagram.com/p/DgIEV0coxhx/",
+      "https://www.instagram.com/p/DgZ6YGso0tJ/"
     ],
     "date_precision": "day",
     "source_status": "archived",
@@ -590,6 +638,136 @@
         "hashtags": [
           "#PWF",
           "#WeaboFestPwt"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270327",
+    "Start Time": "",
+    "End Date": "20270327",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "L'Arc~en~Ciel 35th L'Anniversary TOUR -BEYOND- in JAKARTA",
+    "Location": "Stadion Madya, Gelora Bung Karno",
+    "Comment": "Insert to J-Event List : 20261129 18:52:32\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "larc_en_ciel_35th_lanniversary_tour_beyond_jakarta_20270327",
+    "location_address": "Jl. Asia Afrika, RT.1/RW.3, Gelora, Kecamatan Tanah Abang, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 10270",
+    "location_city": "Jakarta",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.217331001636511, 106.79956991957734",
+    "location_gmaps": "https://maps.app.goo.gl/4ZW6RRJjh5yxurT28",
+    "links": [
+      "https://www.instagram.com/larcenciel.official/",
+      "https://www.instagram.com/p/DgeHX9LOG9d/",
+      "https://larc-en-ciel-jakarta.com/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Band / Live Performance"
+      ],
+      "artist": "L'Arc~en~Ciel",
+      "tour_name": "35th L'Anniversary TOUR -BEYOND-",
+      "tagline": "BEYOND Borders.",
+      "other_tour_stops": [
+        {
+          "city": "Taipei",
+          "dates": "20270306 - 20270307"
+        }
+      ],
+      "announcement_info": {
+        "date": "20261128",
+        "time": "18:24 WIB (waktu Bandung)",
+        "source": "Instagram Story resmi @larcenciel.official"
+      },
+      "official_announcement": {
+        "tour_name": "L'Arc~en~Ciel 35th L'Anniversary TOUR -BEYOND-",
+        "date": "2027-03-27",
+        "venue": "Stadion Madya GBK, Jakarta (kapasitas ~9.000–20.000 penonton tergantung konfigurasi panggung)",
+        "promoters": [
+          "Live Nation",
+          "TEM Presents"
+        ],
+        "ticket_sales": {
+          "general_on_sale": "Sabtu, 12 Desember 2026, pukul 14.00 WIB",
+          "official_website": "https://larc-en-ciel-jakarta.com/",
+          "ticketing_partner": "tiket.com",
+          "presale_notes": "Pantau akun promotor untuk potensi jadwal fanclub presale (LE-CIEL / Digital LE-CIEL) maupun sponsor/bank presale 1–2 hari sebelum General On-Sale.",
+          "terms_and_conditions": {
+            "purchase_limit": "Maksimal 6 tiket per akun (1 alamat email & 1 nomor telepon)",
+            "refund_policy": "Tiket yang sudah dibeli tidak dapat ditukar atau di-refund",
+            "additional_fees": "Harga tiket belum termasuk Pajak 10%, Biaya Platform 6%, dan biaya lainnya",
+            "identity_requirement": "Pembelian wajib menggunakan data yang sah dan benar sesuai kartu identitas resmi (KK/KTP/SIM/Paspor)",
+            "wristband_redemption": {
+              "schedule": "Diinformasikan menyusul",
+              "self_collection": "Wajib membawa kartu identitas asli dan e-Voucher dari tiket.com",
+              "representative_collection": "Wajib membawa Surat Kuasa yang ditandatangani di atas materai Rp 10.000 oleh pihak yang diwakili, e-Voucher, serta fotokopi identitas pemesan tiket"
+            },
+            "event_day_entry": {
+              "required_documents": "Wajib membawa kartu identitas asli dengan foto (KK/KTP/SIM/Paspor) beserta gelang tiket (wristband)",
+              "re_entry_policy": "Tidak diperbolehkan keluar-masuk area konser (no re-entry)",
+              "age_restrictions": "Anak di bawah usia 3 tahun tidak diperbolehkan masuk; anak di bawah usia 14 tahun wajib didampingi",
+              "accessibility": "Tempat duduk berkebutuhan khusus / pengguna kursi roda (wheelchair) hanya tersedia di kategori CAT 3 & CAT 5"
+            },
+            "bag_policy": {
+              "max_size": "Ukuran tas tidak boleh melebihi ukuran A4 (210 mm x 297 mm)",
+              "multiple_bags": "Pengunjung yang membawa lebih dari 1 tas wajib menitipkannya di konter penitipan"
+            },
+            "prohibited_items": [
+              "Alat rekam profesional (GoPro dan sejenisnya), kamera profesional, serta tablet",
+              "Alkohol, rokok jenis apa pun, serta makanan dan minuman dari luar",
+              "Benda yang bersifat mudah meledak atau berapi",
+              "Bahan mudah terbakar (termasuk alkohol, bensin, minyak tanah, cologne/parfum)",
+              "Benda kasual mencurigakan yang dapat dijadikan senjata atau proyektil (barang kaca, peralatan/perkakas, bahan kimia, bubuk mencurigakan, payung, tongkat swafoto/selfie stick, serta berbagai jenis tiang atau tripod)"
+            ]
+          }
+        }
+      },
+      "predictions": {
+        "benchmark_event": "Linkin Park - From Zero World Tour (Februari 2025) di Stadion Madya GBK oleh promotor yang sama (Live Nation & TEM Presents)",
+        "ticket_price_estimates": {
+          "currency": "IDR",
+          "notes": "Estimasi berdasarkan struktur denah dan harga tiket konser Linkin Park (2025) di Stadion Madya GBK. Harga belum termasuk pajak 10% dan biaya admin.",
+          "tiers": [
+            {
+              "category": "Zona Depan Panggung (Free Standing / Potensi Fanclub Presale LE-CIEL / VIP / CAT 1)",
+              "benchmark_reference": "Setara LPU PIT A & B (Rp 3.950.000) dan BLUE A & B (Rp 3.750.000)",
+              "estimated_price": "Rp 3.200.000 – Rp 4.000.000"
+            },
+            {
+              "category": "Zona Tribun Samping Dekat Panggung (Numbered Seating)",
+              "benchmark_reference": "Setara YELLOW A & B (Rp 3.500.000)",
+              "estimated_price": "Rp 3.000.000 – Rp 3.600.000"
+            },
+            {
+              "category": "Zona Tengah & Belakang Lapangan (Free Standing / Festival Utama)",
+              "benchmark_reference": "Setara PINK (Rp 2.850.000) dan GREEN (Rp 2.450.000)",
+              "estimated_price": "Rp 2.200.000 – Rp 2.900.000"
+            },
+            {
+              "category": "Zona Tribun Samping Belakang / Sudut (Numbered Seating)",
+              "benchmark_reference": "Setara PURPLE A & B (Rp 1.550.000)",
+              "estimated_price": "Rp 1.400.000 – Rp 1.800.000"
+            }
+          ]
+        },
+        "war_ticket_and_seating_tips": [
+          "Kembalinya L'Arc~en~Ciel setelah jeda 15 tahun sejak konser tunggal Mei 2012 (20th L'Anniversary World Tour di Lapangan D Senayan) dan hype komunitas sepanjang 2026 berpotensi membuat tiket kategori termurah dan terdepan habis dalam hitungan menit.",
+          "Untuk kategori Numbered Seating (setara Yellow/Purple), periksa peta nomor kursi agar tidak mendapatkan sudut pandang yang terlalu miring ke samping panggung.",
+          "Untuk kategori Free Standing (setara Pink/Green/Pit), posisi berdiri sangat bergantung pada nomor antrean (queue number) saat masuk venue."
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@larcenciel.official"
         ]
       }
     }
