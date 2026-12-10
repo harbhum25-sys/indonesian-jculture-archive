@@ -1219,6 +1219,194 @@
   },
   {
     "Start Date": "20180428",
+    "Start Time": "09:00",
+    "End Date": "20180429",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "AKASHI 2018: Enchanted Festival - Nature Beauty",
+    "Location": "SMAN 4 Kota Bekasi, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "akashi_2018_sman_4_bekasi",
+    "location_address": "Perumahan Jl. Cemara Permai No.63B, RT.001/RW.010, Harapan Jaya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17124",
+    "location_city": "Bekasi",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.213491379910395, 106.98304635022181",
+    "location_gmaps": "https://maps.app.goo.gl/QRpLMFXiQ5YGrE8B9",
+    "links": [
+      "https://www.atmago.com/acara/akashi-2018-enchanted-festival-april-29th-sman-4-kota-bekasi_e749eced-fe05-476f-aa33-21d92364f141"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Idol / Dance Cover",
+        "Musik - Band / Live Performance",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Lingua 4 SMA Negeri 4 Kota Bekasi (@akashisman4bekasi / @lingua4)"
+      ],
+      "venue_partner": "SMAN 4 Kota Bekasi",
+      "theme": "花鳥風月 (Kachou Fuugetsu) - Enchanted Festival: Nature Beauty",
+      "timeline": {
+        "competition_day": "20180428 (Open Gate 09:00)",
+        "festival_day": "20180429 (Open Gate 09:00)"
+      },
+      "ticket_info": {
+        "presale": "Rp 15.000",
+        "ots": "Rp 20.000",
+        "ticket_contact_persons": [
+          {
+            "name": "Daffa' Mahira",
+            "phone": "08987385743",
+            "line_id": "daffa382"
+          },
+          {
+            "name": "Helyana Wulandari",
+            "phone": "087885223124",
+            "line_id": "helyanawln"
+          }
+        ]
+      },
+      "performers": {
+        "guest_stars": [
+          "JKT48",
+          "Devil Side",
+          "Project Cadmus"
+        ],
+        "special_performances": [
+          "Acapella 4",
+          "Masterpiece",
+          "Kameishi"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Doujinshi",
+            "contact_person": {
+              "name": "Didik I.",
+              "phone": "0895328268637",
+              "line_id": "didikirwn"
+            }
+          },
+          {
+            "name": "LCT (Lomba Cerdas Cermat)",
+            "contact_person": {
+              "name": "Arya Fitra",
+              "phone": "081298469980",
+              "line_id": "aryafitra1"
+            }
+          },
+          {
+            "name": "Cosplay",
+            "contact_person": {
+              "name": "Nafisah Hanum",
+              "phone": "081315753170",
+              "line_id": "nafisahanum"
+            }
+          },
+          {
+            "name": "Karaoke",
+            "contact_person": {
+              "name": "Reni Ambarwati",
+              "phone": "089657297675",
+              "line_id": "reniaww"
+            }
+          },
+          {
+            "name": "Mading",
+            "contact_person": {
+              "name": "Tjahyanti",
+              "phone": "081220241527",
+              "line_id": "tjahyanti_18"
+            }
+          },
+          {
+            "name": "Kana",
+            "contact_person": {
+              "name": "Tessalonika S.",
+              "phone": "082110681647",
+              "line_id": "artificialheart"
+            }
+          },
+          {
+            "name": "Fanfic",
+            "contact_person": {
+              "name": "Khairana",
+              "phone": "089602781830",
+              "line_id": "khairanawijayanti"
+            }
+          },
+          {
+            "name": "Costreet"
+          }
+        ]
+      },
+      "events": [
+        "Competition Day (28 April 2018)",
+        "Festival Day (29 April 2018)",
+        "Obake Yashiki (by Teater Ketupat)",
+        "Akashi Photobooth",
+        "School Cafe",
+        "Bazaar",
+        "Movie Theater Special Anime"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "The Japan Foundation, Jakarta"
+        ],
+        "sponsors": [
+          "Doki Doki Otaku",
+          "Milkyours"
+        ],
+        "media_partners": [
+          "Info Pensi",
+          "#HantuKomunitas",
+          "NAREMA.ID",
+          "Anibee",
+          "ACARABARU",
+          "Japanese Music ID",
+          "POLKA.id"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "081584073090 (Yohanes)"
+        ],
+        "line": [
+          "@etq4699r (Official LINE)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@akashisman4bekasi",
+          "@lingua4"
+        ],
+        "twitter": [
+          "@akashisman4bks"
+        ],
+        "facebook": [
+          "AKASHImatsuri"
+        ],
+        "youtube": [
+          "Lingua 4"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20180428",
     "Start Time": "10:00 AM",
     "End Date": "20180428",
     "End Time": "8:00 PM",
@@ -1385,6 +1573,202 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20180505",
+    "Start Time": "08:00",
+    "End Date": "20180505",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "INORI Bunkasai (INOSAI) 5: Himitsu No Bin - THE SECRET JAR",
+    "Location": "SMKN 1 Kota Bekasi, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "inori_bunkasai_inosai_5_2018_smkn_1_kota_bekasi",
+    "location_address": "Jl. Bintara VIII No.2, RT.005/RW.003, Bintara, Kec. Bekasi Bar., Kota Bks, Jawa Barat 17134",
+    "location_city": "Bekasi",
+    "location_coordinate": "-6.228781314026324, 106.95687284232912",
+    "location_gmaps": "https://goo.gl/maps/jhFsviFhmZzMUTr38",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/BiWhyBXHIu1/",
+      "https://inoribunkasai.blogspot.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Pameran / Ekshibisi",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Japan Club SMKN 1 Kota Bekasi (@inosaijfest)"
+      ],
+      "venue_partner": "SMKN 1 Kota Bekasi",
+      "edition": "5th Edition (INOSAI 5)",
+      "theme": "Himitsu No Bin: THE SECRET JAR",
+      "ticket_info": {
+        "presale": "Rp 15.000",
+        "ots": "Rp 20.000",
+        "ticket_contact_person": {
+          "name": "Sekar",
+          "whatsapp": "+6281210487226",
+          "line_id": "sekarputri3802"
+        }
+      },
+      "performers": {
+        "guest_star": [
+          "LuSca"
+        ],
+        "special_performances": [
+          "Astro Paper",
+          "DDM X Monolite",
+          "Nihon FM"
+        ],
+        "performances": [
+          "Traditional Dance",
+          "Silat SMKN 1 Kota Bekasi",
+          "Volcanos Choir",
+          "Shiki Seiyuu",
+          "Nanairo Symphony",
+          "Band SMKN 1 Kota Bekasi"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Kana & Kanji Contest",
+            "contact_person": {
+              "name": "Zun",
+              "phone": "081285118399",
+              "line_id": "zunkoga"
+            }
+          },
+          {
+            "name": "Doujinshi",
+            "contact_person": {
+              "name": "Aldi",
+              "phone": "081280841626",
+              "line_id": "aldimaulana023"
+            }
+          },
+          {
+            "name": "Mading",
+            "contact_person": {
+              "name": "Shafa",
+              "phone": "081586800227",
+              "line_id": "prk_jwi02"
+            }
+          },
+          {
+            "name": "Fan Fiction",
+            "contact_person": {
+              "name": "Aisyah",
+              "phone": "081541037145",
+              "line_id": "afri13"
+            }
+          },
+          {
+            "name": "LCT Jepang",
+            "contact_person": {
+              "name": "Salsabilla",
+              "phone": "089622315554",
+              "line_id": "sallsabilla_27"
+            }
+          },
+          {
+            "name": "Cosplay",
+            "contact_person": {
+              "name": "Rheina",
+              "phone": "0895635048975",
+              "line_id": "rheina147"
+            }
+          },
+          {
+            "name": "Karaoke",
+            "contact_person": {
+              "name": "Annisa",
+              "phone": "085894926859",
+              "line_id": "Annisageorgiamackenz"
+            }
+          },
+          {
+            "name": "Ramen",
+            "contact_person": {
+              "name": "Widis / Marsel",
+              "phone": "081905268903",
+              "line_id": "marselinowidis"
+            }
+          }
+        ]
+      },
+      "events": [
+        "INOSAI Kisaten (Culinary)",
+        "INOSAI Obake Yashiki (Haunted House)",
+        "INOSAI Photobooth",
+        "INOSAI Gallery",
+        "Itasha Community Showcase"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Zenpon",
+          "Japan Foundation"
+        ],
+        "sponsors": [
+          "GoWell",
+          "HokBen",
+          "Potabee",
+          "Re:ON Comics",
+          "Fruit Tea",
+          "IM3 Ooredoo",
+          "Cornetto"
+        ]
+      },
+      "contact": {
+        "whatsapp": [
+          "+6283874405911 (Putra)",
+          "+6289619933638 (Baiti)"
+        ],
+        "line": [
+          "putra_sekutu1 (Putra)",
+          "anisabaiti14_ (Baiti)",
+          "@dsg8608r (Official LINE)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@inosaijfest"
+        ],
+        "facebook": [
+          "INOSAI SMKN 1 Kota Bekasi"
+        ],
+        "twitter": [
+          "@inosai_jfest"
+        ],
+        "website": [
+          "inoribunkasai.blogspot.com"
+        ],
+        "hashtags": [
+          "#INOSAI5smk1bks",
+          "#inosai5",
+          "#InoriBunkasai",
+          "#inori",
+          "#bunkasai",
+          "#inosai"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20180505",
@@ -3588,6 +3972,84 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20181124",
+    "Start Time": "13:00",
+    "End Date": "20181124",
+    "End Time": "18:30",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest 12",
+    "Location": "Cinema XXI Epicentrum, Jakarta Selatan",
+    "Comment": "Dilanjutkan dengan penayangan online di website HelloFest.com setelah acara luring selesai.",
+    "Online/Offline": "Both",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_12_2018_cinema_xxi_epicentrum_jakarta",
+    "location_address": "Jl. H. R. Rasuna Said, RT.2/RW.5, Karet Kuningan, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12940",
+    "location_city": "Jakarta Selatan",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.216489696547549, 106.83469763110678",
+    "location_gmaps": "https://maps.app.goo.gl/w7Qjw4oGv641yX2F8",
+    "links": [
+      "https://tirto.id/hellofest-apresiasi-kreator-segar-animasi-film-pendek-indonesia-danj",
+      "http://HelloFest.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Seminar / Talkshow"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "Cinema XXI Epicentrum Jakarta",
+      "edition": "12th Edition (HelloFest 12)",
+      "ticket_info": {
+        "htm": "Free Entry (dengan pendaftaran online atau on the spot)"
+      },
+      "competition": {
+        "total_submissions": 364,
+        "finalists_count": 100,
+        "rules": "Tahun produksi 2016 ke atas dengan durasi maksimal 10 menit",
+        "categories": [
+          {
+            "name": "Film Pendek Live Action & Animasi",
+            "finalists_count": 30
+          },
+          {
+            "name": "8 Detik Pas",
+            "finalists_count": 70
+          }
+        ],
+        "awards": [
+          "Best Horror",
+          "Best Comedy",
+          "Best Picture",
+          "Best Animation",
+          "Best Live Action",
+          "Best Student Creation"
+        ]
+      },
+      "events": [
+        "Screening (30 Film Pendek Live Action & Animasi serta 70 Karya 8 Detik Pas)",
+        "Content Making Seminar Sesi 1: 'From Viral to Hollywood Production'",
+        "Content Making Seminar Sesi 2: 'Promising Business in Visual Content'",
+        "Awarding HelloFest 12 (12 Kategori Penghargaan)",
+        "Penayangan Online di HelloFest.com"
+      ],
+      "social_media": {
+        "website": [
+          "http://HelloFest.com"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20181124",

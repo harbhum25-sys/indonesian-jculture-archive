@@ -51080,6 +51080,57 @@
     "Start Time": "",
     "End Date": "20240811",
     "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Gelar Jepang UI 30: Yumeiro Time Machine",
+    "Location": "Universitas Indonesia, Depok",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "gelar_jepang_ui_30_2024_universitas_indonesia_depok",
+    "location_address": "Universitas Indonesia, Pusat Studi Jepang Universitas Indonesia (PSJ UI, Jl. Prof. DR. Selo Soemardjan, Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat 16424",
+    "location_city": "Depok",
+    "location_coordinate": "-6.361837417268671, 106.82849617715488",
+    "location_gmaps": "https://maps.app.goo.gl/hgCdcWHnNJS28m2L9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/gelarjepangui/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Himpunan Mahasiswa Jepang Universitas Indonesia (HMJ UI / @gelarjepangui)"
+      ],
+      "venue_partner": "Universitas Indonesia (Pusat Studi Jepang / Boulevard UI)",
+      "edition": "30th Edition (GJUI 30)",
+      "theme": "Yumeiro Time Machine",
+      "events": [
+        "Gelar Jepang UI 30"
+      ],
+      "social_media": {
+        "instagram": [
+          "@gelarjepangui"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20240809",
+    "Start Time": "",
+    "End Date": "20240811",
+    "End Time": "",
     "Reminder On/Off": "",
     "Reminder Date": "",
     "Reminder Time": "",

@@ -1733,6 +1733,136 @@
     "Reminder Date": "",
     "Reminder Time": "",
     "Importance": "",
+    "Subject": "AKASHI 2019: CANDY LAND",
+    "Location": "SMA Negeri 4 Kota Bekasi, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "akashi_2019_sman_4_bekasi",
+    "location_address": "Perumahan Jl. Cemara Permai No.63B, RT.001/RW.010, Harapan Jaya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17124",
+    "location_city": "Bekasi",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.213491379910395, 106.98304635022181",
+    "location_gmaps": "https://maps.app.goo.gl/QRpLMFXiQ5YGrE8B9",
+    "links": [
+      "https://web.facebook.com/share/p/1CXRUrEW6T/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Lingua 4 SMA Negeri 4 Kota Bekasi (@akashisman4bekasi)"
+      ],
+      "venue_partner": "SMA Negeri 4 Kota Bekasi",
+      "theme": "CANDY LAND",
+      "ticket_info": {
+        "presale": "Rp 15.000",
+        "ots": "Rp 20.000",
+        "ticket_contact_persons": [
+          {
+            "name": "Gezita",
+            "whatsapp": "087808553721",
+            "line_id": "Gezrsy"
+          },
+          {
+            "name": "Lyviana",
+            "whatsapp": "087787439482",
+            "line_id": "nastasyasahy"
+          }
+        ]
+      },
+      "performers": {
+        "guest_stars": [
+          "Thousand Sunny",
+          "LuSca",
+          "Ren-Ai"
+        ],
+        "special_performances": [
+          "Asobu Unsada",
+          "Sanggar Ketupat"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Karaoke",
+          "LCT (Lomba Cerdas Cermat)",
+          "Cosplay",
+          "Doujinshi",
+          "Kana"
+        ]
+      },
+      "events": [
+        "Obake (by Sanggar Ketupat)",
+        "Akashi Photobooth",
+        "School Cafe",
+        "Bazaar"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "The Japan Foundation, Jakarta"
+        ],
+        "sponsors": [
+          "Fruit Tea",
+          "Dapoer Mimin",
+          "Re:ON Comics",
+          "Doki Doki Otaku",
+          "INDCLTH"
+        ],
+        "media_partners": [
+          "Furabuzekai",
+          "Event Jakarta",
+          "Japanese Music ID",
+          "Share Event",
+          "Event Apaja",
+          "Event Banget",
+          "Sunday!",
+          "KAORI Nusantara",
+          "#HantuKomunitas",
+          "Islamic Otaku Community",
+          "Info Pensi",
+          "Artforia"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "081316383200 (Siti Maryam)"
+        ],
+        "line": [
+          "@etq4699r (Official LINE)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@akashisman4bekasi"
+        ],
+        "twitter": [
+          "@akashisman4bks"
+        ],
+        "facebook": [
+          "AKASHImatsuri"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20190428",
+    "Start Time": "09:00",
+    "End Date": "20190428",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
     "Subject": "Monogatari: School of Magic",
     "Location": "Kampus 3 UTY, Yogyakarta",
     "Comment": "Acara ini merupakan festival Jepang yang diselenggarakan oleh Monogatari UTY dengan tema 'School of Magic'. Berdasarkan pembaruan informasi, tanggal pelaksanaan adalah 28 April 2019.",
@@ -1917,6 +2047,74 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20190429",
+    "Start Time": "",
+    "End Date": "20190502",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "The Wibu's Day 2019",
+    "Location": "Pusat Studi Bahasa Jepang (PSBJ) FIB Universitas Padjadjaran, Jatinangor, Sumedang",
+    "Comment": "Kegiatan berlangsung selama 3 hari efektif pada 29, 30 April, dan 2 Mei 2019 (tertulis '2 Juni' pada deskripsi video, namun poster resmi dan narasi video menyatakan 29, 30 April & 2 Mei 2019).",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "the_wibus_day_2019_psbj_fib_unpad_jatinangor",
+    "location_address": "Jl. Raya Bandung Sumedang KM.21, Hegarmanah, Kec. Jatinangor, Kabupaten Sumedang, Jawa Barat 45363",
+    "location_city": "Sumedang",
+    "location_coordinate": "-6.927510188828021, 107.77620014417715",
+    "location_gmaps": "https://goo.gl/maps/S743WbswDmxuA22E9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.youtube.com/watch?v=YvNDjJmrYoo",
+      "http://himade.fib.unpad.ac.id",
+      "https://www.instagram.com/himadeunpad"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Budaya Tradisional Jepang",
+        "Gathering / Komunitas",
+        "Pameran / Ekshibisi"
+      ],
+      "organizer": [
+        "HIMADE S1 (Himpunan Mahasiswa Sastra Jepang) FIB Universitas Padjadjaran - Kabinet Fūrinkazan (Departemen Media dan Informasi)"
+      ],
+      "venue_partner": "Pusat Studi Bahasa Jepang (PSBJ) FIB Universitas Padjadjaran",
+      "theme": "Ayo Gunakan Bahasa Jepangmu dan Tunjukkan Budayamu",
+      "timeline": {
+        "event_days": [
+          "20190429",
+          "20190430",
+          "20190502"
+        ]
+      },
+      "events": [
+        "Japanese Speaking & Etiquette Immersion Day (berbicara menggunakan bahasa Jepang setidaknya satu kata per kalimat dan menerapkan aisatsu)",
+        "Dekorasi & Pameran Ornamen Budaya Jepang di PSBJ (Tanzaku/Tanabata, Daruma, Tori, Origami, Lampion, Shuuji, dan poster era Reiwa)",
+        "Papan Informasi Kosakata & Kuliner Jepang (Mading HIMADE)"
+      ],
+      "social_media": {
+        "instagram": [
+          "@himadeunpad"
+        ],
+        "line": [
+          "@himadeunpad"
+        ],
+        "website": [
+          "http://himade.fib.unpad.ac.id"
+        ],
+        "hashtags": [
+          "#HimadeBanzai",
+          "#KabinetFūrinkazan"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20190501",
     "Start Time": "10:00 AM",
     "End Date": "20190501",
@@ -1980,6 +2178,82 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20190628",
+    "Start Time": "",
+    "End Date": "20190629",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Pekan Budaya dan Bahasa Jepang (Bunkasai UNPAD) 2019",
+    "Location": "Universitas Padjadjaran, Jatinangor, Sumedang",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "bunkasai_unpad_2019_universitas_padjadjaran_jatinangor",
+    "location_address": "Jl. Raya Bandung Sumedang KM.21, Hegarmanah, Kec. Jatinangor, Kabupaten Sumedang, Jawa Barat 45363",
+    "location_city": "Sumedang",
+    "location_coordinate": "-6.927510188828021, 107.77620014417715",
+    "location_gmaps": "https://goo.gl/maps/S743WbswDmxuA22E9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.widyatama.ac.id/mahasiswa-prodi-jepang-kembali-raih-prestasi-di-ajang-bunkasai-unpad/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Musik - Singing / Anisong Competition"
+      ],
+      "organizer": [
+        "Universitas Padjadjaran (UNPAD)"
+      ],
+      "venue_partner": "Universitas Padjadjaran Jatinangor",
+      "participants": "Perguruan tinggi se-Jawa Barat",
+      "competition": {
+        "categories": [
+          {
+            "name": "Sakubun Contest",
+            "winners": {
+              "juara_3": "Raditya Jagadhita (Prodi Bahasa Jepang Universitas Widyatama)"
+            }
+          },
+          {
+            "name": "Speech Contest"
+          },
+          {
+            "name": "Choukai Contest"
+          },
+          {
+            "name": "Kana Contest"
+          },
+          {
+            "name": "Kanji Contest"
+          },
+          {
+            "name": "Shuuji Contest"
+          },
+          {
+            "name": "Karaoke Contest"
+          }
+        ]
+      },
+      "events": [
+        "Speech Contest",
+        "Sakubun Contest",
+        "Choukai Contest",
+        "Kana Contest",
+        "Kanji Contest",
+        "Shuuji Contest",
+        "Karaoke Contest"
+      ]
+    }
   },
   {
     "Start Date": "20190628",
@@ -2107,6 +2381,111 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20190720",
+    "Start Time": "",
+    "End Date": "20190721",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Japanese World 2019: Natsu no Eien no Monogatari",
+    "Location": "Fakultas Ilmu Budaya, Kampus B Universitas Airlangga, Surabaya",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "japanese_world_2019_universitas_airlangga_surabaya",
+    "location_address": "Jl. Airlangga No.4 - 6, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur 60115",
+    "location_city": "Surabaya",
+    "location_coordinate": "-7.272066910228537, 112.75870484290452",
+    "location_gmaps": "https://goo.gl/maps/VieFvrkfijTWsJAKA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/p/1LGGhK2hY4/",
+      "https://www.facebook.com/jwunair/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Niseikai Studi Kejepangan Universitas Airlangga (@jwunair)"
+      ],
+      "venue_partner": "Fakultas Ilmu Budaya, Kampus B Universitas Airlangga",
+      "theme": "Natsu no Eien no Monogatari (日本の世界)",
+      "ticket_info": {
+        "htm": "FREE ENTRY / Gratis"
+      },
+      "performers": {
+        "guest_stars": [
+          "EMKEI",
+          "moccatune."
+        ],
+        "performances": [
+          "Japan Community",
+          "Hyaku Shiki",
+          "Visola"
+        ]
+      },
+      "judges": {
+        "cosplay": [
+          "Krisna",
+          "Ocha Rosita"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Lomba Akademik",
+          "Lomba Umum",
+          "Cosplay Competition"
+        ]
+      },
+      "events": [
+        "Live Perform (Group Bands, Japanese Dances, Cosplay)",
+        "Open House ASLI JW (Obake Yashiki / Rumah Hantu, JW Cafe, Yukata-Hakama Photobooth)",
+        "Workshop",
+        "Bazaar (Education, Food & Beverages, Communities, Accessories, Merchandise)"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Cleo",
+          "Oishii Sushi",
+          "Zebra"
+        ],
+        "media_partners": [
+          "DJFM",
+          "Hai Unair",
+          "Japan Corner",
+          "KAORI Nusantara"
+        ]
+      },
+      "contact": {
+        "line": [
+          "@hul4165m"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@jwunair"
+        ],
+        "twitter": [
+          "@JWunair"
+        ],
+        "facebook": [
+          "Japanese World Unair (https://www.facebook.com/jwunair/)"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20190720",
@@ -5519,6 +5898,90 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20191123",
+    "Start Time": "",
+    "End Date": "20191124",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest 13: Animation & Short Movie Festival",
+    "Location": "CGV fX Sudirman, Jakarta Pusat",
+    "Comment": "",
+    "Online/Offline": "Both",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_13_2019_cgv_fx_sudirman_jakarta",
+    "location_address": "1 fX Sudirman, Jl. Jenderal Sudirman No.25, RT.1/RW.3, Gelora, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10270",
+    "location_city": "Jakarta Pusat",
+    "location_coordinate": "-6.224650470844681, 106.80383876886513",
+    "location_gmaps": "https://goo.gl/maps/VngFrU6Zhrn9EkGG8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://ainaki.or.id/5966-2/",
+      "https://kincir.com/movie/cinema/hellofest-13-penghargaan-nqqodc5ugunc/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Seminar / Talkshow"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "CGV fX Sudirman",
+      "edition": "13th Edition (HelloFest 13)",
+      "timeline": {
+        "submission_period": "20190720 - 20190920 (Deadline pukul 21:00 WIB)",
+        "main_event": "20191123 - 20191124"
+      },
+      "competition": {
+        "name": "Animation & Short Movie Competition #HelloFest13",
+        "rules": "Produksi minimal tahun 2017 dan belum pernah diikutsertakan di HelloFest",
+        "categories": [
+          {
+            "name": "Live Action",
+            "rules": "Durasi maksimal 10 menit"
+          },
+          {
+            "name": "Animasi",
+            "rules": "Durasi maksimal 10 menit"
+          },
+          {
+            "name": "8 Detik Pas!",
+            "rules": "Animasi maupun Live Action"
+          }
+        ],
+        "winners": {
+          "8_detik_pas_live_action": "Layanan Bintang Lima (Rizky Nur Amalia)",
+          "8_detik_pas_animation": "Nikah Yuk(s) (Daniel Calvin)",
+          "best_student_creation": "Unstring Your Heart (Sigit Hermawan)",
+          "best_horror": "Astral (Piet Patrik & Citra Marcellinus)",
+          "best_comedy": "Om Perlente: Misi Penyelamatan Maell Lee (Angga Kresna)",
+          "best_picture": "Lilly The Little Hope (Fakhri M. Ramadhan)",
+          "best_live_action": "Undian (Muthia Zahra F.)",
+          "best_character": "Bad Hair Day (Dionisius Miki P.)",
+          "best_animation": "Catus Pocus (Percolate Galactic)"
+        }
+      },
+      "events": [
+        "Screening Film Pendek (Live Action, Animasi, dan 8 Detik Pas!)",
+        "Seminar 1: 'Referensi Produksi Konten: Bukan Cuma Vlog!' (Pembicara: Yosi Mokalu & Eno Bening)",
+        "Seminar 2: 'Kisi-kisi dan Realita Terjun di Dunia Kreatif' (Pembicara: Rangga Djoned & Bayu Skak)",
+        "Penganugerahan Penghargaan HelloFest 13"
+      ],
+      "social_media": {
+        "hashtags": [
+          "#HelloFest13"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20191123",

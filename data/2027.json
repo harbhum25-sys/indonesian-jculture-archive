@@ -86,6 +86,84 @@
     }
   },
   {
+    "Start Date": "20270117",
+    "Start Time": "08:30",
+    "End Date": "20270117",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Habatake 2027 (羽ばたけ 2027): Festival Budaya & Kompetisi Bahasa Jepang se-Jawa Timur",
+    "Location": "SMA Negeri 1 Bangil, Pasuruan",
+    "Comment": "Insert to J-Event List : 20261208 17:58:33\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "habatake_2027_sman_1_bangil_pasuruan",
+    "location_address": "Jl. Bader No.3, Satakmanaruwi Lor, Kalirejo, Kec. Bangil, Pasuruan, Jawa Timur 67153",
+    "location_city": "Pasuruan",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.583296460419492, 112.79251512482816",
+    "location_gmaps": "https://maps.app.goo.gl/RJMuHXnZ79E72sbu9",
+    "links": [
+      "https://www.instagram.com/p/DgrgwHxo3eT/",
+      "https://bit.ly/pendaftaranHabatake2027"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Musik - Singing / Anisong Competition",
+        "Budaya Tradisional Jepang",
+        "Pameran / Ekshibisi"
+      ],
+      "organizer": [
+        "Perhimpunan Alumni dari Jepang (PERSADA) Jawa Timur",
+        "Forum Bahasa Asing"
+      ],
+      "venue_partner": "SMA Negeri 1 Bangil",
+      "timeline": {
+        "registration_period": "20261208 - 20270108",
+        "event_day": "20270117 (08:30 - Selesai)"
+      },
+      "ticket_info": {
+        "htm": "Gratis & Terbuka untuk Siswa SMA/SMK/MA & Mahasiswa se-Jawa Timur"
+      },
+      "competition": {
+        "registration_link": "bit.ly/pendaftaranHabatake2027",
+        "eligibility": "Siswa SMA/SMK/MA & Mahasiswa se-Jawa Timur",
+        "categories": [
+          "Hiragana & Katakana Cup",
+          "Cerdas Cermat Budaya Jepang",
+          "Lomba Karaoke",
+          "Japanese Visual Quest"
+        ]
+      },
+      "events": [
+        "Hiragana & Katakana Cup",
+        "Cerdas Cermat Budaya Jepang",
+        "Lomba Karaoke",
+        "Japanese Visual Quest",
+        "Workshop Washoku",
+        "Yosakoi",
+        "Pameran Pendidikan & Budaya"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Konsulat Jenderal Jepang di Surabaya",
+          "The Japan Foundation, Jakarta"
+        ],
+        "sponsors": [
+          "ATI (Aneka Tuna Indonesia)",
+          "Sun Bell"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270124",
     "Start Time": "",
     "End Date": "20270124",
@@ -165,6 +243,109 @@
         "Chunky Bag Crafting Workshop",
         "Community Gathering"
       ]
+    }
+  },
+  {
+    "Start Date": "20270126",
+    "Start Time": "",
+    "End Date": "20270126",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Sable Hills: Homura South East Asia Tour 2027 - Live in Jakarta",
+    "Location": "Ballroom A, B & C, Kuningan City, Jakarta Selatan",
+    "Comment": "Insert to J-Event List : 20261206 16:57:05\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "sable_hills_homura_sea_tour_2027_kuningan_city_jakarta",
+    "location_address": "Jl. Prof. DR. Satrio No.Kav. 18, Kuningan, Karet Kuningan, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12940",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.224380552599862, 106.8296140964435",
+    "location_gmaps": "https://goo.gl/maps/jQXTn8nwkt49pQdc6",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgkVGZOI6We/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Konser / Live Music",
+        "Musik - Band / Live Performance",
+        "Musik - DJ / Anisong",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Noxa Fest (@noxafest)",
+        "Aflaha Live Architects (@livearchitects.id)",
+        "Sacca Production (@saccaevents)"
+      ],
+      "venue_partner": "Ballroom A, B & C, Kuningan City",
+      "tour_name": "Homura South East Asia Tour 2027",
+      "theme": "A Celebration of Japanese Metal Music and Culture",
+      "timeline": {
+        "presale_1_open": "20261207 (12:00 WIB)",
+        "concert_date": "20270126"
+      },
+      "ticket_info": {
+        "platform": "TipTip (@tiptipid)",
+        "presale_1": {
+          "vip": "Rp 800.000 (kuota terbatas 100 tiket; termasuk Meet & Greet, Signing Session, dan Soundcheck Access)",
+          "general_admission": "Rp 300.000 (kuota terbatas)"
+        }
+      },
+      "performers": {
+        "headliner": [
+          "Sable Hills (Japan)"
+        ],
+        "supporting_acts": [
+          "Shirai Metal (BABYMETAL Tribute Performance)",
+          "Anikuma (DJ Anime)"
+        ]
+      },
+      "events": [
+        "Sable Hills Live Concert (Final Stop of Homura South East Asia Tour 2027)",
+        "VIP Meet & Greet, Signing Session & Soundcheck Access",
+        "Cosplay Photo Session with Tanjakan 13",
+        "Cosplay Meet-up & Yokai Cosplay Patrol",
+        "Japan Merch & Hobbies Marketplace (Pop Up Market)",
+        "F&B & Official Homura Merch"
+      ],
+      "sponsors_and_partners": {
+        "collaborators": [
+          "Jakarta Toys Fair (@jakartatoysfair)",
+          "Nocturnal Blazze (@nocturnalblazze)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@noxafest",
+          "@livearchitects.id",
+          "@saccaevents",
+          "@tiptipid",
+          "@jakartatoysfair",
+          "@nocturnalblazze"
+        ],
+        "hashtags": [
+          "#SableHills",
+          "#SableHillsJakarta",
+          "#HomuraTour",
+          "#HomuraSEATour2027",
+          "#LiveInJakarta",
+          "#Metalcore",
+          "#JapaneseMetal",
+          "#JRock",
+          "#KonserJakarta",
+          "#NoxaFest",
+          "#AflahaLiveArchitects",
+          "#SaccaProduction",
+          "#jakartatoysfair"
+        ]
+      }
     }
   },
   {
@@ -439,6 +620,72 @@
     "Reminder Date": "",
     "Reminder Time": "",
     "Importance": "",
+    "Subject": "IDOL STAGE BANDUNG 2027: CHORUS-PRISM",
+    "Location": "Poltekpar NHI Bandung, Bandung",
+    "Comment": "Insert to J-Event List : 20261210 11:12:53\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "idol_stage_bandung_2027_chorus_prism_poltekpar_nhi_bandung",
+    "location_address": "Jl. Dr. Setiabudi No.186, Hegarmanah, Kec. Cidadap, Kota Bandung, Jawa Barat 40141",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.868351720849257, 107.59376331231569",
+    "location_gmaps": "https://maps.app.goo.gl/uMEnbqjvVMG8EHPJA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/Dgu7lgvTvsG/",
+      "https://www.instagram.com/chorusella.ofc/p/DgZmDyrEQmE/",
+      "https://www.instagram.com/chorusella.ofc/p/DgZ6YGso0tJ/",
+      "https://www.instagram.com/chorusella.ofc/p/Dgeog-gEVrK/",
+      "https://www.instagram.com/chorusella.ofc/p/DgfKwaIkcOc/",
+      "https://www.instagram.com/chorusella.ofc/p/DgpSsooEWhf/",
+      "https://www.instagram.com/chorusella.ofc/p/DgulPFwI18j/",
+      "https://www.instagram.com/chorusella.ofc/p/Dgu7lgvTvsG/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Idol / Dance Cover",
+        "Festival / Matsuri"
+      ],
+      "organizer": [
+        "Idol Stage (@idolstage.id)",
+        "KizunaCon (@kizunacon.id)"
+      ],
+      "venue_partner": "Poltekpar NHI Bandung",
+      "theme": "CHORUS-PRISM",
+      "performers": {
+        "idol_groups": [
+          "Chorusella (@chorusella.ofc)",
+          "Kohi Sekai",
+          "Hira Doki",
+          "Karafury",
+          "Minerva Land"
+        ],
+        "notes": "Terdapat 2 grup idol lain pada poster pengumuman di grid yang logo/namanya terpotong sebagian sehingga belum teridentifikasi secara pasti."
+      },
+      "events": [
+        "Idol Group Performance"
+      ],
+      "social_media": {
+        "instagram": [
+          "@idolstage.id",
+          "@kizunacon.id",
+          "@chorusella.ofc"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270320",
+    "Start Time": "",
+    "End Date": "20270321",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
     "Subject": "KIZUNA CON 2027",
     "Location": "Graha I Gede Ardika Poltekpar NHI Bandung",
     "Comment": "Insert to J-Event List : 20261125 17:49:43\n",
@@ -696,38 +943,103 @@
           "Live Nation",
           "TEM Presents"
         ],
-        "ticket_sales": {
-          "general_on_sale": "Sabtu, 12 Desember 2026, pukul 14.00 WIB",
-          "official_website": "https://larc-en-ciel-jakarta.com/",
-          "ticketing_partner": "tiket.com",
-          "presale_notes": "Pantau akun promotor untuk potensi jadwal fanclub presale (LE-CIEL / Digital LE-CIEL) maupun sponsor/bank presale 1–2 hari sebelum General On-Sale.",
-          "terms_and_conditions": {
-            "purchase_limit": "Maksimal 6 tiket per akun (1 alamat email & 1 nomor telepon)",
-            "refund_policy": "Tiket yang sudah dibeli tidak dapat ditukar atau di-refund",
-            "additional_fees": "Harga tiket belum termasuk Pajak 10%, Biaya Platform 6%, dan biaya lainnya",
-            "identity_requirement": "Pembelian wajib menggunakan data yang sah dan benar sesuai kartu identitas resmi (KK/KTP/SIM/Paspor)",
-            "wristband_redemption": {
-              "schedule": "Diinformasikan menyusul",
-              "self_collection": "Wajib membawa kartu identitas asli dan e-Voucher dari tiket.com",
-              "representative_collection": "Wajib membawa Surat Kuasa yang ditandatangani di atas materai Rp 10.000 oleh pihak yang diwakili, e-Voucher, serta fotokopi identitas pemesan tiket"
-            },
-            "event_day_entry": {
-              "required_documents": "Wajib membawa kartu identitas asli dengan foto (KK/KTP/SIM/Paspor) beserta gelang tiket (wristband)",
-              "re_entry_policy": "Tidak diperbolehkan keluar-masuk area konser (no re-entry)",
-              "age_restrictions": "Anak di bawah usia 3 tahun tidak diperbolehkan masuk; anak di bawah usia 14 tahun wajib didampingi",
-              "accessibility": "Tempat duduk berkebutuhan khusus / pengguna kursi roda (wheelchair) hanya tersedia di kategori CAT 3 & CAT 5"
-            },
-            "bag_policy": {
-              "max_size": "Ukuran tas tidak boleh melebihi ukuran A4 (210 mm x 297 mm)",
-              "multiple_bags": "Pengunjung yang membawa lebih dari 1 tas wajib menitipkannya di konter penitipan"
-            },
-            "prohibited_items": [
-              "Alat rekam profesional (GoPro dan sejenisnya), kamera profesional, serta tablet",
-              "Alkohol, rokok jenis apa pun, serta makanan dan minuman dari luar",
-              "Benda yang bersifat mudah meledak atau berapi",
-              "Bahan mudah terbakar (termasuk alkohol, bensin, minyak tanah, cologne/parfum)",
-              "Benda kasual mencurigakan yang dapat dijadikan senjata atau proyektil (barang kaca, peralatan/perkakas, bahan kimia, bubuk mencurigakan, payung, tongkat swafoto/selfie stick, serta berbagai jenis tiang atau tripod)"
+        "official_announcement": {
+          "tour_name": "L'Arc~en~Ciel 35th L'Anniversary TOUR -BEYOND- in JAKARTA",
+          "date": "20270327",
+          "venue": "Stadion Madya, Gelora Bung Karno, Jakarta",
+          "promoters": [
+            "Live Nation",
+            "TEM Presents"
+          ],
+          "seating_and_pricing": {
+            "currency": "IDR",
+            "seating_system": "All Numbered Seating",
+            "notes": [
+              "Harga tiket belum termasuk Pajak Pemerintah 10%, Biaya Platform Tiket 6%, dan biaya lainnya yang berlaku.",
+              "Denah tempat duduk dapat berubah sewaktu-waktu dan hanya bersifat ilustrasi visual.",
+              "Terdapat potensi pandangan terhalang (block view) oleh delay towers dan area Front of House (FOH)."
+            ],
+            "tiers": [
+              {
+                "category": "CAT 1",
+                "price": 4250000,
+                "tax_10_percent": 425000,
+                "fee_6_percent": 255000,
+                "total_price": 4930000,
+                "type": "Numbered Seating",
+                "position": "Area lapangan tengah paling depan langsung menghadap panggung (di depan FOH)"
+              },
+              {
+                "category": "CAT 2 (A & B)",
+                "price": 3500000,
+                "tax_10_percent": 350000,
+                "fee_6_percent": 210000,
+                "total_price": 4060000,
+                "type": "Numbered Seating",
+                "position": "Area lapangan sisi kiri (2A) dan kanan (2B) mengapit CAT 1 dan FOH"
+              },
+              {
+                "category": "CAT 3 (A & B)",
+                "price": 2750000,
+                "tax_10_percent": 275000,
+                "fee_6_percent": 165000,
+                "total_price": 3190000,
+                "type": "Numbered Seating",
+                "position": "Area tribun samping depan sisi kiri (3A) dan kanan (3B), tersedia akses/kursi khusus pengguna kursi roda (wheelchair)"
+              },
+              {
+                "category": "CAT 4",
+                "price": 2500000,
+                "tax_10_percent": 250000,
+                "fee_6_percent": 150000,
+                "total_price": 2900000,
+                "type": "Numbered Seating",
+                "position": "Area lapangan bagian belakang di belakang area FOH dan CAT 2"
+              },
+              {
+                "category": "CAT 5 (A & B)",
+                "price": 1750000,
+                "tax_10_percent": 175000,
+                "fee_6_percent": 105000,
+                "total_price": 2030000,
+                "type": "Numbered Seating",
+                "position": "Area tribun samping belakang sisi kiri (5A) dan kanan (5B), tersedia akses/kursi khusus pengguna kursi roda (wheelchair)"
+              }
             ]
+          },
+          "ticket_sales": {
+            "general_on_sale": "20261212 14:00 WIB",
+            "official_website": "https://larc-en-ciel-jakarta.com/",
+            "ticketing_partner": "tiket.com",
+            "presale_notes": "Pantau akun promotor untuk potensi jadwal fanclub presale (LE-CIEL / Digital LE-CIEL) maupun sponsor/bank presale 1-2 hari sebelum General On-Sale.",
+            "terms_and_conditions": {
+              "purchase_limit": "Maksimal 6 tiket per akun (1 alamat email & 1 nomor telepon)",
+              "refund_policy": "Tiket yang sudah dibeli tidak dapat ditukar atau di-refund",
+              "additional_fees": "Harga tiket belum termasuk Pajak 10%, Biaya Platform 6%, dan biaya lainnya",
+              "identity_requirement": "Pembelian wajib menggunakan data yang sah dan benar sesuai kartu identitas resmi (KK/KTP/SIM/Paspor)",
+              "wristband_redemption": {
+                "schedule": "Diinformasikan menyusul",
+                "self_collection": "Wajib membawa kartu identitas asli dan e-Voucher dari tiket.com",
+                "representative_collection": "Wajib membawa Surat Kuasa yang ditandatangani di atas materai Rp 10.000 oleh pihak yang diwakili, e-Voucher, serta fotokopi identitas pemesan tiket"
+              },
+              "event_day_entry": {
+                "required_documents": "Wajib membawa kartu identitas asli dengan foto (KK/KTP/SIM/Paspor) beserta gelang tiket (wristband)",
+                "re_entry_policy": "Tidak diperbolehkan keluar-masuk area konser (no re-entry)",
+                "age_restrictions": "Anak di bawah usia 3 tahun tidak diperbolehkan masuk; anak di bawah usia 14 tahun wajib didampingi",
+                "accessibility": "Tempat duduk berkebutuhan khusus / pengguna kursi roda (wheelchair) hanya tersedia di kategori CAT 3 & CAT 5"
+              },
+              "bag_policy": {
+                "max_size": "Ukuran tas tidak boleh melebihi ukuran A4 (210 mm x 297 mm)",
+                "multiple_bags": "Pengunjung yang membawa lebih dari 1 tas wajib menitipkannya di konter penitipan"
+              },
+              "prohibited_items": [
+                "Alat rekam profesional (GoPro dan sejenisnya), kamera profesional, serta tablet",
+                "Alkohol, rokok jenis apa pun, serta makanan dan minuman dari luar",
+                "Benda yang bersifat mudah meledak atau berapi",
+                "Bahan mudah terbakar (termasuk alkohol, bensin, minyak tanah, cologne/parfum)",
+                "Benda kasual mencurigakan yang dapat dijadikan senjata atau proyektil (barang kaca, peralatan/perkakas, bahan kimia, bubuk mencurigakan, payung, tongkat swafoto/selfie stick, serta berbagai jenis tiang atau tripod)"
+              ]
+            }
           }
         }
       },

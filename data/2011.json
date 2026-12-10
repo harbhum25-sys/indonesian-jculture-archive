@@ -370,7 +370,8 @@
     "location_coordinate": "",
     "location_gmaps": "",
     "links": [
-      "https://japanesestation.com/community/local-profiles/sekar-khatulistiwa-solois-indonesia-yang-terinspirasi-oleh-yui"
+      "https://japanesestation.com/community/local-profiles/sekar-khatulistiwa-solois-indonesia-yang-terinspirasi-oleh-yui",
+      "https://www.youtube.com/watch?v=hxvktTKzvrk"
     ],
     "location_country": "Indonesia",
     "date_precision": "day",
@@ -4537,6 +4538,92 @@
           "Littletrees",
           "Veints",
           "Fakestar"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20110730",
+    "Start Time": "",
+    "End Date": "20110731",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Sen Yuurei Matsuri (SENYUUM) 2011",
+    "Location": "Pluit Village Mall",
+    "Comment": "Audisi band dilaksanakan pada Minggu, 17 Juli 2011 pukul 13:00 - 18:00 WIB di Studio Omahku, Kebon Jeruk, Jakarta Barat.",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "sen_yuurei_matsuri_senyuum_2011_jakarta",
+    "location_address": "Jl. Pluit Indah No.12, RW.4, Pluit, Kec. Penjaringan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14450",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.116351959329845, 106.78964039644276",
+    "location_gmaps": "https://goo.gl/maps/2pmEf5PHtcXj8c8F9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/NCnohatsuyuki/?_rdc=1&_rdr",
+      "https://web.facebook.com/share/1AZqq8skfE/",
+      "https://www.google.com/maps/d/viewer?mid=1HzdKm8QJ1fkGq3TcpY2tbVae71E&hl=en&doflg=ptk&ie=UTF8&msa=0&ll=-6.192884015075068%2C106.7878385&z=16"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance"
+      ],
+      "organizer": [
+        "Nihon Club (NC no Hatsuyuki)"
+      ],
+      "timeline": {
+        "band_registration_period": "20110504 - 20110714",
+        "band_audition": "20110717 (13:00 - 18:00 WIB, daftar ulang 12:30 - 17:00 WIB)",
+        "main_event": "20110730 - 20110731"
+      },
+      "audition_venue": {
+        "name": "Studio Omahku",
+        "address": "Taman Mutiara Prima Blok E/1, Jl. Gilisampeng, Kebon Jeruk, Jakarta Barat 11530",
+        "coordinate": "-6.192884015075068, 106.7878385",
+        "gmaps": "https://www.google.com/maps/d/viewer?mid=1HzdKm8QJ1fkGq3TcpY2tbVae71E&hl=en&doflg=ptk&ie=UTF8&msa=0&ll=-6.192884015075068%2C106.7878385&z=16"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Audisi Band SENYUUM 2011",
+            "selected_bands_count": 5,
+            "registration_fee": "Rp 60.000 (dibayar saat daftar ulang audisi)",
+            "registration_email": "comp.senyuum@gmail.com",
+            "rules": [
+              "Mengirim CV berisi member profile (beserta foto), contact person, pengalaman manggung, lagu yang dibawakan, dan band yang di-cover ke comp.senyuum@gmail.com dengan subjek '[BAND]namaband'",
+              "Sistem audisi first-come-first-serve berdasarkan urutan daftar ulang",
+              "Membawakan 2 lagu cover Jepang (soundtrack anime atau lagu Jepang lainnya) dengan durasi maksimal 10 menit",
+              "5 band terpilih wajib membawakan lagu yang sama pada hari-H Sen Yuurei Matsuri (30 - 31 Juli 2011)"
+            ],
+            "contact_person": {
+              "name": "Lenne",
+              "phone": "0818835708"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Audisi Band SENYUUM 2011 (17 Juli 2011)",
+        "Sen Yuurei Matsuri (30 - 31 Juli 2011)"
+      ],
+      "contact": {
+        "phone": [
+          "0818835708 (Lenne)"
+        ],
+        "email": [
+          "comp.senyuum@gmail.com"
+        ]
+      },
+      "social_media": {
+        "facebook": [
+          "NC no Hatsuyuki (https://web.facebook.com/NCnohatsuyuki/)"
         ]
       }
     }

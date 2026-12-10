@@ -834,6 +834,266 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20140503",
+    "Start Time": "10:00",
+    "End Date": "20140504",
+    "End Time": "21:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "JAKARTA HOBBYFEST 2.0",
+    "Location": "PRJ Kemayoran (Gambir Expo), Jakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "jakarta_hobbyfest_2_0_2014_prj_kemayoran_gambir_expo",
+    "location_address": "Jl. Benyamin Sueb No.12, RT.2, Pademangan Tim., Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14410",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.146943227986942, 106.84681185640488",
+    "location_gmaps": "https://goo.gl/maps/xS7djtgGtopDEHkR9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/18vdH8jFJ6/",
+      "https://www.facebook.com/events/671452532890968/",
+      "http://hobbyfest.blogspot.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Idol / Dance Cover",
+        "Musik - J-Song Competition",
+        "Bazaar / Market",
+        "Doujin / Creator Market",
+        "Pameran / Exhibition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Inotaku Enterprise",
+        "JIExpo",
+        "Komunitas Harajuku Cosplay Indonesia (KHCI)"
+      ],
+      "venue_partner": "PRJ Kemayoran (Gambir Expo)",
+      "edition": "2.0",
+      "theme": "Hobbies, Toys, Doujin, & Communities Gathering",
+      "ticket_info": {
+        "htm": "Rp 30.000 / orang (On The Spot)",
+        "target_audience": "Terbuka untuk umum, cosplayer, komunitas hobi, pelajar, keluarga"
+      },
+      "tenant_info": {
+        "doujin_market_stand": "Gratis sewa (unit terbatas; untuk produk doujin, fan-art, poster)",
+        "community_stand": "Gratis sewa (unit terbatas beserta fasilitasnya)",
+        "products_featured": [
+          "Gunpla",
+          "Nendoroid",
+          "Action Figure",
+          "Anime Fashion",
+          "Toys",
+          "Clay & Crafting",
+          "Doujinshi",
+          "Fan-art"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Lomba Karaoke",
+          "Chika Fanart Contest",
+          "KHCI Photo Contest",
+          "Cosdance Contest (Cosplay Dance Contest)",
+          "Cosplay Got Talent (Cosplay Contest - Singles & Teams)",
+          "Cosstreet Day 1",
+          "Cosstreet Day 2"
+        ]
+      },
+      "events": [
+        "Doujin Market",
+        "Community Exhibition & Gathering",
+        "Cosplay Got Talent (Singles & Teams)",
+        "Cosstreet (Day 1 & Day 2)",
+        "Cosdance Contest",
+        "Lomba Karaoke & Free Karaoke Facility",
+        "Chika Fanart Contest",
+        "KHCI Photo Contest",
+        "Workshop, Tutorial & Hobby Collection Showcase",
+        "Flashmob & Giveaway"
+      ],
+      "community_stands": [
+        "KOPAJA (Komunitas Pecinta Anime Jakarta)",
+        "Osiris",
+        "IHSAN CAPITAL",
+        "Anime Manga Haven KASKUS",
+        "J-FOX Community",
+        "CHAFF",
+        "KAORI Nusantara",
+        "Animeindo",
+        "DNA (Design n Art)",
+        "ITASHA INDONESIA"
+      ],
+      "doujin_market_circles": {
+        "confirmed": [
+          "Avogatto",
+          "FORTE.am",
+          "Euforia Visual Works",
+          "Squash Alternative Works",
+          "Figure Photo Studio",
+          "Arteza Sketzuela",
+          "446 Arch Dougras",
+          "Ikemoki"
+        ],
+        "waiting_list": [
+          "Caravel Circle",
+          "CYANO",
+          "J-FOX ANIMANGA",
+          "Reverie Visual Work",
+          "NextHeaven",
+          "Raincity Artholic"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "0856-202-1010 (Pendaftaran Stand)",
+          "081-812-9869 (Pendaftaran Stand & Media Partner)"
+        ],
+        "email": [
+          "khcionline1@gmail.com"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "@khcitwit"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20140509",
+    "Start Time": "08:00",
+    "End Date": "20140510",
+    "End Time": "17:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Pekan Bahasa dan Kebudayaan Jepang (Bunkasai) Ke-40 (Dai 40-kai Bandon Nihongo Nihon Bunkasai)",
+    "Location": "Aula Pusat Studi Bahasa Jepang (Nihongo Sentaa Koudou), Jurusan Sastra Jepang FIB Universitas Padjadjaran, Jatinangor, Sumedang",
+    "Comment": "Seluruh susunan acara pada buklet resmi menggunakan bahasa Jepang dan telah diterjemahkan ke bahasa Indonesia dengan mempertahankan istilah khusus Jepang dalam romaji.",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "bunkasai_ke_40_2014_psbj_fib_unpad_jatinangor",
+    "location_address": "Jl. Raya Bandung Sumedang KM. 21, Hegarmanah, Kec. Jatinangor",
+    "location_city": "Kabupaten Sumedang",
+    "location_country": "Indonesia",
+    "location_coordinate": "",
+    "location_gmaps": "",
+    "links": [
+      "https://www.unpad.ac.id/agenda/pekan-bahasa-dan-kebudayaan-jepang-bunkasai-ke-40/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Seminar / Talkshow",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "Panitia Pekan Bahasa dan Kebudayaan Jepang Ke-40 (Dai 40-kai Nihongo Nihon Bunkasai Iin)",
+        "Jurusan Sastra Jepang Fakultas Ilmu Budaya Universitas Padjadjaran (Ketua Pelaksana / Jikkou Iinchou: Puspa Mirani)"
+      ],
+      "venue_partner": "Aula Pusat Studi Bahasa Jepang (Nihongo Sentaa Koudou), Universitas Padjadjaran",
+      "edition": "40th Edition (Dai 40-kai Bandon Nihongo Nihon Bunkasai)",
+      "rundown": {
+        "day_1_20140509": {
+          "08:00 - 08:30": "Upacara Pembukaan (Kaikaishiki) - Laporan Ketua Pelaksana (Jikkou Iinchou), sambutan perwakilan The Japan Foundation, sambutan Dekan FIB Unpad, dan sambutan Wakil Dekan III FIB Unpad",
+          "08:30 - 09:00": "Penampilan mahasiswa Universitas Kristen Maranatha (Maranataa Kirisuto Daigaku)",
+          "09:15 - 09:45": "Presentasi (Happyoukai) oleh mahasiswa Universitas Kristen Maranatha dan Universitas Padjadjaran",
+          "09:45 - 10:45": "Lomba Mengarang Bahasa Jepang (Sakubun Kontesuto - Grup A dan Grup B)",
+          "10:45 - 11:30": "Lomba Menyimak Bahasa Jepang (Choukai Kontesuto - Grup A dan Grup B)",
+          "11:30 - 13:00": "Istirahat (Kyuukei)",
+          "13:00 - 14:00": "Lomba Kanji (Kanji Kontesuto - Grup A dan Grup B)",
+          "14:00 - 14:30": "Ceramah dan Demonstrasi Kaligrafi Jepang (Shuuji no Kouen oyobi Jitsuen)",
+          "14:30 - 15:30": "Lomba Kaligrafi Jepang (Shuuji Kontesuto)"
+        },
+        "day_2_20140510": {
+          "08:30 - 11:30": "Lomba Pidato Bahasa Jepang (Supiichi Kontesuto - Grup A dan Grup B) serta penampilan pembacaan cerita/puisi oleh pemenang Lomba Membaca Nyaring (Roudoku Kontesuto)",
+          "11:30 - 12:30": "Gelar Wicara mengenai Pengalaman Studi di Jepang (Nihon de no Ryuugaku Keiken ni tsuite no Tooku Shoo)",
+          "12:30 - 13:30": "Lomba Kana (Kana Kontesuto)",
+          "13:30 - 14:00": "Istirahat (Kyuukei)",
+          "14:00 - 15:00": "Demonstrasi Karate (Karate no Demonsutoreeshon)",
+          "15:00 - 16:30": "Pengumuman Hasil Lomba dan Upacara Penyerahan Hadiah (Kontesuto Kekka Happyou oyobi Shouhin Juyoshiki), dilanjutkan penampilan tari tradisional Jepang (Dentouteki Buyou) dan paduan suara (Gasshoudan) oleh mahasiswa dan dosen",
+          "16:30 - 17:00": "Upacara Penutupan (Heikaishiki)"
+        }
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Lomba Mengarang Bahasa Jepang (Sakubun Kontesuto)",
+            "divisions": [
+              "Grup A",
+              "Grup B"
+            ]
+          },
+          {
+            "name": "Lomba Menyimak Bahasa Jepang (Choukai Kontesuto)",
+            "divisions": [
+              "Grup A",
+              "Grup B"
+            ]
+          },
+          {
+            "name": "Lomba Kanji (Kanji Kontesuto)",
+            "divisions": [
+              "Grup A",
+              "Grup B"
+            ]
+          },
+          {
+            "name": "Lomba Kaligrafi Jepang (Shuuji Kontesuto)"
+          },
+          {
+            "name": "Lomba Pidato Bahasa Jepang (Supiichi Kontesuto)",
+            "divisions": [
+              "Grup A",
+              "Grup B"
+            ]
+          },
+          {
+            "name": "Lomba Kana (Kana Kontesuto)"
+          }
+        ]
+      },
+      "events": [
+        "Upacara Pembukaan (Kaikaishiki) & Penutupan (Heikaishiki)",
+        "Penampilan Mahasiswa Universitas Kristen Maranatha",
+        "Presentasi Mahasiswa (Happyoukai) Unpad & UK Maranatha",
+        "Kompetisi Bahasa Jepang (Sakubun, Choukai, Kanji, Shuuji, Supiichi, Kana)",
+        "Ceramah & Demonstrasi Shuuji",
+        "Penampilan Pemenang Lomba Membaca Nyaring (Roudoku)",
+        "Talkshow Pengalaman Studi di Jepang (Ryuugaku)",
+        "Demonstrasi Karate",
+        "Penampilan Tari Tradisional Jepang (Dentouteki Buyou) & Paduan Suara (Gasshoudan)"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "The Japan Foundation",
+          "Perguruan tinggi penyelenggara pendidikan bahasa Jepang di Bandung"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "(022) 7796388"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20140509",
     "Start Time": "12:00 AM",
     "End Date": "20140512",
@@ -1612,6 +1872,132 @@
     "location_country": "Japan",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20140921",
+    "Start Time": "09:00",
+    "End Date": "20140921",
+    "End Time": "16:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Japan, Osaka Study Abroad Fair 2014",
+    "Location": "Sasana Budaya Ganesha (SABUGA) ITB - Convention Hall, Bandung",
+    "Comment": "Babak penyisihan untuk kompetisi diselenggarakan terlebih dahulu di wilayah Bandung, Jakarta, D.I. Yogyakarta, dan sekitarnya sebelum babak final di Sabuga ITB.",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "japan_osaka_study_abroad_fair_2014_sabuga_itb_bandung",
+    "location_address": "Sasana Budaya Ganesha (Sabuga) ITB, Jl. Ganesa No. 7, Lb. Siliwangi, Kec. Coblong, Kota Bandung, Jawa Barat 40132",
+    "location_city": "Bandung",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.885978811836955, 107.60837528295438",
+    "location_gmaps": "https://goo.gl/maps/Smwwx2bReLguTG92A",
+    "links": [
+      "https://osakastudyfair.weebly.com/about-the-fair.html",
+      "http://www.osakastudyfair.weebly.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Pameran / Ekshibisi",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Seminar / Talkshow",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "OISEC (Osaka Prefectural Internationalization Strategy Executive Committee)",
+        "OFIX (Osaka Foundation of International Exchange)",
+        "Okatos Hero Real Estate Co., Ltd. (Japan)",
+        "PT Okatos Hero Mandiri (Indonesia)"
+      ],
+      "venue_partner": "Sasana Budaya Ganesha (SABUGA) ITB - Convention Hall",
+      "ticket_info": {
+        "htm": "Gratis (Terbuka untuk umum)"
+      },
+      "performers": {
+        "special_guest_star": [
+          "Lumina Scarlet"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Final Japanese Speech Contest",
+            "notes": "Babak penyisihan diselenggarakan di wilayah Bandung, Jakarta, D.I. Yogyakarta, dan sekitarnya"
+          },
+          {
+            "name": "Final Rodoku Contest",
+            "notes": "Babak penyisihan diselenggarakan di wilayah Bandung, Jakarta, D.I. Yogyakarta, dan sekitarnya"
+          },
+          {
+            "name": "Final Japanese Culture Performance Contest",
+            "notes": "Babak penyisihan diselenggarakan di wilayah Bandung, Jakarta, D.I. Yogyakarta, dan sekitarnya"
+          },
+          {
+            "name": "Final Cosplay Contest"
+          }
+        ]
+      },
+      "events": [
+        "Pameran Pendidikan dari Osaka (Sekolah Bahasa Jepang, Sekolah Kejuruan, dan Universitas)",
+        "Seminars",
+        "Games",
+        "Final Japanese Speech Contest",
+        "Final Rodoku Contest",
+        "Final Japanese Culture Performance Contest",
+        "Final Cosplay Contest",
+        "Special Guest Star Performance by Lumina Scarlet"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Pemerintah Prefektur Osaka (大阪府)",
+          "Konsulat Jenderal Republik Indonesia Osaka - Jepang",
+          "Dinas Pendidikan Provinsi Jawa Barat",
+          "JETRO Osaka",
+          "Embassy of Japan in Indonesia",
+          "JASSO (Japan Student Services Organization)",
+          "JJC (The Jakarta Japan Club)",
+          "The Japan Foundation"
+        ],
+        "sponsors": [
+          "Mandom",
+          "Gatsby",
+          "Pixy",
+          "Morinaga",
+          "Kinokuniya",
+          "Mirai",
+          "Gekikara Ramen"
+        ],
+        "media_partners": [
+          "Animonster",
+          "OHM (Okatos Hero Magazine)",
+          "CBL",
+          "Inspira TV",
+          "Japanese Station"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "(022) 6165-2745"
+        ],
+        "email": [
+          "osakastudyfair@gmail.com"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "@OsakaStudyFair"
+        ],
+        "website": [
+          "http://www.osakastudyfair.weebly.com"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20140927",

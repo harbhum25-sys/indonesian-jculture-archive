@@ -1981,6 +1981,92 @@
   },
   {
     "Start Date": "20130630",
+    "Start Time": "",
+    "End Date": "20130630",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "JAKARTA ONE PIECE COSPLAY PARTY",
+    "Location": "PRJ Kemayoran (Jakarta Fair 2013), Jakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "jakarta_one_piece_cosplay_party_2013_prj_kemayoran",
+    "location_address": "Jl. Benyamin Sueb No.12, RT.2, Pademangan Tim., Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14410",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.146943227986942, 106.84681185640488",
+    "location_gmaps": "https://goo.gl/maps/xS7djtgGtopDEHkR9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/14yRBJ8YGpo/",
+      "https://www.facebook.com/events/393593024084763/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Komunitas Cosplay Indonesia (KCI)",
+        "Komunitas Harajuku Cosplay Indonesia (KHCI)",
+        "One Piece Lover Indonesia"
+      ],
+      "directed_by": "Inotaku Enterprise",
+      "supported_by": [
+        "Jakarta International Expo (JIExpo)"
+      ],
+      "venue_partner": "PRJ Kemayoran (Bagian dari Jakarta Fair 2013)",
+      "theme": "One Piece Cosplay Party",
+      "cosplay_teams": [
+        "Going Merry Cosplay Team",
+        "Machipot Indonesia",
+        "V Cosplay Team",
+        "Shadow Cosplay Team"
+      ],
+      "music_performers": [
+        "IKEI with Imsoniacs",
+        "MEA Visualism",
+        "Ohayou",
+        "Saeko"
+      ],
+      "competition": {
+        "categories": [
+          {
+            "name": "Cosplay Contest",
+            "grand_prize": "1 Unit Sepeda Motor Minerva GTR 150"
+          },
+          {
+            "name": "Coswalk"
+          }
+        ]
+      },
+      "events": [
+        "Cosplay Contest",
+        "Coswalk",
+        "Cosplay Cabaret",
+        "Cosplay Parade",
+        "Band Performance",
+        "Dancer Performance",
+        "Bon Odori",
+        "Flashmob",
+        "Games"
+      ],
+      "partners": [
+        "Tanpopo Costume Maker"
+      ]
+    }
+  },
+  {
+    "Start Date": "20130630",
     "Start Time": "9:00 AM",
     "End Date": "20130630",
     "End Time": "7:00 PM",
@@ -2676,6 +2762,76 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20130922",
+    "Start Time": "",
+    "End Date": "20130922",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Japan, Osaka Study Abroad & Job Fair 2013",
+    "Location": "Balai Kartini, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "japan_osaka_study_abroad_and_job_fair_2013_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6, RT.6/RW.3, Kuningan Timur, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234221253144067, 106.8255054847978",
+    "location_gmaps": "https://goo.gl/maps/YUTmU7R2DxazTcxu7",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.youtube.com/watch?v=qD08Wod-0Eo",
+      "https://www.youtube.com/watch?v=5ikTov0rCAM"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Pameran / Ekshibisi",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "OISEC (Osaka Prefectural Internationalization Strategy Executive Committee)",
+        "OFIX (Osaka Foundation of International Exchange)",
+        "PT Okatos Hero Mandiri (Okatos Hero Groups)"
+      ],
+      "venue_partner": "Balai Kartini",
+      "performers": {
+        "cultural_performances": [
+          {
+            "name": "Souran Gumi Unikom (Bandung)",
+            "performance": "Souran Samurai Odori"
+          }
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Final Speech Contest Bahasa Jepang"
+          },
+          {
+            "name": "Japanese Culture Performance Contest"
+          }
+        ]
+      },
+      "events": [
+        "Pameran Pendidikan Osaka (Universitas, Kolese, dan Sekolah Bahasa Jepang)",
+        "Job Fair Perusahaan Jepang asal Osaka",
+        "Final Speech Contest Bahasa Jepang",
+        "Japanese Culture Performance Contest"
+      ],
+      "sponsors_and_partners": {
+        "media_partners": [
+          "Kompas TV Bandung (Pra-event di beberapa sekolah dan universitas)"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20130929",
     "Start Time": "9:00 AM",
     "End Date": "20130929",
@@ -3058,6 +3214,199 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20131102",
+    "Start Time": "10:00",
+    "End Date": "20131103",
+    "End Time": "22:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HOT EVENT 2013",
+    "Location": "Area Gambir Expo, Arena PRJ Kemayoran (Pintu 2), Jakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hot_event_2013_gambir_expo_prj_kemayoran_jakarta",
+    "location_address": "Jl. Benyamin Sueb No.12, RT.2, Pademangan Tim., Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14410",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.146943227986942, 106.84681185640488",
+    "location_gmaps": "https://goo.gl/maps/xS7djtgGtopDEHkR9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/1CemKhc8Tt/",
+      "https://www.facebook.com/events/157730127767392/",
+      "http://thehotevent.blogspot.com/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - J-Song Competition",
+        "Bazaar / Market",
+        "Doujin / Creator Market",
+        "Esports / Games",
+        "Pameran / Exhibition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Inotaku Enterprise",
+        "JIExpo"
+      ],
+      "powered_by": [
+        "Komunitas Harajuku Cosplay Indonesia (KHCI)",
+        "Komunitas Cosplay Indonesia (KCI)"
+      ],
+      "venue_partner": "Area Gambir Expo, Arena PRJ Kemayoran",
+      "edition": "3rd Annual Event (2013)",
+      "theme": "The Best Indonesian Otakus Event (Hobbies - Otaku - Toys - Events)",
+      "guest_stars_and_performers": [
+        "IKEI with Insomniacs",
+        "MEA",
+        "Origami",
+        "THE",
+        "V Cosplay Team"
+      ],
+      "ticket_info": {
+        "htm": "Rp 35.000 / orang (On The Spot)"
+      },
+      "tenant_info": {
+        "free_stand_categories": [
+          "Kolektor Hobi",
+          "Doujin Market Community (DMC)",
+          "Club & Komunitas Unik / Kreatif"
+        ],
+        "bazaar_and_exhibition_tenants": [
+          "Jo D'Eagle",
+          "Laritz Shop",
+          "Little Bubu",
+          "Gonzo",
+          "Metamorphosis",
+          "Multi Toys",
+          "Oniguru",
+          "Otakufren",
+          "Smartyhands",
+          "Suki Bento",
+          "Takeshitako",
+          "Takoichi",
+          "ZKomik"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Cosplay Contest",
+            "prize": "Rp 2.000.000"
+          },
+          {
+            "name": "Gyaru Ulzzang Contest",
+            "prize": "Rp 1.000.000"
+          },
+          {
+            "name": "Cosstreet Terhoror",
+            "prize": "Rp 500.000"
+          },
+          {
+            "name": "Karaoke Contest"
+          },
+          {
+            "name": "Chika Fan-Art Contest"
+          },
+          {
+            "name": "Coswalk Contest"
+          },
+          {
+            "name": "Halloween Cosplay Contest"
+          },
+          {
+            "name": "Indonesia Cosplay Idol"
+          },
+          {
+            "name": "Lomba Makan Ramen Pedez"
+          },
+          {
+            "name": "Touhou Game Tournament"
+          },
+          {
+            "name": "Cardfight!! Vanguard Battle Tournament"
+          },
+          {
+            "name": "Cosplay Roleplay Games"
+          }
+        ]
+      },
+      "events": [
+        "Otaku Toys & Merchandise Super Sale",
+        "Cosplay, Harajuku & Anime Fashion Accessories Sale",
+        "Bands Mini Concert",
+        "Indonesia Cosplay Idol",
+        "Cosplay Contest & Coswalk Contest",
+        "Cosstreet Terhoror & Halloween Cosplay Contest",
+        "Gyaru Ulzzang Contest",
+        "Karaoke Contest & Free Singing/Karaoke",
+        "Chika Fan-Art Contest",
+        "Lomba Makan Ramen Pedez",
+        "Touhou Game Tournament",
+        "Cardfight!! Vanguard Battle Tournament",
+        "Cosplay Roleplay Games",
+        "Doujin & FanArt Market & Community",
+        "Otaku Community Gathering & Flashmob",
+        "Food & Snack Festival",
+        "Free Merchandise & Toys Giveaway"
+      ],
+      "community_stands": [
+        "AMH Kaskus",
+        "Iksan Capital",
+        "J-Fox Community",
+        "KAORI Nusantara",
+        "Komunitas Cosplay Indonesia (KCI)",
+        "Komunitas Harajuku & Cosplay Indonesia (KHCI)",
+        "Otaku & Cosplay Indonesia",
+        "Royale Genso Project",
+        "Mangaka Project & Drawing Gallery",
+        "Indonesian Bronies Society (IDBS)",
+        "VOCAPOST",
+        "TFCI (Tomica Fans Club Indonesia)",
+        "Animeindo.tv",
+        "Saki x Tanto (Riichi Mahjong & Tanto Cuore)",
+        "Quint Maid and Butler Cafe"
+      ],
+      "doujin_market_circles": [
+        "Aphin123",
+        "Carolare",
+        "Euforia Visual Works",
+        "Ernn",
+        "Figure Photo Studio (FPS)",
+        "Fruitscape",
+        "J-FOX Animanga",
+        "Korotora",
+        "Squash Alternative"
+      ],
+      "sponsors_and_partners": [
+        "Indomaret",
+        "Creatify Production"
+      ],
+      "contact": {
+        "phone": [
+          "0856-202-1010",
+          "081-812-9869"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "@khcitwit",
+          "@indocosplay"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20131109",
     "Start Time": "12:00 AM",
     "End Date": "20131111",
@@ -3066,7 +3415,7 @@
     "Reminder Date": "20131108",
     "Reminder Time": "11:30 PM",
     "Importance": "Normal",
-    "Subject": "HELLOFEST 2013",
+    "Subject": "HELLOFEST 2013 (HelloFest 9 Anima Expo)",
     "Location": "Kompleks Kolam Renang GBK Senayan, Jl. Konferensi Tingkat Tinggi, Jakarta",
     "Comment": "https://www.facebook.com/notes/kazao-ichimaru/transportasi-ke-hellofest/761120503913842\nOctober 17, 2013 at 9:08pm\n\nLangsung aja ya minna...\n\nkami mau berangkat ke HelloFest menggunakan bis. kalau berangkat bareng lebih seru kan? AWEU~\n\nAda slot untuk 59 kursi.\n\n \n\n1 orang membayar Rp. 60.000,- (pulang pergi) \n\nBis berangkat Hari ke-2.\n\nHari minggu, 10 November 2013\n\nBerangkat start dari ITB jam 05.00 WIB (solat subuh di masjid terdekat).\n\nBagi yang membawa motor, diparkir di ITB saja.\n\nPulangnya kita jam 20.00 WIB dari jakarta soalnya nunggu awarding ceremony.\n\nHTM ada, harga masih belum ditentukan.\n\n \n\nSistem pembayaran.\n\n- Bisa langsung komentar di dokumen ini\n\n- DP sebesar Rp 40.000,- (boleh langsung lunas)\n\n- Pelunasan sebesar Rp 20.000,- sebelum tanggal 3 November 2013\n\n- Pembayaran untuk tanggal 19 oktober di Lucky Square.\n\n- Pembayaran untuk tanggal 20 oktober di Balai Kota.\n\n- Pembayaran untuk tanggal 26-27 oktober di Balai kota.\n\n- Pembayaran untuk tanggal 2 November di event MahaFest @monumen perjuangan (dekat gazibu).\n\n- Pembayaran untuk tanggal 3 november di Balai kota.\n\n \n\n \n\nCP :- SMS ke Kazao : 083820512169\n\n============================================\n\n \n\nFormat\n\nNama (Kontak yang bisa dihubungi)\n\n \n\nSeat list\n\n1 [VLB]Kaz \n\n2 [VLB] Muhammad Fathulloh <Book heula, can pasti>\n\n3 [VLB] Azuka Shaba \n\n4 [VLB] Viqi Ramdhan Naru <Sementara Book Dulu>\n\n5 [VLB] Ali <Book Dulu>\n\n6 [VLB] Aditya Rizaldi \n\n7 [VLB] Dzikry Aji \n\n8 [VLB] Kazuhiko Aoi \n\n9 [Umum] Hargesta \n\n10 [Umum] Nuzulfikri \n\n11 [LKC] Dendy Guswandi\n\n12 [LKC] Wildan\n\n13 [LKC] Ernanto\n\n14 [LKC] Fauzi A\n\n15 [LKC] Rukawax\n\n16 [LKC] Eko Intan\n\n17 [LKC] Indrii\n\n18 [LKC] Arief RP\n\n19 [LKC] Deni HP\n\n20 [LKC] Pratomo\n\n21 [LKC] Najma I\n\n22 [LKC] Najma II\n\n23 [LKC] Katanowa\n\n24 [LKC] Ryuu Kimura\n\n25 [LKC] Driantama\n\n26 [LKC] Vie en Ciel\n\n27 [LKC] Hendri Js\n\n28\n\n29\n\n30\n\n31\n\n32\n\n33\n\n34\n\n35\n\n36\n\n37\n\n38\n\n39\n\n40\n\n41\n\n42\n\n43\n\n44\n\n45\n\n46\n\n47\n\n48\n\n49\n\n50\n\n51\n\n52\n\n53\n\n54\n\n55\n\n56\n\n57\n\n58\n\n59.\n\n \n\n \n\n=====================================\n\nDijamin seru~\n\nNanti di bis kita setel lagu-lagu vocaloid dan OST anime, joget sampe teler :v\n\njangan protes kalau ada yang gak suka //slap\n\n \n\nKeep Fun and listen vocaloid\n\n^^\n\n======================================\n\nApabila ada pertanyaan silahkan layangkan dikomentar\n---\n",
     "Online/Offline": "Offline",
@@ -3078,12 +3427,60 @@
     "location_coordinate": "-6.2167501222229475, 106.80572393047582",
     "location_gmaps": "https://goo.gl/maps/VU5EB836WmThxDTw6",
     "links": [
-      ""
+      "https://www.liputan6.com/showbiz/read/740968/hellofest-9-anima-expo-siap-tarik-30-ribu-pecinta-animasi"
     ],
     "Content": {
       "category": [
-        "Festival / Matsuri"
-      ]
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Cosplay - Competition / Coswalk",
+        "Pameran / Ekshibisi",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "Kompleks Kolam Renang Senayan",
+      "edition": "9th Edition (HelloFest 9 Anima Expo)",
+      "competition": {
+        "total_submissions": 839,
+        "finalists_count": 102,
+        "categories": [
+          {
+            "name": "Film Pendek (Animasi & Non-Animasi)",
+            "finalists_count": 36
+          },
+          {
+            "name": "Film 8 Detik Pas",
+            "finalists_count": 66
+          },
+          {
+            "name": "Kategori Khusus: 101 Ways to Enjoy Jakarta"
+          }
+        ],
+        "awards": [
+          "Film Pendek",
+          "Animasi",
+          "Non Animasi",
+          "8 Detik",
+          "101 Ways to Enjoy Jakarta"
+        ]
+      },
+      "events": [
+        "Screening 102 Film Finalis & Animasi",
+        "Jakarta Cosplay Parade (Rebranding Jakarta Powered by Youth)",
+        "Pasar HelloFest & Ekshibisi Industri Kreatif (300 UKM & komunitas: mainan, produk animasi, komik, kerajinan, fashion)"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Bank Mandiri"
+        ],
+        "supported_by": [
+          "Pemerintah Provinsi DKI Jakarta",
+          "Enjoy Jakarta"
+        ]
+      }
     },
     "location_country": "Indonesia",
     "date_precision": "day",
@@ -3495,7 +3892,7 @@
     "location_coordinate": "-6.147530685674287, 106.8461674117847",
     "location_gmaps": "https://goo.gl/maps/Z3w9dCPXGALbWC2K6",
     "links": [
-      ""
+      "https://web.facebook.com/share/1E2Se9VYAW/"
     ],
     "Content": {
       "category": [

@@ -1,5 +1,220 @@
 [
   {
+    "Start Date": "20080516",
+    "Start Time": "",
+    "End Date": "20080518",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Gelar Jepang UI (GJ UI) 2008",
+    "Location": "Fakultas Ilmu Pengetahuan Budaya (FIB) Universitas Indonesia, Depok",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "gelar_jepang_ui_2008_universitas_indonesia_depok",
+    "location_address": "Universitas Indonesia, Pusat Studi Jepang Universitas Indonesia (PSJ UI, Jl. Prof. DR. Selo Soemardjan, Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat 16424",
+    "location_city": "Depok",
+    "location_coordinate": "-6.361837417268671, 106.82849617715488",
+    "location_gmaps": "https://maps.app.goo.gl/hgCdcWHnNJS28m2L9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.jalanbareng.com/oleh-oleh-dari-gelar-jepang-2008/",
+      "https://bokunosekai.wordpress.com/2008/05/19/gj-ui-08/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Cosplay - Competition / Coswalk",
+        "Budaya Tradisional Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Himpunan Mahasiswa Jepang (HIMAJA) Fakultas Ilmu Pengetahuan Budaya Universitas Indonesia"
+      ],
+      "venue_partner": "Fakultas Ilmu Pengetahuan Budaya (FIB) Universitas Indonesia",
+      "performers": {
+        "special_performances": [
+          {
+            "name": "Jakarta Keion Club",
+            "notes": "Grup musik ekspatriat Jepang di Jakarta (Nihonjin Ojiisantachi)",
+            "setlist": [
+              "Kemesraan (Iwan Fals cover)",
+              "Shima Uta (dengan iringan Sanshin/Shamisen)",
+              "Lagu matsuri tradisional",
+              "Kucing Garong (aransemen rock & medley dengan lagu Jepang)"
+            ]
+          },
+          {
+            "name": "Amakusa",
+            "setlist": [
+              "Lagu-lagu X-Japan"
+            ]
+          },
+          {
+            "name": "Pinball",
+            "setlist": [
+              "Lagu-lagu ORANGE RANGE"
+            ]
+          },
+          {
+            "name": "Band String & Shinkai (feat. Eponk)",
+            "notes": "Kolaborasi band dengan bagian string (beberapa biola dan 1 cello)",
+            "setlist": [
+              "Lies and Truth (L'Arc~en~Ciel cover)"
+            ]
+          },
+          {
+            "name": "Melody Maker",
+            "setlist": [
+              "Umbrella (Rihanna cover)"
+            ]
+          }
+        ],
+        "other_band_covers_noted": [
+          "Lagu-lagu GLAY",
+          "Lagu-lagu ORANGE RANGE",
+          "Lagu Radja"
+        ]
+      },
+      "events": [
+        "Band Performances",
+        "Cosplay",
+        "Yosakoi",
+        "Omikoshi Parade",
+        "Tanzaku (Nippon no Bunka)",
+        "Kontes Berhadiah Tiket Konser L'Arc~en~Ciel di Hong Kong",
+        "Bon Odori",
+        "Hanabi (Pesta Kembang Api)",
+        "Bazaar"
+      ]
+    }
+  },
+  {
+    "Start Date": "20081122",
+    "Start Time": "15:30",
+    "End Date": "20081122",
+    "End Time": "21:30",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest V.5",
+    "Location": "Balai Kartini, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_v5_2008_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6 Kav. 37, RT.6/RW.3, Kuningan, Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234414603122992, 106.82539744497542",
+    "location_gmaps": "https://maps.app.goo.gl/NoDu8JU7twLzPQdz8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://news.detik.com/kalender-kegiatan-news/d-1031714/hellofest-v-5-hadir",
+      "http://hellofest.blogdetik.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Cosplay - Competition / Coswalk",
+        "Pameran / Ekshibisi"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "Balai Kartini",
+      "edition": "5th Edition (HelloFest V.5)",
+      "ticket_info": {
+        "htm": "Gratis"
+      },
+      "events": [
+        "Pemutaran Film Pendek (Screening)",
+        "Cosplay / KostuMasa",
+        "Pameran Koleksi Mainan (Toys Exhibition)"
+      ],
+      "social_media": {
+        "website": [
+          "http://hellofest.blogdetik.com"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20081228",
+    "Start Time": "12:00",
+    "End Date": "20081228",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "G Teru, Meet Japanese Community",
+    "Location": "Red Square LG Bekasi Square, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "g_teru_meet_japanese_community_2008_bekasi_square",
+    "location_address": "Jl. Ahmad Yani, RT.005/RW.002, Pekayon Jaya, Bekasi Selatan, Bekasi City, West Java 17148",
+    "location_city": "Bekasi",
+    "location_coordinate": "-6.2546007005743816, 106.98992194232915",
+    "location_gmaps": "https://goo.gl/maps/yn7gyF2y7MtsNewUA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/1EDAWvghSW/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Gathering / Komunitas",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Budaya Tradisional Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "93,6 Gaya FM",
+        "Teru-Teru Bouzu"
+      ],
+      "venue_partner": "Red Square LG Bekasi Square",
+      "performers": {
+        "performances": [
+          "Chili Band",
+          "Teru-Teru [Bouzu]",
+          "Rosemary Marian"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Band Jepang",
+          "Dance Oriental",
+          "Cosplay Anime & Original"
+        ]
+      },
+      "events": [
+        "Bon Odori",
+        "Bazaar"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Vandal"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20080000",
     "End Date": "",
     "Start Time": "20080000",

@@ -267,7 +267,7 @@
     "Location": "CCCL Surabaya dan C2O",
     "Comment": "Acara festival komik yang mencakup pameran, workshop, dan forum.",
     "Online/Offline": "Offline",
-    "status": "Pending",
+    "status": "Postponed",
     "attended": "",
     "_id": "nildng_6",
     "location_address": "Jl. Darmokali No.10, Keputran, Kec. Tegalsari, Surabaya, Jawa Timur 60265",
@@ -533,7 +533,8 @@
     "location_coordinate": "-6.897720164368746, 107.64543348295432",
     "location_gmaps": "https://g.page/universitas-widyatama",
     "links": [
-      "https://web.facebook.com/groups/106351800018/?multi_permalinks=10151299882880019"
+      "https://web.facebook.com/groups/106351800018/?multi_permalinks=10151299882880019",
+      "https://www.youtube.com/watch?v=8XdnEYilVQE"
     ],
     "Content": {
       "performer": "Pochi Monchi",
@@ -1866,10 +1867,10 @@
     "status": "Finished",
     "attended": "",
     "_id": "hikari_no_matsuri_bekasisquare_2009",
-    "location_address": "",
+    "location_address": "Jl. Ahmad Yani, RT.005/RW.002, Pekayon Jaya, Bekasi Selatan, Bekasi City, West Java 17148",
     "location_city": "Bekasi",
-    "location_coordinate": "",
-    "location_gmaps": "",
+    "location_coordinate": "-6.2546007005743816, 106.98992194232915",
+    "location_gmaps": "https://goo.gl/maps/yn7gyF2y7MtsNewUA",
     "links": [
       "https://japanesestation.com/community/local-profiles/sekar-khatulistiwa-solois-indonesia-yang-terinspirasi-oleh-yui"
     ],
@@ -2093,6 +2094,133 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20091212",
+    "Start Time": "14:30",
+    "End Date": "20091212",
+    "End Time": "22:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest 6",
+    "Location": "Balai Kartini, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_6_2009_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6 Kav. 37, RT.6/RW.3, Kuningan, Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234414603122992, 106.82539744497542",
+    "location_gmaps": "https://maps.app.goo.gl/NoDu8JU7twLzPQdz8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://hot.detik.com/movie/d-1259308/hellofest-6-kompetisi-seru-sineas-muda-indonesia",
+      "https://inet.detik.com/refresh/d-1259286/omesh-extravaganza-terpesona-gatot-kaca-di-hellofest-6",
+      "https://hot.detik.com/did-you-know/d-1258692/ada-apa-sih-di-hellofest6",
+      "http://hellofest.com"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Band / Live Performance",
+        "Pameran / Ekshibisi",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "Balai Kartini",
+      "edition": "6th Edition (HelloFest 6)",
+      "timeline": {
+        "open_gate": "14:30 WIB",
+        "pasar_hellofest_6": "15:00 - 21:30 WIB",
+        "hf_kostumasa_performance": "15:30 - 18:00 WIB",
+        "pendaftaran_penonton_screening_dan_pembukaan": "18:00 - 18:30 WIB",
+        "main_screening": "18:30 - 20:50 WIB (3 sesi, masing-masing 5 film pendek, diselingi pengumuman pemenang KostuMasa)",
+        "special_performance": "20:50 - 21:30 WIB",
+        "pengumuman_hellofest_award_dan_penutupan": "21:30 - 22:00 WIB"
+      },
+      "ticket_info": {
+        "htm": "Gratis"
+      },
+      "mc": [
+        "Ananda Omesh"
+      ],
+      "performers": {
+        "special_performances": [
+          "Cosmopolitan Choir (Opening)",
+          "Panji (menyanyikan 2 lagu)",
+          "Beatbox Indo"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "HelloFest 6 Short Film Competition",
+            "total_submissions": 100,
+            "finalists_count": 20,
+            "screened_finalists_count": 15,
+            "awards": {
+              "kuldesak_award": [
+                "Lamen",
+                "Ngga Semudah Itu Brur"
+              ],
+              "juara_1_favorit_penonton": "Badminton"
+            }
+          },
+          {
+            "name": "60 Detik Award"
+          },
+          {
+            "name": "KostuMasa Showoff (Individual & Team)",
+            "participants_estimate": "200+ cosplayer"
+          }
+        ]
+      },
+      "events": [
+        "Pasar HelloFest 6 (Pameran & penjualan mainan, 10.000+ action figure, kaus distro KDRI)",
+        "HF KostuMasa Performance (Individual & Team)",
+        "Main Screening & Pemungutan Suara Penonton",
+        "Special Performance (Cosmopolitan Choir, Panji, Beatbox Indo)",
+        "Pengumuman HelloFest 6 Award",
+        "Gathering Komunitas (Star Wars, Transformers, Star Trek, Twilight)"
+      ],
+      "sponsors_and_partners": {
+        "powered_by": [
+          "Detik.com"
+        ],
+        "supported_by": [
+          "HelloMotion Academy",
+          "CAM Solutions",
+          "KaOSKDRI.com",
+          "Wacom",
+          "Majalah Aneka Yess!"
+        ],
+        "media_partners": [
+          "KDRI (kdri.web.id)",
+          "Animonster",
+          "OZMGZ",
+          "babyboss",
+          "iCreate"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "twitter.com/hellofest"
+        ],
+        "website": [
+          "http://hellofest.com"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20091213",

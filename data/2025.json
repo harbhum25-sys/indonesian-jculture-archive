@@ -13132,6 +13132,173 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20250625",
+    "Start Time": "08:00",
+    "End Date": "20250627",
+    "End Time": "16:30",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Bunkasai Ke-50: Pekan Bahasa dan Budaya Jepang 2025",
+    "Location": "Pusat Studi Bahasa Jepang (PSBJ) FIB Universitas Padjadjaran, Jatinangor, Sumedang",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "bunkasai_ke_50_2025_psbj_fib_unpad_jatinangor",
+    "location_address": "Jl. Raya Bandung Sumedang KM.21, Hegarmanah, Kec. Jatinangor, Kabupaten Sumedang, Jawa Barat 45363",
+    "location_city": "Sumedang",
+    "location_coordinate": "-6.927510188828021, 107.77620014417715",
+    "location_gmaps": "https://goo.gl/maps/S743WbswDmxuA22E9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://jepang.fib.unpad.ac.id/bunkasai-ke-50/",
+      "https://bit.ly/FormulirPendaftaranWorkshopBunkasai2025",
+      "https://bit.ly/FormulirPendaftaranBazaarBunkasai2025",
+      "https://bit.ly/FormulirPendaftaranSeminarBunkasai2025",
+      "https://bit.ly/FormulirPendaftaranPenampilanMahasiswaBunkasai2025"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Seminar / Talkshow",
+        "Budaya Tradisional Jepang",
+        "Pameran / Ekshibisi",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Program Studi Sastra Jepang FIB Universitas Padjadjaran (UNPAD)",
+        "Universitas Pendidikan Indonesia (UPI)",
+        "STBA YAPARI–ABA Bandung",
+        "Universitas Kristen Maranatha (UKM)",
+        "Universitas Widyatama (UTAMA)",
+        "Universitas Komputer Indonesia (UNIKOM)",
+        "Universitas Nasional PASIM",
+        "Institut Pendidikan Bahasa (IPB) Cirebon"
+      ],
+      "venue_partner": "Pusat Studi Bahasa Jepang (PSBJ) FIB Universitas Padjadjaran",
+      "edition": "50th Edition (Bunkasai Ke-50)",
+      "performers": {
+        "speakers": [
+          {
+            "name": "Nugraha Hadi Wijaya (@nunu.artworld)",
+            "role": "Pemateri Workshop Digital Manga: 'Membuat Desain Karakter' (Seniman Visual & Character Designer)"
+          }
+        ],
+        "theater": [
+          "Pertunjukan Teater 'Yuuzuru' (夕鶴)"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Lomba Kana",
+            "scope": "Jawa Barat (Akademik)"
+          },
+          {
+            "name": "Lomba Kanji",
+            "scope": "Jawa Barat (Akademik)"
+          },
+          {
+            "name": "Lomba Choukai",
+            "scope": "Jawa Barat (Akademik)"
+          },
+          {
+            "name": "Lomba Shuuji",
+            "scope": "Jawa Barat (Akademik)"
+          },
+          {
+            "name": "Lomba Digital Manga",
+            "scope": "Nasional (Non-Akademik)"
+          },
+          {
+            "name": "Lomba Cosplay",
+            "scope": "Umum (Non-Akademik)"
+          },
+          {
+            "name": "Lomba Karaoke",
+            "scope": "Jawa Barat (Non-Akademik)"
+          },
+          {
+            "name": "Lomba Dance (Modern Dance)",
+            "scope": "Jawa Barat (Non-Akademik)"
+          }
+        ]
+      },
+      "events": [
+        "Perlombaan Akademik & Non-Akademik (Kana, Kanji, Choukai, Shuuji, Digital Manga, Cosplay, Karaoke, Dance)",
+        "Workshop Digital Manga: 'Membuat Desain Karakter' bersama Nugraha Hadi Wijaya",
+        "Seminar Penelitian Dosen dan Mahasiswa",
+        "Japan Edufair",
+        "Eksibisi Kebudayaan Jepang (Chanoyu, Kodomo Shokudou, Nihon no Asobi)",
+        "Bazaar",
+        "Penampilan Mahasiswa",
+        "Pertunjukan Teater"
+      ],
+      "sponsors_and_partners": {
+        "collaborators": [
+          "HIMADE S1 (Himpunan Mahasiswa Sastra Jepang Unpad)",
+          "Kyoto Minsai Japanese Language School",
+          "Nippon Designers School",
+          "PERSADA (Perhimpunan Alumni dari Jepang)",
+          "NARUMI"
+        ]
+      },
+      "contact": {
+        "line": [
+          "engkaaay (Kayla - CP Bazaar)",
+          "dwprstyo14 (Adit - CP Seminar & Workshop)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@nunu.artworld"
+        ]
+      },
+      "rundown": {
+        "rabu_25_juni_2025": {
+          "09:00-09:30": "Pembukaan (Aula PSBJ)",
+          "09:30-10:00": "Penampilan Mahasiswa (Aula PSBJ)",
+          "10:00-10:15": "Penjelasan Lomba dan Agenda Bunkasai (Aula PSBJ)",
+          "10:15-10:30": "Pengkondisian Lomba",
+          "10:30-12:00": "Lomba Kana (Ass 2), Lomba Kanji (Ass 3), Lomba Choukai (Lab PSBJ)",
+          "10:30-13:00": "Shuuji Contest (Aula PSBJ)",
+          "13:00-14:00": "Istirahat",
+          "14:00-16:30": "Workshop Manga: Desain Karakter (Aula PSBJ)",
+          "side_event": "Bazaar, Photo Booth, Pameran Lomba Manga Digital, Eksibisi Klub Himade, Kodomo no Asobi, Chanoyu"
+        },
+        "kamis_26_juni_2025": {
+          "08:30-09:00": "Pengkondisian Aula & Ruangan (Aula PSBJ)",
+          "09:00-11:30": "Seminar Penelitian Dosen & Mahasiswa (Ass 2: Linguistik & Penerjemahan, Ass 3: Sastra & Budaya, 101-102: Mahasiswa) & Japan Edufair (Aula PSBJ)",
+          "11:30-13:00": "Istirahat",
+          "13:00-13:30": "Pengkondisian Aula (Aula PSBJ)",
+          "13:30-15:00": "Pertunjukkan Teater (Aula PSBJ)",
+          "side_event": "Bazaar, Photo Booth, Pameran Lomba Manga Digital, Eksibisi Klub Himade, Kodomo no Asobi, Chanoyu, Foto Yukata"
+        },
+        "jumat_27_juni_2025": {
+          "08:30-09:15": "Grand Final Lomba Dance (Aula PSBJ)",
+          "09:15-10:00": "Grand Final Lomba Karaoke (Aula PSBJ)",
+          "10:00-11:30": "Lomba Cosplay (Aula PSBJ)",
+          "11:30-13:00": "Istirahat (Jumatan)",
+          "13:00-13:30": "Penampilan Mahasiswa (Aula PSBJ)",
+          "13:30-14:00": "Pemberian Souvenir Kepada Sponsor (Aula PSBJ)",
+          "14:00-14:30": "Pengumuman Pemenang Lomba Kana, Shuuji, dan Choukai (Aula PSBJ)",
+          "14:30-15:00": "Penampilan Mahasiswa (Aula PSBJ)",
+          "15:30-16:00": "Pengumuman Pemenang Lomba Kanji & Digital Manga (Aula PSBJ)",
+          "16:00-16:15": "Penutupan (Aula PSBJ)",
+          "side_event": "Bazaar, Photo Booth, Pameran Lomba Manga Digital, Eksibisi Klub Himade, Kodomo no Asobi, Chanoyu, Foto Yukata"
+        }
+      }
+    }
+  },
+  {
     "Start Date": "20250627",
     "Start Time": "",
     "End Date": "20250629",

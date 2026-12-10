@@ -2091,6 +2091,131 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20170506",
+    "Start Time": "09:00",
+    "End Date": "20170507",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "AKASHI 2017: Starlight Festival - Into Our Stars!",
+    "Location": "SMAN 4 Kota Bekasi, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "akashi_2017_sman_4_bekasi",
+    "location_address": "Perumahan Jl. Cemara Permai No.63B, RT.001/RW.010, Harapan Jaya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17124",
+    "location_city": "Bekasi",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.213491379910395, 106.98304635022181",
+    "location_gmaps": "https://maps.app.goo.gl/QRpLMFXiQ5YGrE8B9",
+    "links": [
+      "https://www.instagram.com/p/BTi0kj1j4HL/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Lingua 4 SMAN 4 Bekasi (@akashisman4bekasi / @lingua4)"
+      ],
+      "venue_partner": "SMAN 4 Kota Bekasi",
+      "theme": "歩近づく, Starlight Festival - Into Our Stars!",
+      "timeline": {
+        "competition_day": "20170506 (09:00)",
+        "festival_day": "20170507 (Open Gate 09:00)"
+      },
+      "ticket_info": {
+        "presale": "Rp 10.000 (terbatas)",
+        "ots": "Rp 15.000"
+      },
+      "performers": {
+        "guest_stars_and_special_performances": [
+          "Honeybeat",
+          "Shojo Complex",
+          "Shadow Cosplay",
+          "Dance Cover by Akashi 2017",
+          "Masterpiece"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Doujin"
+          },
+          {
+            "name": "LCT (Lomba Cerdas Cermat)"
+          },
+          {
+            "name": "Kana"
+          },
+          {
+            "name": "Fanfic"
+          },
+          {
+            "name": "Cosplay"
+          },
+          {
+            "name": "Mading"
+          },
+          {
+            "name": "Karaoke"
+          },
+          {
+            "name": "Street Cosplay (Special Competition)",
+            "registration_fee": "Gratis",
+            "contact_person": {
+              "name": "Fathi",
+              "line_id": "Fathi_ibrahimov"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Competition Day (6 Mei 2017)",
+        "Festival Day (7 Mei 2017)",
+        "Bazaar (Culinary & Accessories)",
+        "Obake Yashiki (by Teater Ketupat)",
+        "Akashi Photobooth",
+        "School Cafe",
+        "Movie Theater Special Anime"
+      ],
+      "contact": {
+        "phone": [
+          "089667459708 (Fathi)"
+        ],
+        "line": [
+          "Fathi_ibrahimov",
+          "@etq4699r (Official LINE)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@akashisman4bekasi",
+          "@lingua4"
+        ],
+        "twitter": [
+          "@AkashiSMAN4bks"
+        ],
+        "facebook": [
+          "AKASHImatsuri"
+        ],
+        "youtube": [
+          "lingua 4"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20170507",
     "Start Time": "12:00 AM",
     "End Date": "20170508",
@@ -5195,6 +5320,76 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20171014",
+    "Start Time": "09:00",
+    "End Date": "20171015",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Yukaina Festival 2017",
+    "Location": "Universitas Pakuan Bogor, Bogor",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "yukaina_festival_2017_universitas_pakuan_bogor",
+    "location_address": "Jl. A. Yani No.40, RT.04/RW.01, Tanah Sareal, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16161",
+    "location_city": "Bogor",
+    "location_coordinate": "-6.577127230793488, 106.79875482528125",
+    "location_gmaps": "https://goo.gl/maps/AMNZ8HDx3kB72rZk8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/JFJakarta/posts/yukaina-festival-halo-sahabat-jf-untuk-kalian-pecinta-budaya-jepang-yang-berada/1625039230901714/?_rdc=1&_rdr",
+      "https://goo.gl/maps/UTac337YCWG2"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "HIMJA Universitas Pakuan (Himpunan Mahasiswa Sastra Jepang Universitas Pakuan)"
+      ],
+      "venue_partner": "Universitas Pakuan Bogor",
+      "ticket_info": {
+        "day_1": "Free / Gratis",
+        "day_2": "Rp 15.000"
+      },
+      "performers": {
+        "guest_star": [
+          "YUMI / Intan Kusuma Dewi"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Kompetisi Cosplay",
+          "Kompetisi Band",
+          "Kontes Selfie",
+          "Kontes Makan"
+        ]
+      },
+      "events": [
+        "Obake Yashiki",
+        "Kompetisi Cosplay",
+        "Kompetisi Band",
+        "Kontes Selfie",
+        "Kontes Makan",
+        "Guest Star Performance"
+      ],
+      "sponsors_and_partners": {
+        "media_partners": [
+          "The Japan Foundation, Jakarta (@JFJakarta)"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20171021",

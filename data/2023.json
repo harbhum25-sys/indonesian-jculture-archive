@@ -2566,12 +2566,115 @@
     "location_gmaps": "https://goo.gl/maps/jAfSbx72P5JsszDD8",
     "links": [
       "https://www.facebook.com/groups/251875943835/permalink/10161365035058836/",
-      "https://www.facebook.com/profile.php?id=100072031063642"
+      "https://www.facebook.com/profile.php?id=100072031063642",
+      "https://web.facebook.com/share/p/1AmDFstFN4/",
+      "https://web.facebook.com/share/1cUAKfes4d/"
     ],
     "Content": {
       "category": [
-        "Festival / Matsuri"
-      ]
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / VTuber",
+        "Musik - Anisong / Karaoke",
+        "Dance Cover",
+        "Desain / Lomba Kreatif",
+        "Budaya Jepang - Bahasa / Akademik",
+        "Gathering / Komunitas"
+      ],
+      "organizer": "Nihon Club SMAN 7 Bekasi",
+      "theme": "Kimochi No Matsuri: Ame No Naka de Teru Teru Bozu",
+      "edition": "2023",
+      "description": "Festival budaya Jepang yang diselenggarakan oleh Nihon Club SMAN 7 Bekasi dengan beragam kompetisi, pertunjukan idol group, cosplay cafe, kingyo sukui, display itasha, workshop, hingga gathering.",
+      "dates_and_locations": [
+        {
+          "date": "2023-01-28",
+          "location": "SMAN 7 Bekasi"
+        }
+      ],
+      "performers": [
+        "Yumiko",
+        "Arigachuu"
+      ],
+      "guests": [
+        "Mayzuu",
+        "SEHA",
+        "Adel",
+        "Edgar",
+        "Puput",
+        "Yoshi",
+        "Ayla",
+        "Oukami",
+        "Nabilah"
+      ],
+      "competition": {
+        "registration_open": "2023-01-26",
+        "categories": [
+          {
+            "name": "Coswalk Competition",
+            "registration_fee": "Online: Rp 20.000, OTS: Rp 25.000",
+            "contact_person": "Davi (+62 896-1598-0100)"
+          },
+          {
+            "name": "Lomba Cepat Tepat (LCT)",
+            "registration_fee": "Rp 30.000",
+            "contact_person": "Putra (+62 853-5398-5859)"
+          },
+          {
+            "name": "Speed Art Competition",
+            "registration_fee": "Rp 20.000",
+            "contact_person": "Aura (+62 817-7414-4940)"
+          },
+          {
+            "name": "Manga Yonkoma (Manga 4Koma)",
+            "registration_fee": "Rp 25.000",
+            "contact_person": "Sulton (+62 878-5120-3471)"
+          },
+          {
+            "name": "Dance Cover Competition",
+            "registration_fee": "Individu: Rp 30.000, Kelompok: Rp 40.000",
+            "contact_person": "Lia (+62 817-7650-9883)"
+          },
+          {
+            "name": "Karaoke Competition",
+            "registration_fee": "Individu: Rp 25.000, Kelompok: Rp 30.000",
+            "contact_person": "Okta (+62 812-8109-2424)"
+          }
+        ]
+      },
+      "activities": [
+        "Cosplay Cafe",
+        "Kingyo Sukui",
+        "Display Itasha",
+        "Photo Booth",
+        "Idol Group Performance",
+        "Workshop",
+        "Gathering"
+      ],
+      "ticket_info": {
+        "pricing": [
+          {
+            "type": "HTM OTS",
+            "price": "Rp 20.000"
+          }
+        ]
+      },
+      "sponsors_and_supports": [
+        "Miranda Hair Care",
+        "Takoyaki Juragan",
+        "To The Isekai"
+      ],
+      "media_partners": [
+        "E3 Cosplay Jakarta"
+      ],
+      "contact": {
+        "phone": [
+          "Dinu (+62 813 8591 1719)",
+          "Arya (+62 858 5207 9428)"
+        ]
+      },
+      "social_media": {
+        "instagram": "@_kimono.7"
+      }
     },
     "location_country": "Indonesia",
     "date_precision": "day",
@@ -26645,6 +26748,138 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20230527",
+    "Start Time": "09:00",
+    "End Date": "20230528",
+    "End Time": "17:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "INOBU 14 (Ohisashiburi: Long Time No See)",
+    "Location": "SMAN 1 Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "inobu_14_2023_sman_1_bekasi",
+    "location_address": "Jl. KH. Agus Salim No.181, RT.010/RW.007, Bekasi Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17112",
+    "location_city": "Bekasi",
+    "location_coordinate": "-6.226749684728223, 107.01129542343095",
+    "location_gmaps": "https://goo.gl/maps/ru7ESXtrKsR6PGWn6",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/CrN2Ls6hN0F/",
+      "https://linktr.ee/lombainobu?ltsid=31dc35ae-477b-4b09-bfa4-ad25e7d756d6"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Kompetisi Akademik / Bahasa Jepang"
+      ],
+      "organizer": [
+        "Nihon Club SMAN 1 Bekasi (@inobusmansasi)"
+      ],
+      "venue_partner": "SMAN 1 Bekasi",
+      "edition": "14th Edition",
+      "parent_event": "Great One Festival of SMANSASI",
+      "theme": "お久しぶり (Ohisashiburi) - It's Been A While / Long Time No See",
+      "timeline": {
+        "registration": "20230402 - 20230428",
+        "technical_meeting": "20230429 (Online)",
+        "competition_day": "20230527 (09:00 - 17:00)",
+        "festival_day": "20230528"
+      },
+      "ticket_info": {
+        "competition_registration_link": "https://linktr.ee/lombainobu?ltsid=31dc35ae-477b-4b09-bfa4-ad25e7d756d6"
+      },
+      "competition": {
+        "coverage_area": "Jawa Barat, DKI Jakarta, dan Banten",
+        "categories": [
+          {
+            "name": "Fanart",
+            "eligibility": "SMP-SMA/Sederajat",
+            "registration_fee": "Rp 25.000 / orang",
+            "contact_person": {
+              "name": "Ajeng",
+              "phone": "081213066796",
+              "line_id": "ajenkazzh"
+            }
+          },
+          {
+            "name": "Karaoke",
+            "eligibility": "SMP-SMA/Sederajat",
+            "registration_fee": "Rp 25.000 / orang atau kelompok",
+            "contact_person": {
+              "name": "Nurhasanah",
+              "phone": "081282512961",
+              "line_id": "nrrhsnhh"
+            }
+          },
+          {
+            "name": "Dance Cover",
+            "eligibility": "Umum (5-8 orang per tim)",
+            "registration_fee": "Rp 60.000 / tim",
+            "contact_person": {
+              "name": "Krisnina",
+              "phone": "085712717454",
+              "line_id": "xnequencex"
+            }
+          },
+          {
+            "name": "Cosplay",
+            "eligibility": "Umum (Individu atau Tim maks. 4 orang)",
+            "registration_fee": "Rp 25.000 / orang atau Rp 65.000 / tim",
+            "contact_person": {
+              "name": "Rania",
+              "phone": "081383136373",
+              "line_id": "raniasharliz"
+            }
+          },
+          {
+            "name": "Fan Fiction",
+            "eligibility": "SMP-SMA/Sederajat",
+            "registration_fee": "Rp 20.000 / orang",
+            "contact_person": {
+              "name": "Salsabila",
+              "phone": "081289575964",
+              "line_id": "cacapacarsuga"
+            }
+          },
+          {
+            "name": "Kana",
+            "eligibility": "SMA/Sederajat",
+            "registration_fee": "Rp 25.000 / orang",
+            "contact_person": {
+              "name": "Prilly",
+              "phone": "081226582262",
+              "line_id": "pril.ly_"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Competition Day (27 Mei 2023)",
+        "Festival Day (28 Mei 2023)"
+      ],
+      "contact": {
+        "email": [
+          "inobusmansasi@gmail.com"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@inobusmansasi"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20230527",
@@ -81654,6 +81889,65 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20231201",
+    "Start Time": "",
+    "End Date": "20231203",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Moshi Moshi: 3 Days Of Japan Festival 2023",
+    "Location": "The Downtown Walk, Summarecon Mall Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "moshi_moshi_3_days_of_japan_festival_2023_summarecon_mall_bekasi",
+    "location_address": "Sentra Summarecon Bekasi, Jl. Boulevard Ahmad Yani, Marga Mulya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17142",
+    "location_city": "Bekasi",
+    "location_coordinate": "-6.225914284389521, 107.00108712527887",
+    "location_gmaps": "https://g.page/summareconmallbekasi",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.malbekasi.com/lifestyle/moshi-moshi-3-days-off-japan-festival-2023"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "Summarecon Mall Bekasi"
+      ],
+      "venue_partner": "The Downtown Walk, Summarecon Mall Bekasi",
+      "theme": "3 Days Of Japan Festival",
+      "performers": {
+        "international_guest_star": [
+          "MindaRyn"
+        ],
+        "local_guest_stars": [
+          "Heno Heno Moheji feat. Amanda Meutia",
+          "Shojo Complex"
+        ]
+      },
+      "events": [
+        "Japanese Bazaar",
+        "Artist Performances",
+        "Matsuri Parade (Dashi, Mikoshi, Taiko Hiraido Oodaiko, Coswalk, Yosakoi, Cosplay Live Action, Lolita / Harajuku Style)",
+        "Cosplay Live Action",
+        "Thematic Performances",
+        "Competitions"
+      ]
+    }
+  },
+  {
     "Start Date": "20231202",
     "Start Time": "",
     "End Date": "20231202",
@@ -86595,6 +86889,129 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20231223",
+    "Start Time": "12:00",
+    "End Date": "20231223",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Anime Invasion - KCS Japan Winter Fest (Tsukuridanosu 1st Anniversary)",
+    "Location": "Kalibata City Square, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "anime_invasion_kcs_japan_winter_fest_2023_kalibata_city_square_jakarta",
+    "location_address": "Rawajati, Kec. Pancoran, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.256107616212349, 106.85088551301344",
+    "location_gmaps": "https://goo.gl/maps/WfYZHf7CoChwRoeX6",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/seputarotaku.id/posts/diana_promosindo-x-oorjktfellows_-present-anime-invasion-kcs-japan-winter-fest-t/324634170331495/",
+      "https://forms.gle/9Qgu7RQzdgVVaPkL8"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Diana Promosindo (@diana_promosindo)",
+        "OOR JKT Fellows (@oorjktfellows_)"
+      ],
+      "venue_partner": "Kalibata City Square (@mallkcs)",
+      "theme": "Winter Fest & Tsukuridanosu 1st Anniversary",
+      "ticket_info": {
+        "coswalk_registration": "Free Regist (https://forms.gle/9Qgu7RQzdgVVaPkL8)"
+      },
+      "performers": [
+        "Tsukuridanosu (@tsukuridanosu)",
+        "New Headline (@newheadlineofficial)",
+        "Saykou (@saykouofficial)",
+        "Artpenciel (@artpenciel)",
+        "Partinor (@partinor_id)",
+        "Renaissance Band (@renaissance_band.id)",
+        "Starsugar (@starsugar.id)",
+        "Yugen (@yugen_id)",
+        "Tiiqaikei (@tiiqaikei)",
+        "Solvnasound (@solvnasound)",
+        "Kessohago (@kessohago)",
+        "Erlovy (@erlovy_)"
+      ],
+      "mc": [
+        "@10969nyan",
+        "@meeismega",
+        "@dash_kun"
+      ],
+      "judges": {
+        "coswalk_competition": [
+          "@nirmalacos",
+          "@stevenyehezkiel6791",
+          "@timothyabraham90"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition",
+            "registration_fee": "Gratis",
+            "registration_link": "https://forms.gle/9Qgu7RQzdgVVaPkL8"
+          }
+        ]
+      },
+      "events": [
+        "Tsukuridanosu 1st Anniversary",
+        "Band & Idol Live Performances",
+        "Coswalk Competition"
+      ],
+      "sponsors_and_partners": {
+        "community_partners": [
+          "@wearenakamacomun",
+          "@eoc_comunity",
+          "@friends_otaku_community",
+          "@kazukacommunity",
+          "@atsumaruu",
+          "@penghalustress2dimensi",
+          "@ihhwibu_community",
+          "@aquanime.ow",
+          "@_commun.ritme",
+          "@jm.jabodetabek"
+        ],
+        "media_partners": [
+          "@wkwkland_real",
+          "@seputarotaku",
+          "@otaku_anime_indonesia",
+          "@aveotaku",
+          "@otaku.wave",
+          "@folderanime.id",
+          "@mokultur",
+          "@travel.events13",
+          "@rakuenanime",
+          "@update.anime",
+          "@no_life_studio",
+          "@anievo.id",
+          "@info_eventjp"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@diana_promosindo",
+          "@oorjktfellows_",
+          "@mallkcs",
+          "@tsukuridanosu"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20231223",

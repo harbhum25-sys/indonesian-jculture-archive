@@ -439,7 +439,8 @@
     "location_gmaps": "https://goo.gl/maps/72FBuPckQjBTeuYk8",
     "links": [
       "https://web.facebook.com/photo/?fbid=467664259481&set=a.58668714481",
-      "https://web.facebook.com/photo/?fbid=372581999481&set=a.58668714481"
+      "https://web.facebook.com/photo/?fbid=372581999481&set=a.58668714481",
+      "https://www.youtube.com/watch?v=NSaeBFCt9OE"
     ],
     "Content": {
       "category": [
@@ -1014,6 +1015,110 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20100630",
+    "Start Time": "",
+    "End Date": "20100704",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Kimochi Festival 2010 (Jogja Fair 2010)",
+    "Location": "Jogja Expo Center (JEC), Bantul, Yogyakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "kimochi_festival_2010_jogja_expo_center_yogyakarta",
+    "location_address": "Jl. Raya Janti Jl. Wonocatur, Wonocatur, Banguntapan, Kec. Banguntapan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55198",
+    "location_city": "Yogyakarta",
+    "location_coordinate": "-7.799356830183748, 110.40404341022764",
+    "location_gmaps": "https://goo.gl/maps/AWY1rw8whGgZ5Cs59",
+    "location_country": "Indonesia",
+    "links": [
+      "https://namikazecommunity.blogspot.com/2011/01/event-kimochi-festival-2010.html",
+      "https://nugrainna.wordpress.com/2010/07/10/nonton-kimochi-fest-japanese-festival/",
+      "https://www.youtube.com/watch?v=LyEGTtRTIU8"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Cosplay - Competition / Coswalk",
+        "Pameran / Ekshibisi",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "venue_partner": "Jogja Expo Center (JEC)",
+      "parent_event": "Jogja Fair 2010",
+      "timeline": {
+        "event_period": "20100630 - 20100704",
+        "peak_days": "20100703 - 20100704"
+      },
+      "ticket_info": {
+        "htm": "Rp 3.000 / orang"
+      },
+      "performers": {
+        "band_performances": [
+          {
+            "name": "Pochi^Monchi",
+            "setlist": [
+              "Hydra -666- (Dir en Grey cover)"
+            ]
+          }
+        ],
+        "participating_communities_and_groups": [
+          {
+            "name": "Komunitas Namikaze Magelang",
+            "details": "Menampilkan 12 model Japan Fashion (Joe Shinjie - Cyber, Eru - Batik Visual Kei, Nantha - Batik Mayukata, Adri - Idol, Adhie - Gakuran Casual, Andrint - Original Asia, Joe Misa - Lolita, Putrie - Wa-Lolita, Ajeng - Lolita, Midori - Takuya Angel, Ochie - Visual Kei) dan 1 cosplayer (Vino - Seal Online)"
+          },
+          {
+            "name": "Karasumori",
+            "details": "Finalis lomba drama cosplay bertema Naruto"
+          }
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Japan Fashion Competition",
+            "winners": {
+              "juara_3": "Andrint (Komunitas Namikaze Magelang - Original Asia)"
+            }
+          },
+          {
+            "name": "Cosplay / Drama Cosplay Competition",
+            "notes": "Babak final hari Minggu (4 Juli 2010) diikuti oleh 3 grup dengan format drama"
+          },
+          {
+            "name": "Cabaret Competition"
+          },
+          {
+            "name": "Doujin Competition"
+          },
+          {
+            "name": "Band Competition"
+          },
+          {
+            "name": "Gundam Model Kit (Gunpla) Competition"
+          },
+          {
+            "name": "Rubik Competition"
+          }
+        ]
+      },
+      "events": [
+        "Pameran Gundam Rakitan (Gunpla)",
+        "Kingyo Sukui (Lomba Menangkap Ikan Koki dengan jala kertas tisu - Rp 1.000 / 2 jala)",
+        "Sewa Kostum Cosplay (Rp 20.000 / 2 jam)",
+        "Tutorial Membuat Komik",
+        "Bazaar Kuliner Jepang (Takoyaki, Sushi, Ramen) & Stand Umum (Gramedia, kerajinan, otomotif, dll.)"
+      ]
+    }
   },
   {
     "Start Date": "20100702",
@@ -1715,6 +1820,7 @@
     "location_coordinate": "-6.174933221381808, 106.79001078797182",
     "location_gmaps": "https://goo.gl/maps/Q9NGGeztEBXqnJze8",
     "links": [
+      "https://i-no-arashi.livejournal.com/23299.html",
       "https://japanesestation.com/community/local-profiles/sekar-khatulistiwa-solois-indonesia-yang-terinspirasi-oleh-yui"
     ],
     "location_country": "Indonesia",
@@ -2343,6 +2449,133 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20101204",
+    "Start Time": "11:00",
+    "End Date": "20101204",
+    "End Time": "22:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest 7",
+    "Location": "Balai Kartini, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_7_2010_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6 Kav. 37, RT.6/RW.3, Kuningan, Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234414603122992, 106.82539744497542",
+    "location_gmaps": "https://maps.app.goo.gl/NoDu8JU7twLzPQdz8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://inet.detik.com/cyberlife/d-1508315/ada-apa-di-hellofest-kali-ini",
+      "https://www.youtube.com/watch?v=CtoImWaY44g",
+      "https://www.youtube.com/watch?v=_fTKRljXpzQ"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Band / Live Performance",
+        "Pameran / Ekshibisi",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "HelloMotion Inc."
+      ],
+      "venue_partner": "Balai Kartini",
+      "edition": "7th Edition",
+      "timeline": {
+        "pasar_hellofest_7": "11:00 - 21:30 WIB",
+        "kostumasa_performance": "11:00 - 17:00 WIB",
+        "main_screening": "18:00 - 20:30 WIB (dibagi 3 sesi, diselingi istirahat dan pengumuman pemenang KostuMasa)",
+        "special_performance": "20:30 - 21:00 WIB",
+        "hellofest_7_award": "21:00 WIB - Selesai"
+      },
+      "ticket_info": {
+        "htm": "Gratis"
+      },
+      "performers": {
+        "special_performances": [
+          "Pidi Baiq (Bandung)"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "KostuMasa Performance",
+            "winners": {
+              "2nd_best_perform": "DmC - Team : Devil May Cry Series"
+            }
+          },
+          {
+            "name": "HelloFest 7 Motion Picture Arts Competition",
+            "total_submissions": 198,
+            "finalists_count": 25,
+            "finalists": [
+              "Studio Kasatmata (Jogjakarta)",
+              "Fenny Wijaya (Jakarta)",
+              "The Nang Ning Neng (Tangerang)",
+              "PEU Team (Jakarta)",
+              "Kojo Anima (Tangerang)",
+              "Dias Isa Arasy (Jakarta)",
+              "Firman Widyasmara (Jakarta)",
+              "Bayu Sulistio (Tangerang)",
+              "Tajoss (Tangerang)",
+              "Hubert Famosando (Jakarta)",
+              "Wiryadi Dharmawan (Surabaya)",
+              "Studio DG Picture (Tangerang)",
+              "Fety Fithriya (Pamulang)",
+              "Koala Motivation (Surabaya)",
+              "Yoram Rizky (Jakarta)",
+              "Pamela Suryadjaya (Tangerang)",
+              "Sakina Fathiani (Bandung)",
+              "Kartika Ambarsari (Surabaya)",
+              "Mohammad Sholikin (Surabaya)",
+              "Boncel Gumelar (Jakarta)",
+              "Kartika Mediani (Salatiga)",
+              "Sepekan Cukup Production (Depok)",
+              "Adyatmika (Bintaro)",
+              "Hasna Tsaniya Rananti (Bandung)",
+              "Tosan Priyonggo (Surabaya)"
+            ]
+          }
+        ]
+      },
+      "events": [
+        "Pasar HelloFest 7 (Pameran barang kreatif & penjualan action figure)",
+        "KostuMasa Performance (Main Stage)",
+        "Main Screening (25 Film Finalis dari 198 karya)",
+        "Special Performance by Pidi Baiq",
+        "Pengumuman HelloFest 7 Award"
+      ],
+      "sponsors_and_partners": {
+        "powered_by": [
+          "Detik.com"
+        ],
+        "supported_by": [
+          "Flip Video",
+          "CAM Solutions",
+          "HP",
+          "Kementerian Perdagangan Republik Indonesia",
+          "KDRI (Kementerian Desain Republik Indonesia)",
+          "HelloMotion Academy"
+        ],
+        "media_partners": [
+          "Suave",
+          "iCreate Indonesia",
+          "Animonster",
+          "Indonesia Kreatif"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20101211",

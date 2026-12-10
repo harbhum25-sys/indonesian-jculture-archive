@@ -1,5 +1,60 @@
 [
   {
+    "Start Date": "20070513",
+    "Start Time": "",
+    "End Date": "20070513",
+    "End Time": "21:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Gelar Jepang UI (GJ UI) '07",
+    "Location": "Fakultas Ilmu Pengetahuan Budaya (FIB) Universitas Indonesia, Depok",
+    "Comment": "Tanggal diambil dari publikasi laporan hari puncak (Minggu, 13 Mei 2007); rangkaian acara multi-hari sebelumnya tidak disebutkan rincian tanggal awalnya dalam sumber.",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "gelar_jepang_ui_2007_universitas_indonesia_depok",
+    "location_address": "Universitas Indonesia, Pusat Studi Jepang Universitas Indonesia (PSJ UI, Jl. Prof. DR. Selo Soemardjan, Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat 16424",
+    "location_city": "Depok",
+    "location_coordinate": "-6.361837417268671, 106.82849617715488",
+    "location_gmaps": "https://maps.app.goo.gl/hgCdcWHnNJS28m2L9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://bokunosekai.wordpress.com/2007/05/13/gelar-jepang-ui-07/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "Himpunan Mahasiswa Jepang (HIMAJA) Fakultas Ilmu Pengetahuan Budaya Universitas Indonesia"
+      ],
+      "venue_partner": "Fakultas Ilmu Pengetahuan Budaya (FIB) Universitas Indonesia",
+      "performers": {
+        "band_performances": [
+          "Nadeshiko",
+          "Amakusa",
+          "Shuriken",
+          "Majin",
+          "Junon",
+          "Melody Maker",
+          "Shin Kaitou"
+        ]
+      },
+      "events": [
+        "Band Performances",
+        "Omikoshi Parade (sekitar pukul 17:00 WIB, diarak komunitas warga Jepang & pengunjung)",
+        "Bon Odori (2 sesi)",
+        "Hanabi (Pesta Kembang Api, selesai sebelum pukul 21:00 WIB)"
+      ]
+    }
+  },
+  {
     "Start Date": "20070000",
     "Start Time": "11:00",
     "End Date": "20070000",
@@ -19,7 +74,11 @@
     "location_city": "Bandung",
     "location_coordinate": "-6.904429594218588, 107.62230182165223",
     "location_gmaps": "https://maps.app.goo.gl/jXgAS4k5Tz6oR56X9",
-    "links": [],
+    "links": [
+      "https://www.youtube.com/watch?v=vaf43ThWs4M",
+      "https://www.youtube.com/watch?v=0SzTamvSVZI",
+      "https://www.youtube.com/watch?v=Lx5-U7NanDs"
+    ],
     "Content": {
       "presenter": "Nihon Domei",
       "organizer": "Nihon Domei",

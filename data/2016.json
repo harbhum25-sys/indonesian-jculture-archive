@@ -130,6 +130,102 @@
   },
   {
     "Start Date": "20160131",
+    "Start Time": "13:30",
+    "End Date": "20160131",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "JF Kara OK Compe GRAND FINAL (5th Anniversary Special Edition)",
+    "Location": "Hall JF, Gedung Summitmas I Lt. 2, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Both",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "jf_kara_ok_compe_grand_final_2016_the_japan_foundation_jakarta",
+    "location_address": "Gedung Summitmas 2 1st - 2nd Floor, Jl. Jend. Sudirman Kavling 61-62, RT.5/RW.3, Senayan, Kebayoran Baru, South Jakarta City, Jakarta 12190",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.226104213924778, 106.80430051238068",
+    "location_gmaps": "https://maps.app.goo.gl/EnX6R9fGuktm27de6",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/1KdukEBHey/",
+      "https://web.facebook.com/share/p/1JEaDTHniL/",
+      "https://web.facebook.com/share/p/18g6JBBTp5/",
+      "https://www.facebook.com/cosplayjakarta",
+      "http://asianbeat.com/id/fukuoka_info.html"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "The Japan Foundation, Jakarta",
+        "Prefektur Fukuoka",
+        "Asianbeat Indonesia"
+      ],
+      "venue_partner": "Hall JF (The Japan Foundation, Jakarta - Gedung Summitmas I Lt. 2)",
+      "edition": "5th Anniversary Special Edition",
+      "timeline": {
+        "top_30_voting": "Awal Januari 2016 (voting LIKE Facebook pada video 30 besar dari total 118 peserta)",
+        "grand_finalist_announcement": "20160112",
+        "grand_final": "20160131 (13:30 Perkenalan Fukuoka Asian Beat, 15:30 Kara OK Compe Grand Final)",
+        "winner_trip_to_fukuoka": "20160303 (4 hari 3 malam di Fukuoka, Jepang)"
+      },
+      "ticket_info": {
+        "htm": "GRATIS (Tanpa tanda masuk)"
+      },
+      "special_guests_and_delegates": [
+        "Hiroshi Ogawa (Gubernur Prefektur Fukuoka)",
+        "Jajaran Pejabat Pemerintah Daerah Fukuoka",
+        "Pengusaha Industri Hiburan Jepang"
+      ],
+      "competition": {
+        "categories": [
+          {
+            "name": "JF Kara OK Compe Grand Final",
+            "total_applicants": 118,
+            "semifinalists_count": 30,
+            "finalists_count": 10,
+            "winner": "Kesta",
+            "prizes": {
+              "juara_1": "Perjalanan 4 hari 3 malam ke Fukuoka, Jepang pada 3 Maret 2016 (didampingi Aditya Rai / Doki Doki Station dan Tomoyuki Yamaki / Manajer Asian Beat)"
+            }
+          },
+          {
+            "name": "Mini Cosplay Competition",
+            "finalists_count": 10
+          }
+        ]
+      },
+      "events": [
+        "Perkenalan Fukuoka Asian Beat (13:30 WIB)",
+        "Kara OK Compe Grand Final - 10 Finalis Karaoke (15:30 WIB)",
+        "Mini Cosplay Competition - 10 Finalis Cosplay"
+      ],
+      "sponsors_and_partners": {
+        "media_partners": [
+          "Cosplay Jakarta"
+        ]
+      },
+      "social_media": {
+        "facebook": [
+          "The Japan Foundation, Jakarta",
+          "Cosplay Jakarta (https://www.facebook.com/cosplayjakarta)"
+        ],
+        "website": [
+          "http://asianbeat.com/id/fukuoka_info.html"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160131",
     "Start Time": "12:00 AM",
     "End Date": "20160201",
     "End Time": "12:00 AM",
@@ -382,6 +478,231 @@
   },
   {
     "Start Date": "20160221",
+    "Start Time": "10:00",
+    "End Date": "20160221",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Seishin no Tochi: Golden Time 'Just Do It!'",
+    "Location": "Grand Hall A Lantai GF/LG, Mangga Dua Square, Jakarta Utara",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "seishin_no_tochi_golden_time_2016_mangga_dua_square_jakarta",
+    "location_address": "Jl. Gn. Sahari No.1, Ancol, Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.1392904055504065, 106.83163605941257",
+    "location_gmaps": "https://maps.app.goo.gl/5n3ZkfoJMQJeQQJBA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/1GpLSNjxSd/",
+      "https://web.facebook.com/events/584594828359072/",
+      "https://web.facebook.com/share/p/1EKG2WoJA5/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Komunitas Seishin no Tochi (Universitas Gunadarma)",
+        "Doki Doki Morning Team",
+        "SYZYGY99"
+      ],
+      "venue_partner": "Mangga Dua Square (Grand Hall A Lantai GF/LG)",
+      "theme": "Golden Time 'Just Do It!'",
+      "ticket_info": {
+        "htm": "FREE ENTRY"
+      },
+      "performers": {
+        "guest_stars": [
+          "Black Paper Moon",
+          "Doki Doki Morning Kabukirangers",
+          "Kawaii Metal",
+          "Ai48"
+        ],
+        "special_performances": [
+          "Rudy Chan",
+          "AmbiDai",
+          "LI6HT Acapella",
+          "Raizen Band",
+          "Konohafams",
+          "Mini Metal",
+          "Kenjutsu"
+        ]
+      },
+      "mc": [
+        "Citra Chairunnissa",
+        "Milokuma"
+      ],
+      "judges": {
+        "sing_cover_competition": [
+          "Mari NoHeart",
+          "@Hikari"
+        ],
+        "dance_cover_competition": [
+          "Deni Qybo",
+          "Rexy"
+        ],
+        "coswalk_competition": [
+          "Rikku Tachibana",
+          "Prayogo Sulaksono"
+        ],
+        "fanart_mascot_competition": [
+          "69"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "SEITO Dance Cover Competition",
+            "registration_fee": "Rp 50.000 / grup",
+            "rules": "Lagu berbahasa Jepang, durasi maksimal 7 menit (format MP3), pelunasan H-7, wajib mengikuti TM",
+            "prizes": {
+              "juara_1": "Uang tunai Rp 500.000 + Trophy + Sertifikat + Goodiebag",
+              "juara_2": "Uang tunai Rp 300.000 + Sertifikat + Goodiebag",
+              "juara_3": "Uang tunai Rp 200.000 + Sertifikat + Goodiebag"
+            },
+            "contact_person": {
+              "name": "Pandama",
+              "phone": "087780580801",
+              "bbm": "79fbb7b0"
+            }
+          },
+          {
+            "name": "SEITO Sing Cover Competition (Solo / Duet)",
+            "registration_fee": "Rp 25.000 / grup atau solo",
+            "rules": "Lagu berbahasa Jepang, 1 lagu durasi maksimal 5 menit (format MP3), pelunasan H-7, wajib mengikuti TM",
+            "prizes": {
+              "juara_1": "Uang tunai Rp 300.000 + Trophy + Sertifikat + Goodiebag",
+              "juara_2": "Uang tunai Rp 200.000 + Sertifikat + Goodiebag",
+              "juara_3": "Uang tunai Rp 100.000 + Sertifikat + Goodiebag"
+            },
+            "contact_person": {
+              "name": "Pandama",
+              "phone": "087780580801",
+              "bbm": "79fbb7b0"
+            }
+          },
+          {
+            "name": "SEITO Band Akustik Perform",
+            "registration_fee": "Rp 35.000 / grup",
+            "rules": "Lagu berbahasa Jepang, durasi 12 menit termasuk cek sound, panitia hanya menyediakan cajon",
+            "contact_person": {
+              "name": "Pandama",
+              "phone": "087780580801",
+              "bbm": "79fbb7b0"
+            }
+          },
+          {
+            "name": "SEITO Wotagei Perform",
+            "registration_fee": "Rp 25.000 / grup",
+            "rules": "Lagu berbahasa Jepang, durasi maksimal 7 menit (format MP3)",
+            "contact_person": {
+              "name": "Pandama",
+              "phone": "087780580801",
+              "bbm": "79fbb7b0"
+            }
+          },
+          {
+            "name": "SEITO Coswalk Competition",
+            "registration_fee": "Rp 20.000 / peserta",
+            "rules": "Cosplay anime, tokusatsu, casual, dll. (tanpa unsur yaoi/yuri, SARA, pornografi), BGM dari panitia, batas registrasi ulang pukul 15:00",
+            "prizes": {
+              "best_crossdress": "Uang tunai + Sertifikat + Goodiebag",
+              "best_character": "Uang tunai + Sertifikat + Goodiebag"
+            },
+            "contact_person": {
+              "name": "Yondra Marsada",
+              "phone": "082110951494",
+              "bbm": "79ddd438"
+            }
+          },
+          {
+            "name": "Fanart Mascot Competition",
+            "registration_deadline": "20160217",
+            "rules": "Menggambar maskot kembar Seira dan Toshi dengan tema Golden Time (digital atau manual ukuran A4 300 dpi), dikirim ke ai.thasya18@gmail.com",
+            "prizes": {
+              "winners": "2 Pemenang mendapatkan Sertifikat + Hadiah Menarik"
+            },
+            "contact_person": {
+              "name": "Ai",
+              "phone": "082124567481",
+              "line_id": "FURIPINAIFU69"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Flashmob",
+        "Wotagei Performance",
+        "Band Akustik",
+        "Cabaret Cosplay",
+        "Coswalk Competition",
+        "Solo/Duet Sing Cover Cosplay Competition",
+        "Dance Cover Competition",
+        "Fanart Mascot Competition",
+        "Bazaar (Nume Shop, @dokidoki otaku, Nichijou Shop, yoro zuya, sushikumura, ATA store, phie shop, kue suka suka mamaku, look this)"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Mangga Dua Square Mall",
+          "SYZYGY99",
+          "The Japan Foundation, Jakarta"
+        ],
+        "community_and_media_partners": [
+          "Seishin no Tochi Community (Gunadarma Community)",
+          "Costaku (Cosplay dan Otaku) Team",
+          "Ita Indonesia",
+          "Sozo-ryoku Cosplay Team",
+          "Media Have Fun",
+          "GemarJepang.com",
+          "Tokyones Indonesia",
+          "Buzz Radio ID",
+          "Japan Circle",
+          "Depok Anime Lovers Community - DALCo",
+          "Komunitas Pecinta Anime Jakarta (KOPAJA)",
+          "Komunitas Otaku Jakarta",
+          "Numpang Lewat Fams",
+          "Bogor Nihon-Bu",
+          "Jakarta Gakure On The Road Revolution - Jagoer",
+          "Anime Lovers Tangerang (ANVERSTA)",
+          "Islamic Otaku Community Indonesia (IOCI)",
+          "Black Heart University (B.H.U)",
+          "J-lovers_INDO",
+          "J-Hidamari",
+          "Babymetal JABODETABEK",
+          "DJC Depok Japan Community",
+          "Cosplay House Party",
+          "JapaneseZone (JZ) Unindra",
+          "Kiseki Team"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "087780580801 (Pandama)",
+          "082110951494 (Yondra Marsada)",
+          "082124567481 (Ai)"
+        ],
+        "email": [
+          "seishinnotochi@gmail.com",
+          "ai.thasya18@gmail.com"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160221",
     "Start Time": "9:00 AM",
     "End Date": "20160221",
     "End Time": "8:00 PM",
@@ -411,6 +732,87 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160227",
+    "Start Time": "10:00",
+    "End Date": "20160228",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Japanese World 2016: Mukashi kara Mirai e Tsunagaru",
+    "Location": "Gedung FIB Kampus B Universitas Airlangga, Surabaya",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "japanese_world_2016_universitas_airlangga_surabaya",
+    "location_address": "Jl. Airlangga No.4 - 6, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur 60115",
+    "location_city": "Surabaya",
+    "location_coordinate": "-7.272066910228537, 112.75870484290452",
+    "location_gmaps": "https://goo.gl/maps/VieFvrkfijTWsJAKA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://sastrajepang-unair.blogspot.com/2016/01/japanese-world-2016.html",
+      "https://arashidoz.wordpress.com/2016/04/03/report-japanese-world-unair-2016/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Budaya Tradisional Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "HIMA Sastra Jepang Universitas Airlangga"
+      ],
+      "venue_partner": "Gedung Fakultas Ilmu Budaya (FIB), Kampus B Universitas Airlangga",
+      "theme": "Mukashi kara Mirai e Tsunagaru (Dari masa lalu terhubung ke masa depan)",
+      "ticket_info": {
+        "htm": "Gratis"
+      },
+      "performers": {
+        "guest_stars": [
+          "Henohenomoheji (Bandung)"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Kompetisi Akademik",
+          "Kompetisi Umum",
+          "Cosplay Competition"
+        ]
+      },
+      "events": [
+        "Kompetisi (Akademik & Umum)",
+        "Workshop",
+        "Band & Dance Performance",
+        "Traditional Art",
+        "Stan Kuliner, Aksesoris, dan Komunitas",
+        "Rumah Hantu (Obake Yashiki)",
+        "JW Cafe",
+        "Foto Yukata",
+        "Bon Odori",
+        "Pesta Kembang Api (Hanabi)"
+      ],
+      "contact": {
+        "phone": [
+          "087852648060 (Anin - Acara)",
+          "081558797907 (Dita - Pendaftaran)",
+          "088211065371 (Nisrina - Stan)"
+        ],
+        "line": [
+          "@hul4165m"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160305",
@@ -572,6 +974,126 @@
   },
   {
     "Start Date": "20160326",
+    "Start Time": "",
+    "End Date": "20160327",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Tokyo Hype Fair 2016",
+    "Location": "Drop Off / Outdoor Mangga Dua Square, Jakarta Utara",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "tokyo_hype_fair_2016_mangga_dua_square_jakarta",
+    "location_address": "Jl. Gn. Sahari No.1, Ancol, Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.1392904055504065, 106.83163605941257",
+    "location_gmaps": "https://maps.app.goo.gl/5n3ZkfoJMQJeQQJBA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/p/1FXDW9txJR/",
+      "https://www.facebook.com/barcodecompany?fref=nf"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Barcode Organizer (Barcode Company)"
+      ],
+      "venue_partner": "Mangga Dua Square (Area Drop Off / Outdoor)",
+      "timeline": {
+        "registration_deadline": "20160323",
+        "competition_day": "20160326",
+        "festival_period": "20160326 - 20160327"
+      },
+      "competition": {
+        "name": "Tokyo Hype Contest",
+        "categories": [
+          {
+            "name": "Japanese Band Competition (J-Band)",
+            "date": "20160326",
+            "registration_fee": "Rp 150.000 / band",
+            "rules": "Membawakan lagu Jepang untuk segala aliran (all genre, termasuk growl, scream, truth, pig squeal, dll.)",
+            "registration_links": [
+              "http://goo.gl/forms/OBlH1WzVoU",
+              "http://goo.gl/forms/yhEh1xRNUW"
+            ],
+            "prizes": {
+              "juara_1": "Uang tunai Rp 1.000.000",
+              "juara_2": "Uang tunai Rp 750.000"
+            }
+          },
+          {
+            "name": "JPOP Idol Dance Competition (Idol Cover)",
+            "date": "20160326",
+            "registration_fee": "Rp 80.000 / tim",
+            "rules": "Meng-cover idol group Jepang dengan durasi maksimal 6 menit",
+            "registration_links": [
+              "http://goo.gl/forms/jtBOqdxIi9",
+              "http://goo.gl/forms/LVkvyGo3Jt"
+            ],
+            "prizes": {
+              "juara_1": "Uang tunai Rp 800.000",
+              "juara_2": "Uang tunai Rp 500.000"
+            }
+          },
+          {
+            "name": "Japanese Karaoke Competition",
+            "date": "20160326",
+            "registration_fee": "Rp 25.000 / orang",
+            "rules": "Membawakan lagu Jepang dengan durasi maksimal 6 menit",
+            "registration_links": [
+              "http://goo.gl/forms/IdcSTe8qqO",
+              "http://goo.gl/forms/fEHkKVNL0D"
+            ],
+            "prizes": {
+              "juara_1": "Uang tunai Rp 750.000",
+              "juara_2": "Uang tunai Rp 500.000"
+            }
+          },
+          {
+            "name": "Cosstreet Competition",
+            "registration_fee": "Gratis",
+            "prizes": {
+              "general": "Voucher uang tunai"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Tokyo Hype Contest (J-Band, JPOP Idol Dance, Karaoke, Cosstreet)",
+        "Bazaar Makanan, Pernak-pernik, dan Fashion Bertema Jepang"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Mangga Dua Square"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "089637443998"
+        ]
+      },
+      "social_media": {
+        "facebook": [
+          "Barcode Company (barcodecompany)"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160326",
     "Start Time": "12:00 AM",
     "End Date": "20160327",
     "End Time": "12:00 AM",
@@ -652,6 +1174,153 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160409",
+    "Start Time": "13:00",
+    "End Date": "20160410",
+    "End Time": "17:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "AKASHI 2016: Atarashii no kiseki, Towards the future",
+    "Location": "SMA Negeri 4 Bekasi, Bekasi",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "akashi_2016_sman_4_bekasi",
+    "location_address": "Perumahan Jl. Cemara Permai No.63B, RT.001/RW.010, Harapan Jaya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17124",
+    "location_city": "Bekasi",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.213491379910395, 106.98304635022181",
+    "location_gmaps": "https://maps.app.goo.gl/QRpLMFXiQ5YGrE8B9",
+    "links": [
+      "https://otakutangsel.wordpress.com/2016/03/25/akashi-2016-sman-4-bekasi/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang"
+      ],
+      "organizer": [
+        "Lingua 4 SMA Negeri 4 Bekasi (@akashisman4bks)"
+      ],
+      "venue_partner": "SMA Negeri 4 Bekasi",
+      "theme": "Atarashii no kiseki, Towards the future",
+      "timeline": {
+        "competition_day": "20160409 (13:00 - 16:00)",
+        "festival_day": "20160410 (07:30 - 17:00)"
+      },
+      "ticket_info": {
+        "presale": "Rp 10.000",
+        "ots": "Rp 15.000"
+      },
+      "performers": {
+        "guest_stars": [
+          "Can I Rock",
+          "Shadow Cosplay Team",
+          "Love Tune",
+          "Masterpiece"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Doujinshi",
+            "eligibility": "SMA / Sederajat",
+            "contact_person": {
+              "name": "Ahmad Fathi",
+              "phone": "089667459708",
+              "line_id": "fathi_ibrahimov"
+            }
+          },
+          {
+            "name": "Kana",
+            "eligibility": "SMA / Sederajat",
+            "contact_person": {
+              "name": "Fitri Fauziyah",
+              "phone": "085710330370",
+              "line_id": "fitrifauziyyah_"
+            }
+          },
+          {
+            "name": "LCT (Lomba Cerdas Cermat)",
+            "eligibility": "SMA / Sederajat",
+            "contact_person": {
+              "name": "Virly Rahma",
+              "phone": "083804942318",
+              "line_id": "virly.rahma"
+            }
+          },
+          {
+            "name": "Mading",
+            "eligibility": "SMA / Sederajat",
+            "contact_person": {
+              "name": "Shofiyah A",
+              "phone": "081282220478",
+              "line_id": "shofiyaadila"
+            }
+          },
+          {
+            "name": "Fanfiction",
+            "eligibility": "SMA / Sederajat",
+            "contact_person": {
+              "name": "Nadia F.",
+              "phone": "083871972357",
+              "line_id": "nadiice"
+            }
+          },
+          {
+            "name": "Karaoke",
+            "eligibility": "SMA / Sederajat dan Umum",
+            "contact_person": {
+              "name": "Afina Nada",
+              "phone": "08998825330",
+              "line_id": "vinanada"
+            }
+          },
+          {
+            "name": "Cosplay",
+            "eligibility": "SMA / Sederajat dan Umum",
+            "contact_person": {
+              "name": "M. Divy",
+              "phone": "081297597167",
+              "line_id": "divymiftah"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Competition Day (9 April 2016)",
+        "Festival Day (10 April 2016)"
+      ],
+      "contact": {
+        "phone": [
+          "089666958081 (Budi)",
+          "089690340307 (Wynne)",
+          "081511626034 (Dito)"
+        ],
+        "line": [
+          "fachrybhermawan (Budi)",
+          "wynnehestia_ (Wynne)",
+          "muhammad_satrio25 (Dito)",
+          "@etq4699r (Official LINE)"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "@akashisman4bks"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160417",
@@ -749,6 +1418,205 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160430",
+    "Start Time": "10:00",
+    "End Date": "20160501",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "J-ALL STAR CARNIVAL",
+    "Location": "Drop Off Mangga Dua Square, Jakarta Utara",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "j_all_star_carnival_2016_mangga_dua_square_jakarta",
+    "location_address": "Jl. Gunung Sahari No. 1, Ancol, Kec. Pademangan",
+    "location_city": "Jakarta Utara",
+    "location_country": "Indonesia",
+    "location_coordinate": "",
+    "location_gmaps": "",
+    "links": [
+      "https://web.facebook.com/share/p/19tCNS5DeK/",
+      "https://www.facebook.com/events/444084759122794/?active_tab=posts"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Seiyuu / Dubbing",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "SYZYGY99"
+      ],
+      "venue_partner": "Mangga Dua Square (Area Drop Off)",
+      "theme": "Japanese Carnival",
+      "ticket_info": {
+        "htm": "FREE ENTRY",
+        "bazaar_booth": {
+          "price": "Rp 200.000 (2 hari)",
+          "facilities": "Ukuran 2x2m (karpet), 1 meja, 2 kursi, listrik 2A, diperbolehkan menggunakan gas 3kg",
+          "contact_person": "Deni (WA / LINE: 0819-0883-5630)"
+        }
+      },
+      "performers": {
+        "guest_stars": [
+          "XSHIBUYA",
+          "AMAKUSA",
+          "SCARLET EVE"
+        ],
+        "special_guests_jindo_2001": [
+          "SPEED POP (Cover Ayumi Hamasaki)",
+          "SAKURA DROPS (Cover Luna Sea)",
+          "ZEAL (Cover Anime & Dorama)",
+          "AIZEN (Cover X-Japan)",
+          "ONIZUKA (Cover Mucc)",
+          "WASABI (Cover Dir en Grey, L'Arc~en~Ciel)"
+        ],
+        "special_guitar_show": [
+          "Mist (Scarlet Eve)",
+          "Lexy (Blodwen)",
+          "Eben"
+        ]
+      },
+      "judges": {
+        "band_competition": [
+          "Lexy (Blodwen)",
+          "Cia (XSHIBUYA)",
+          "Raja (Amakusa, Daishi)",
+          "Alex (Tokyolite)"
+        ],
+        "karaoke_competition": [
+          "Bee (Blodwen)",
+          "Barry (Amakusa)",
+          "Sekar Khatulistiwa"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Band Competition",
+            "quota": "20 Band (seleksi profil & video YouTube)",
+            "registration_fee": "Rp 100.000 (dibayar jika lolos 20 besar)",
+            "registration_email": "jallstarband@gmail.com",
+            "contact_phone": "081807412212",
+            "schedule": {
+              "re_registration": "Paling lambat pukul 10:00 di hari H",
+              "preliminary": "20160430 pukul 11:00 WIB (2 lagu Jepang, durasi 15 menit)",
+              "final": "20160501 (5 band finalis, 1 lagu bebas & 1 lagu Nasional)"
+            },
+            "prizes": {
+              "juara_1": "Rp 1.500.000 + Trophy + Sertifikat ++",
+              "juara_2": "Rp 750.000 + Trophy + Sertifikat ++",
+              "juara_3": "Rp 500.000 + Trophy + Sertifikat ++"
+            }
+          },
+          {
+            "name": "Karaoke Competition",
+            "quota": "20 Peserta (seleksi video YouTube)",
+            "registration_fee": "Gratis",
+            "registration_deadline": "20160416",
+            "registration_email": "jallstarkaraoke@gmail.com",
+            "contact_phone": "081807412212",
+            "schedule": {
+              "re_registration": "Pukul 10:00 WIB",
+              "preliminary": "20160430 pukul 12:00 WIB (1 lagu Jepang)",
+              "final": "20160501 (6 finalis, 2 lagu Jepang bebas)"
+            },
+            "prizes": {
+              "juara_1": "Rp 1.000.000 + Trophy ++",
+              "juara_2": "Rp 750.000 + Trophy ++",
+              "juara_3": "Rp 500.000 + Trophy ++"
+            }
+          },
+          {
+            "name": "Cosstreet Competition",
+            "registration_fee": "Gratis",
+            "registration_email": "jallstarcosplay@gmail.com",
+            "contact_phone": "081807412212",
+            "schedule": {
+              "date": "20160430",
+              "re_registration": "10:00 - 13:00 WIB",
+              "session_1": "14:00 WIB",
+              "session_2": "17:00 WIB"
+            },
+            "prizes": {
+              "session_1": "5 Medali Emas (dipilih langsung di atas panggung)",
+              "session_2": "5 Medali Emas (dipilih langsung di atas panggung)"
+            }
+          },
+          {
+            "name": "Seiyuu Competition",
+            "quota": "30 Orang (Individu / Perorangan)",
+            "registration_fee": "Gratis",
+            "registration_deadline": "20160423",
+            "registration_email": "jallstarseiyuu@gmail.com",
+            "contact_phone": "087884317635",
+            "schedule": {
+              "audition": "20160430",
+              "final": "20160501"
+            },
+            "prizes": {
+              "juara_1": "Rp 750.000 + Trophy + Giant Check",
+              "juara_2": "Rp 500.000 + Trophy + Giant Check",
+              "juara_3": "Rp 300.000 + Trophy + Giant Check"
+            }
+          },
+          {
+            "name": "Cosplay Competition"
+          }
+        ]
+      },
+      "events": [
+        "Tribute to Pinky Luxun (Talk Show & Gathering Cosplayer Tahun 2000-2010)",
+        "Special Guitar Show (Mist, Lexy, Eben)",
+        "Gathering Gameindo",
+        "Flashmob & Flashmob Doki Doki Morning",
+        "Cosplay Gathering",
+        "Itasha, Itansha, Itachari Showcase",
+        "Workshop Manga",
+        "Games Booth",
+        "Food & Accessories Bazaar"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Mangga Dua Square"
+        ],
+        "media_partners": [
+          "Japanese Station",
+          "EventsID.co"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "081807412212 (Saskwan)",
+          "0819-0883-5630 (Deni - Bazaar)",
+          "087884317635 (Seiyuu Competition)"
+        ],
+        "email": [
+          "jallstarcarnival@gmail.com",
+          "jallstarband@gmail.com",
+          "jallstarkaraoke@gmail.com",
+          "jallstarcosplay@gmail.com",
+          "jallstarseiyuu@gmail.com"
+        ]
+      },
+      "social_media": {
+        "facebook": [
+          "J-ALL STAR CARNIVAL"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160430",
@@ -859,6 +1727,135 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160505",
+    "Start Time": "",
+    "End Date": "20160507",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Harumatsuri 11: Find Your Imagination",
+    "Location": "Kampus B FKIP UHAMKA, Pasar Rebo, Jakarta Timur",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "harumatsuri_11_2016_fkip_uhamka_jakarta_timur",
+    "location_address": "Jl. Tanah Merdeka No.20, RT.11/RW.2, Rambutan, Kec. Ciracas, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13830",
+    "location_city": "Jakarta Timur",
+    "location_coordinate": "-6.303376038404261, 106.87155648923097",
+    "location_gmaps": "https://goo.gl/maps/W8pd7FbaR49A9xqPA",
+    "location_country": "Indonesia",
+    "links": [
+      "https://jfuin.blogspot.com/2016/03/upcoming-event-temukan-imajinasimu-di.html",
+      "http://harumatsuriuhamka.blogspot.co.id/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Kompetisi Akademik / Bahasa Jepang",
+        "Budaya Tradisional Jepang",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Program Studi Pendidikan Bahasa Jepang FKIP UHAMKA (@harmatuhamka)"
+      ],
+      "venue_partner": "Kampus B FKIP UHAMKA",
+      "edition": "11th Edition",
+      "theme": "Find Your Imagination (想像の扉を見つけよう!)",
+      "ticket_info": {
+        "htm": "FREE ENTRY"
+      },
+      "performers": [
+        "Fatimah Zahratunnisa",
+        "MEA",
+        "Honey Beat",
+        "LiveArt",
+        "Shadow Team",
+        "Yosakoi Hyakka Ryoran (YHR)",
+        "Uhamka Choir",
+        "Live Theater Mahasiswa Bahasa Jepang UHAMKA",
+        "Taiko Umaku Eisa",
+        "Awa Odori",
+        "Jakarta Shashin Club",
+        "JAKK"
+      ],
+      "competition": {
+        "educational_categories": [
+          "Lomba Pidato",
+          "Lomba Mading",
+          "Kana Taikai",
+          "Lomba Roleplay",
+          "Lomba Cerdas Cermat"
+        ],
+        "general_categories": [
+          "Lomba Band",
+          "Lomba Karaoke",
+          "Lomba Fanart",
+          "Yukata Contest",
+          "Kanji Taikai",
+          "Lomba Makan Takoyaki dan Kakigori"
+        ],
+        "sport": [
+          "Harumatsuri Cup"
+        ]
+      },
+      "events": [
+        "Hanabi Taikai (Festival Kembang Api)",
+        "Obake Yashiki (by JAKK)",
+        "Workshop Kurumie",
+        "Charity Event",
+        "Bazaar"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Kawaii",
+          "Gatsby",
+          "Pixy",
+          "Sakura"
+        ],
+        "media_partners": [
+          "Sunday!",
+          "JFUIN",
+          "Media Have Fun",
+          "Islamic Otaku Community",
+          "JPI",
+          "Japanese Music ID",
+          "OUCH!",
+          "Gemar Anime",
+          "AMH Magz",
+          "Regalien"
+        ]
+      },
+      "contact": {
+        "email": [
+          "uhamkaharumatsuri@gmail.com"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@harmatuhamka"
+        ],
+        "twitter": [
+          "@harmatuhamka"
+        ],
+        "facebook": [
+          "Harumatsuri_UHAMKA"
+        ],
+        "website": [
+          "http://harumatsuriuhamka.blogspot.co.id/"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160507",
@@ -1471,6 +2468,184 @@
   },
   {
     "Start Date": "20160619",
+    "Start Time": "12:00",
+    "End Date": "20160619",
+    "End Time": "20:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Bukber Shimashou 2",
+    "Location": "Drop Off Mangga Dua Square, Jakarta Utara",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "bukber_shimashou_2_2016_mangga_dua_square_jakarta",
+    "location_address": "Jl. Gn. Sahari No.1, Ancol, Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.138570753669269, 106.83166988650629",
+    "location_gmaps": "https://g.page/Mangga2Square",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/p/1MD2hvQXX8/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Gathering / Komunitas",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Bukber Shimashou (@BukberShimashou)"
+      ],
+      "venue_partner": "Drop Off Mangga Dua Square",
+      "edition": "2nd Edition",
+      "ticket_info": {
+        "htm_general_area": "Gratis (area terbuka)",
+        "presale_bukber_batch_1": "Terpenuhi (kuota 500 tiket)",
+        "presale_bukber_batch_2": "Rp 20.000 (s.d. 15 Juni 2016 pukul 23:59 khusus komunitas terdaftar)",
+        "ots_bukber": "Rp 20.000 (kuota 100 tiket)"
+      },
+      "performers": {
+        "guest_stars": [
+          "Angelina Hirawan",
+          "Amakusa",
+          "Rachel Florencia",
+          "Meliana Marthina",
+          "IMP Kariin-Chan",
+          "Aya Anjani",
+          "DDMKabukiRangers",
+          "EGAO",
+          "Can I Rock"
+        ]
+      },
+      "events": [
+        "Perkenalan Komunitas (40+ komunitas)",
+        "Stand Komunitas",
+        "Game Komunitas (Otoya, Marathon Gambar, Jankenpon)",
+        "Penampilan Komunitas",
+        "Community Award",
+        "Ramadhan Sedekah",
+        "Stand Accessories & Makanan",
+        "Transaksi Anime (area colokan listrik & tukar data)",
+        "Buka Puasa Bersama & Tarawih Bareng"
+      ],
+      "rundown": [
+        {
+          "time": "12:00",
+          "activity": "Open Re-Registration"
+        },
+        {
+          "time": "12:00 - 12:30",
+          "activity": "Perkenalan Komunitas"
+        },
+        {
+          "time": "12:30 - 13:00",
+          "activity": "Guest Star: Angelina"
+        },
+        {
+          "time": "13:00 - 13:30",
+          "activity": "Guest Star: EGAO"
+        },
+        {
+          "time": "13:30 - 13:45",
+          "activity": "Games (Otoya)"
+        },
+        {
+          "time": "13:45 - 14:15",
+          "activity": "Guest Star: Rachel Florencia"
+        },
+        {
+          "time": "14:15 - 14:30",
+          "activity": "Games (Marathon Gambar)"
+        },
+        {
+          "time": "14:30 - 15:00",
+          "activity": "Guest Star: Amakusa"
+        },
+        {
+          "time": "15:00 - 15:30",
+          "activity": "Guest Star: Aya Anjani"
+        },
+        {
+          "time": "15:30 - 15:45",
+          "activity": "Games (Jankenpon)"
+        },
+        {
+          "time": "15:15 - 16:15",
+          "activity": "Guest Star: Can I Rock"
+        },
+        {
+          "time": "16:15 - 16:30",
+          "activity": "Istirahat"
+        },
+        {
+          "time": "16:30 - 16:45",
+          "activity": "Games (Jankenpon Final Stage)"
+        },
+        {
+          "time": "16:45 - 17:25",
+          "activity": "Penampilan Komunitas"
+        },
+        {
+          "time": "17:25 - 17:40",
+          "activity": "Guest Star: DDMKabuki Rangers"
+        },
+        {
+          "time": "17:50 - 19:30",
+          "activity": "Buka Puasa & Istirahat"
+        },
+        {
+          "time": "19:30 - 20:00",
+          "activity": "Pengumuman, Penutupan & Dokumentasi"
+        },
+        {
+          "time": "20:00",
+          "activity": "Tarawih Bareng"
+        }
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Kizaru Animanga"
+        ],
+        "media_partners": [
+          "GwiGwi",
+          "Cosplay ID",
+          "Forunesia.Com",
+          "Akiba Nation",
+          "@JdoramaID",
+          "Japanese Music ID",
+          "Naruto INA",
+          "Media Have Fun",
+          "@KamenRider_Crew",
+          "AnimesekaiFM"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "0896-7806-1122 (Indra)",
+          "0896-0468-7036 (Zawil)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@BukberShimashou"
+        ],
+        "twitter": [
+          "@BukberShimashou"
+        ],
+        "facebook": [
+          "Bukber Shimashou"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160619",
     "Start Time": "12:00 AM",
     "End Date": "20160620",
     "End Time": "12:00 AM",
@@ -1503,6 +2678,74 @@
   },
   {
     "Start Date": "20160625",
+    "Start Time": "13:00",
+    "End Date": "20160625",
+    "End Time": "20:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Gackt Ramadhan Party 3",
+    "Location": "Loop Station, Kebayoran Baru, Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "gackt_ramadhan_party_3_2016_loop_station_jakarta",
+    "location_address": "Loop Station, Jl. Mahakam No.3, Kramat Pela, Kec. Kebayoran Baru, Kota Jakarta Selatan, DKI Jakarta 12130",
+    "location_city": "Jakarta Selatan",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.24415170443506, 106.79657875285739",
+    "location_gmaps": "https://maps.app.goo.gl/NB4pXwkphcJbWzRJ8",
+    "links": [
+      "https://web.facebook.com/MEAindonesiaofficial",
+      "https://web.facebook.com/share/1FbtLXR7G4/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "G&LOVERS ID (G&LOVERS Indonesia)"
+      ],
+      "venue_partner": "Loop Station (Mahakam, Blok M)",
+      "edition": "3rd Edition",
+      "performers": {
+        "band_performances": [
+          "Floating Material",
+          "Black Paper Moon",
+          "MEA",
+          "MEYTA",
+          "drei",
+          "BLODWEN"
+        ],
+        "special_performance": [
+          "Duta"
+        ],
+        "sing_cover": [
+          "Baby Potato",
+          "Haku & Mari",
+          "Nyxen"
+        ]
+      },
+      "events": [
+        "Gackt Fans Community Gathering",
+        "J-Rock & Visual Kei Band Performances",
+        "Sing Cover Showcase"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Media Have Fun",
+          "KareiHaoki"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160625",
     "Start Time": "12:00 AM",
     "End Date": "20160626",
     "End Time": "12:00 AM",
@@ -1532,6 +2775,201 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160717",
+    "Start Time": "",
+    "End Date": "20160717",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "asianbeat Anisong Karaoke Competition (Fukuoka Fair 2016)",
+    "Location": "AEON MALL BSD CITY, Tangerang",
+    "Comment": "",
+    "Online/Offline": "Hybrid (Online Audition & Offline Final)",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "asianbeat_anisong_karaoke_competition_2016_aeon_mall_bsd_city",
+    "location_address": "Jl. BSD Raya Utama, Pagedangan, Kec. Pagedangan, Kabupaten Tangerang, Banten 15345",
+    "location_city": "Tangerang",
+    "location_coordinate": "-6.305143908519015, 106.64353605411492",
+    "location_gmaps": "https://goo.gl/maps/X1wjDBidLTqkVzFt5",
+    "location_country": "Indonesia",
+    "links": [
+      "https://asianbeat.com/id/feature/culture_watch/18.html"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Singing / Anisong Competition",
+        "Festival / Matsuri"
+      ],
+      "organizer": [
+        "asianbeat (Fukuoka, Japan)",
+        "Doki Doki Station"
+      ],
+      "venue_partner": "AEON MALL BSD CITY Tangerang",
+      "parent_event": "Fukuoka Fair @ AEON MALL BSD CITY Tangerang",
+      "timeline": {
+        "submission_period": "20160623 - 20160703",
+        "facebook_upload_date": "20160704",
+        "facebook_like_voting_deadline": "20160710",
+        "finalist_announcement": "20160711",
+        "final_round": "20160717"
+      },
+      "ticket_info": {
+        "registration_fee": "Gratis (tidak dipungut biaya)"
+      },
+      "judges": {
+        "anisong_karaoke_competition": [
+          "REi",
+          "YUMI"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Anisong Karaoke Competition",
+            "finalists_count": 7,
+            "prizes": {
+              "juara_1": "Uang tunai Rp 1.000.000 + Merchandise dari Fukuoka",
+              "audience_choice": "Uang tunai Rp 500.000 + Merchandise dari Fukuoka"
+            },
+            "eligibility_and_rules": [
+              "Warga Negara Indonesia (WNI) berusia 15 - 30 tahun",
+              "Tampil solo dengan menyanyikan Anisong berbahasa Jepang",
+              "Durasi video rekaman maksimal 6 menit dengan iringan karaoke / instrumental / minus one dan diunggah ke YouTube",
+              "Mengirimkan biodata lengkap dan tautan YouTube melalui email ke d2station@hotmail.com (subjek: asianbeat Karaoke Competition)",
+              "7 finalis terpilih wajib tampil langsung di Fukuoka Fair AEON MALL BSD CITY dengan menyiapkan file MP3 instrumental yang sama",
+              "Kriteria penilaian juri meliputi kualitas vokal, penampilan, dan penghayatan lagu (ditambah kontribusi voting LIKE Facebook)"
+            ]
+          }
+        ]
+      },
+      "events": [
+        "asianbeat Anisong Karaoke Competition Final",
+        "Fukuoka Fair"
+      ],
+      "contact": {
+        "email": [
+          "d2station@hotmail.com"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20160723",
+    "Start Time": "",
+    "End Date": "20160724",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "NAISHO 2: Indonesia x Japan Joyful Unison",
+    "Location": "Unika Atma Jaya Semanggi, Jakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "naisho_2_2016_unika_atma_jaya_semanggi_jakarta",
+    "location_address": "Gedung D, RT.5/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.219195632303538, 106.8151559601718",
+    "location_gmaps": "https://maps.app.goo.gl/ThijvAw5TrvvCDPT9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://kabarkampus.com/2016/07/naisho-2-indonesia-x-japan-joyful-unison/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Kelompok Kerja Kebudayaan Jepang Unika Atma Jaya / Nihon Art Ikimashou (@NAISHO_UAJ)"
+      ],
+      "venue_partner": "Universitas Katolik Indonesia Atma Jaya (Kampus Semanggi)",
+      "edition": "2nd Edition (NAISHO 2)",
+      "theme": "Indo x Japan Joyful Unison",
+      "performers": {
+        "guest_stars": [
+          "Yochi x Yamarash!",
+          "REDSHIFT",
+          "Candy Love",
+          "Rachel Florencia",
+          "Meliana Marthina",
+          "Aozora",
+          "Henohenomoheji"
+        ],
+        "special_performances": [
+          "Moiika",
+          "Jakarta Keion Club",
+          "Cover Dance",
+          "NARUTO FAMZ"
+        ],
+        "band_performances": [
+          "Fidel",
+          "Unleash The Karma",
+          "Kepik Terbang",
+          "Egao",
+          "Black Paper Moon",
+          "Mikazuki",
+          "Visual Dream"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Costreet Competition",
+          "Eating Competition"
+        ]
+      },
+      "events": [
+        "Costreet Competition",
+        "Eating Competition",
+        "Food & Merchandise Bazaar",
+        "Games"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "The Japan Foundation, Jakarta",
+          "Sushi Kiosk"
+        ],
+        "sponsors": [
+          "Yamaha",
+          "MNC Bank",
+          "SCOOP"
+        ],
+        "media_partners": [
+          "kabarkampus.com"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "085718256898 (Everlyn)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@NAISHO_UAJ"
+        ],
+        "twitter": [
+          "@NAISHO_UAJ"
+        ],
+        "facebook": [
+          "NIHON ART IKIMASHOU 'NAISHO'"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160730",
@@ -1633,6 +3071,118 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20160806",
+    "Start Time": "09:00",
+    "End Date": "20160806",
+    "End Time": "20:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Yukaina Festival 2016: Dengan Budaya Kita Menjadi Satu",
+    "Location": "Gedung Kesenian & Olahraga Pemda Cibinong, Kabupaten Bogor",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "yukaina_festival_2016_gedung_kesenian_olahraga_cibinong_bogor",
+    "location_address": "Jl. A. Yani No.40, RT.04/RW.01, Tanah Sareal, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16161",
+    "location_city": "Bogor",
+    "location_coordinate": "-6.577127230793488, 106.79875482528125",
+    "location_gmaps": "https://goo.gl/maps/AMNZ8HDx3kB72rZk8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://bandungmatsuri.blogspot.com/2016/08/yukaina-festival-universitas-pakuan.html"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Musik - Singing / Anisong Competition",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market",
+        "Budaya Tradisional Jepang"
+      ],
+      "organizer": [
+        "HIMJA Universitas Pakuan (Himpunan Mahasiswa Sastra Jepang Universitas Pakuan / @himjaunpak)"
+      ],
+      "venue_partner": "Gedung Kesenian & Olahraga Pemda Cibinong",
+      "theme": "私たちは文化で一つになろう (Dengan Budaya Kita Menjadi Satu)",
+      "ticket_info": {
+        "presale": "Rp 10.000 (+ voucher Masterpiece)",
+        "ots": "Rp 15.000"
+      },
+      "performers": {
+        "guest_stars": [
+          "Hiroaki Kato",
+          "Obake"
+        ],
+        "special_performances": [
+          "Perfame",
+          "A.L.L",
+          "Doki-Doki Morning",
+          "DJ Yochi",
+          "Black Paper Moon",
+          "Omae no Kao",
+          "Sega Band",
+          "Kira-Kira Band"
+        ]
+      },
+      "competition": {
+        "categories": [
+          "Dance Cover Competition",
+          "Band Competition",
+          "Karaoke Competition",
+          "Cosplay Competition"
+        ]
+      },
+      "events": [
+        "Traditional Performance (Odori)",
+        "Dorama",
+        "Eating Contest",
+        "Obake Yashiki (Obake House)",
+        "Bazaar (Stand Makanan, Stand Minuman, Stand Aksesoris)"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "The Japan Foundation, Jakarta",
+          "Kukche Languages"
+        ],
+        "sponsors": [
+          "Olympus Hobbies Store",
+          "Ramen 38 Sanpachi",
+          "Masterpiece Karaoke",
+          "Raito"
+        ],
+        "media_partners": [
+          "JapaBandung-Asia",
+          "RRI",
+          "Anime Otaku Bogor",
+          "Japanese Musik ID",
+          "Vocapost"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@himjaunpak"
+        ],
+        "twitter": [
+          "@himjaunpak"
+        ],
+        "facebook": [
+          "Himja Universitas Pakuan"
+        ],
+        "line": [
+          "@eag9545n"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20160806",
@@ -2546,11 +4096,11 @@
     "status": "Finished",
     "attended": "No",
     "_id": "pre_event_jimat_unj_2016",
-    "location_address": "Mangga Dua Square, Jl. Gunung Sahari No.1, Ancol, Kec. Pademangan, Kota Jakarta Utara, DKI Jakarta 14430",
+    "location_address": "Jl. Gn. Sahari No.1, Ancol, Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
     "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.138570753669269, 106.83166988650629",
+    "location_gmaps": "https://g.page/Mangga2Square",
     "location_country": "Indonesia",
-    "location_coordinate": "",
-    "location_gmaps": "",
     "links": [
       "https://web.facebook.com/share/p/18XQrurAyi/"
     ],
@@ -3858,8 +5408,8 @@
     "location_address": "Loop Station, Jl. Mahakam No.3, Kramat Pela, Kec. Kebayoran Baru, Kota Jakarta Selatan, DKI Jakarta 12130",
     "location_city": "Jakarta Selatan",
     "location_country": "Indonesia",
-    "location_coordinate": "",
-    "location_gmaps": "",
+    "location_coordinate": "-6.24415170443506, 106.79657875285739",
+    "location_gmaps": "https://maps.app.goo.gl/NB4pXwkphcJbWzRJ8",
     "links": [
       "https://web.facebook.com/share/p/18XQrurAyi/"
     ],
@@ -4054,11 +5604,11 @@
     "status": "Finished",
     "attended": "No",
     "_id": "moshi_moshi_2_smb_2016",
-    "location_address": "Summarecon Mall Bekasi, Jl. Bulevar Ahmad Yani, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "location_address": "Sentra Summarecon Bekasi, Jl. Boulevard Ahmad Yani, Marga Mulya, Kec. Bekasi Utara, Kota Bks, Jawa Barat 17142",
     "location_city": "Bekasi",
+    "location_coordinate": "-6.225914284389521, 107.00108712527887",
+    "location_gmaps": "https://g.page/summareconmallbekasi",
     "location_country": "Indonesia",
-    "location_coordinate": "",
-    "location_gmaps": "",
     "links": [
       "https://web.facebook.com/share/p/18XQrurAyi/"
     ],
@@ -4630,11 +6180,11 @@
     "status": "Finished",
     "attended": "No",
     "_id": "nihon_bungaku_days_unpak_2016",
-    "location_address": "Gedung Pascasarjana Universitas Pakuan, Jl. Pakuan No.1, Tegallega, Kec. Bogor Tengah, Kota Bogor, Jawa Barat 16129",
+    "location_address": "Jl. A. Yani No.40, RT.04/RW.01, Tanah Sareal, Kec. Tanah Sereal, Kota Bogor, Jawa Barat 16161",
     "location_city": "Bogor",
+    "location_coordinate": "-6.577127230793488, 106.79875482528125",
+    "location_gmaps": "https://goo.gl/maps/AMNZ8HDx3kB72rZk8",
     "location_country": "Indonesia",
-    "location_coordinate": "",
-    "location_gmaps": "",
     "links": [
       "https://web.facebook.com/share/p/18XQrurAyi/"
     ],

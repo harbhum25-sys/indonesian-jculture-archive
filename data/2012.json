@@ -235,6 +235,105 @@
     "source_status": "Finished"
   },
   {
+    "Start Date": "20120204",
+    "Start Time": "10:00",
+    "End Date": "20120204",
+    "End Time": "22:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HelloFest 8 Anima Expo",
+    "Location": "Balai Kartini (Nusa Indah Theatre & Kartika Expo), Jakarta Selatan",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hellofest_8_anima_expo_2012_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6 Kav. 37, RT.6/RW.3, Kuningan, Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234414603122992, 106.82539744497542",
+    "location_gmaps": "https://maps.app.goo.gl/NoDu8JU7twLzPQdz8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://tekno.kompas.com/read/2012/01/17/15320622/hellofest.2012.targetkan.10.000.pengunjung",
+      "https://otomotif.kompas.com/read/2012/01/27/2205228/index.html"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Pemutaran Film / Screening",
+        "Cosplay - Competition / Coswalk",
+        "Seminar / Talkshow",
+        "Pameran / Ekshibisi",
+        "Gathering / Komunitas",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "HelloMotion"
+      ],
+      "venue_partner": "Balai Kartini (Nusa Indah Theatre & Kartika Expo)",
+      "edition": "8th Edition (HelloFest 8 Anima Expo)",
+      "ticket_info": {
+        "htm": "Gratis"
+      },
+      "judges": {
+        "hellofest_movies": [
+          "Fred Deakin (Pendiri Airside Studio London, Inggris)"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "HelloFest Movies (Short Film & Animation Competition)",
+            "total_submissions": 304,
+            "semifinalists_count": 133,
+            "finalists_count": 23,
+            "awards": [
+              "Best Movie",
+              "Best Favorite Movie",
+              "Best Animation",
+              "Best Non Animation"
+            ],
+            "notes": "20 film hasil seleksi diputar di main stage dan 80 film lainnya diputar pada screen di area acara. Lima karya animasi terbaik diikutsertakan ke ASIAGRAPH Tokyo."
+          },
+          {
+            "name": "KostuMasa (Cosplay Competition)",
+            "participants_count": 1105,
+            "notes": "Diklaim sebagai rekor event cosplay dengan peserta terbanyak di Indonesia"
+          },
+          {
+            "name": "Lomba Desain Kaos Mandiri",
+            "theme": "Eksotika Indonesia",
+            "total_submissions": 494,
+            "finalists_count": 25,
+            "winners_count": 6,
+            "notes": "Hasil kerja sama HelloFest dengan Bank Mandiri"
+          }
+        ]
+      },
+      "events": [
+        "HelloFest Movies (Screening Film Pendek & Animasi)",
+        "KostuMasa (Kompetisi & Parade Cosplay)",
+        "Pasar HelloFest (Ekshibisi 10.000 produk kreatif, anime, action figure, komik, street fashion, movie merchandise, sneaker, gadget, kuliner)",
+        "Sharing Session dengan Fred Deakin (Airside Studio London)",
+        "Gathering Komunitas (Twilight Nusantara, Gundam Indonesia, Order 66 - Star Wars, Komunitas Dragon Ball Indonesia, Komunitas Transformers Indonesia)",
+        "Pengumuman Pemenang Lomba Desain Kaos Mandiri"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Bank Mandiri"
+        ],
+        "supported_by": [
+          "HelloMotion Academy School of Animation & Creativity",
+          "ASIAGRAPH Tokyo"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20120205",
     "End Date": "20120205",
     "Start Time": "",
@@ -1757,6 +1856,141 @@
     "location_country": "Indonesia",
     "date_precision": "day",
     "source_status": "Finished"
+  },
+  {
+    "Start Date": "20121103",
+    "Start Time": "10:30",
+    "End Date": "20121104",
+    "End Time": "21:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "HOT EVENT 2012",
+    "Location": "PRJ Kemayoran (Gambir Expo), Jakarta",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "hot_event_2012_gambir_expo_prj_kemayoran_jakarta",
+    "location_address": "Jl. Benyamin Sueb No.12, RT.2, Pademangan Tim., Kec. Pademangan, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14410",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.146943227986942, 106.84681185640488",
+    "location_gmaps": "https://goo.gl/maps/xS7djtgGtopDEHkR9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://web.facebook.com/share/1MsSmat9wi/",
+      "http://thehotevent.blogspot.com/2012/10/cosplay-contest.html",
+      "http://thehotevent.blogspot.com/2012/09/karaoke-contest.html"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Cosplay - Gathering / Parade / Casual",
+        "Musik - Band / Live Performance",
+        "Musik - J-Song Competition",
+        "Bazaar / Market",
+        "Doujin / Creator Market",
+        "Pameran / Exhibition",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Inotaku Enterprise",
+        "JIExpo",
+        "Komunitas Harajuku Cosplay Indonesia (KHCI)",
+        "Komunitas Cosplay Indonesia (KCI)"
+      ],
+      "venue_partner": "PRJ Kemayoran (Gambir Expo)",
+      "edition": "2nd Annual Event (2012)",
+      "theme": "Toys, Hobbist & Doujin Exhibition",
+      "ticket_info": {
+        "htm": "Rp 20.000 (On The Spot)"
+      },
+      "tenant_info": {
+        "free_stand_categories": [
+          "Komunitas Doujin",
+          "Komunitas Unik & Kreatif"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Cosplay Contest",
+            "date": "20121103",
+            "start_time": "14:00",
+            "registration_fee": "FREE (cukup membeli HTM)",
+            "registration_email": [
+              "inotaku.CONTEST@gmail.com"
+            ],
+            "prizes": {
+              "juara_1": "Uang Tunai Rp 1.500.000",
+              "runner_up_1": "Uang Tunai Rp 500.000",
+              "runner_up_2": "Uang Tunai Rp 500.000"
+            }
+          },
+          {
+            "name": "Karaoke Contest",
+            "schedule": "Babak 1: Sabtu, 3 November 2012 | Babak 2: Minggu, 4 November 2012",
+            "registration_fee": "Rp 25.000",
+            "registration_email": [
+              "chrysilla76@yahoo.com",
+              "inotaku.CONTEST@gmail.com"
+            ],
+            "prizes": {
+              "juara_1": "Uang Tunai Rp 500.000",
+              "juara_2": "Uang Tunai Rp 300.000",
+              "juara_3": "Uang Tunai Rp 200.000"
+            }
+          },
+          {
+            "name": "Costreet Contest HALLOWEEN",
+            "date": "20121104",
+            "registration": "On The Spot (di panggung)",
+            "grand_prize": "Rp 500.000"
+          },
+          {
+            "name": "Indonesia's Best Cosplayer Favorite 2012",
+            "date": "20121104"
+          }
+        ]
+      },
+      "events": [
+        "Music & Band (Maid Girls Band, Anime Song, J-Band Cover, Visual Kei Band)",
+        "Doujin Market Community Exhibition",
+        "Cosplay Contest",
+        "Karaoke Contest & Free Karaoke Facility",
+        "Costreet Contest Halloween",
+        "Indonesia's Best Cosplayer Favorite Showcase",
+        "Daily Flashmob",
+        "Toys & Collectible Discount Market",
+        "Free Merchandise & Japanese Food Giveaway"
+      ],
+      "sponsors_and_partners": [
+        "AAC",
+        "VOCAPOST",
+        "KAORI Nusantara",
+        "Multi Toys",
+        "Smarty Hands",
+        "Event Guide"
+      ],
+      "contact": {
+        "phone": [
+          "089-89-133-280"
+        ],
+        "email": [
+          "inotaku.CONTEST@gmail.com",
+          "chrysilla76@yahoo.com"
+        ]
+      },
+      "social_media": {
+        "twitter": [
+          "@indocosplay"
+        ]
+      }
+    }
   },
   {
     "Start Date": "20121110",
