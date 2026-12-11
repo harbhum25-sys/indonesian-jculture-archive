@@ -349,6 +349,81 @@
     }
   },
   {
+    "Start Date": "20270130",
+    "Start Time": "10:00",
+    "End Date": "20270131",
+    "End Time": "21:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Jakarta International Cosplay Championship (JICC) 2027 - The Jakarta 22nd Toys and Comics Fair 2027",
+    "Location": "Kartika Expo Center + Miangas Hall, Balai Kartini, Jakarta Selatan",
+    "Comment": "Insert to J-Event List : 20261211 18:01:26\n",
+    "Online/Offline": "Both",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "jicc_2027_jakarta_toys_and_comics_fair_balai_kartini_jakarta",
+    "location_address": "Jl. Gatot Subroto No.6, RT.6/RW.3, Kuningan Timur, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950",
+    "location_city": "Jakarta Selatan",
+    "location_coordinate": "-6.234221253144067, 106.8255054847978",
+    "location_gmaps": "https://goo.gl/maps/YUTmU7R2DxazTcxu7",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DgxDjX8vuUX/",
+      "https://forms.gle/4MTPWhSKEM2R7skB8"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Cosplay - Competition / Coswalk",
+        "Pameran / Ekshibisi",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "Sacca Production",
+        "Provaliant"
+      ],
+      "venue_partner": "Kartika Expo Center + Miangas Hall, Balai Kartini",
+      "parent_event": "The Jakarta 22nd Toys and Comics Fair 2027",
+      "edition": "3rd Edition (JICC) / 22nd Edition (Jakarta Toys and Comics Fair)",
+      "theme": "Clash of Collectibles",
+      "competition": {
+        "categories": [
+          {
+            "name": "Jakarta International Cosplay Championship (JICC)",
+            "format": "Cosplay Duo / Team (Audisi Online Jakarta & Final Internasional)",
+            "participating_countries": [
+              "Indonesia",
+              "Singapore",
+              "Thailand",
+              "Philippines"
+            ],
+            "registration_link": "https://forms.gle/4MTPWhSKEM2R7skB8",
+            "prizes": {
+              "grand_champion": "USD $1,000"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Jakarta International Cosplay Championship (JICC) 3rd Edition",
+        "The Jakarta 22nd Toys and Comics Fair 2027: Clash of Collectibles"
+      ],
+      "sponsors_and_partners": {
+        "powered_by": [
+          "Indonesia Cosplay League (ICL)"
+        ],
+        "collaborators": [
+          "Kachipot",
+          "Cosplay.ph",
+          "SCC Square"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270206",
     "Start Time": "",
     "End Date": "20270207",

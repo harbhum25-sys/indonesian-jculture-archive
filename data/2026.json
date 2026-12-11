@@ -60701,6 +60701,105 @@
     "Reminder Date": "",
     "Reminder Time": "",
     "Importance": "",
+    "Subject": "M3loshow (Meloshow 2026): An Intimate Celebration of Melonix's 3rd Anniversary",
+    "Location": "Zona Korea Creative Space, Mangga 2 Square, Jakarta Utara",
+    "Comment": "",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "m3loshow_meloshow_2026_zona_korea_creative_space_jakarta",
+    "location_address": "Jl. Gn. Sahari No.1, RT.1/RW.13, Pademangan Bar., Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.139010141620753, 106.83184489283629",
+    "location_gmaps": "https://maps.app.goo.gl/5R4w17bYmnzUK1cp7",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/melonix.ofc/p/Dge2yMBki6I/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Konser / Live Music",
+        "Musik - Idol / Dance Cover",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Melonix (@melonix.ofc)",
+        "Sisi Kanan"
+      ],
+      "venue_partner": "Zona Korea Creative Space, Mangga 2 Square",
+      "edition": "3rd Anniversary Celebration (M3loshow)",
+      "theme": "An Intimate Celebration of Melonix's 3rd Anniversary",
+      "ticket_info": {
+        "platform": "Melonix Official Website"
+      },
+      "performers": {
+        "main_act": [
+          "Melonix"
+        ],
+        "special_performers": [
+          "Chorusella",
+          "Pantheon",
+          "Onegairu"
+        ],
+        "special_collaborations": [
+          "Onegairu × Chica"
+        ]
+      },
+      "events": [
+        "Special Performance by Melonix",
+        "Special Solo Member Performance",
+        "Maidlonix",
+        "Special Guest Performances (Chorusella, Pantheon, Onegairu)",
+        "Kolaborasi Spesial Onegairu × Chica"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Daitoku UB (@daitoku.ub)"
+        ],
+        "media_and_community_partners": [
+          "@kitsu.sekai",
+          "@jkt48terbaik",
+          "@eskrim_media",
+          "@chikaidoltime",
+          "@wota62_",
+          "@koridor_17"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@melonix.ofc",
+          "@daitoku.ub"
+        ],
+        "hashtags": [
+          "#Meloshow2026",
+          "#Melonix",
+          "#MelonixIdol"
+        ]
+      },
+      "rundown": {
+        "12:00 - 13:15": "MAIDlonix",
+        "13:20": "OPEN GATE MELOSHOW",
+        "13:30 - 14:00": "PANTHEON",
+        "14:00 - 14:30": "SPECIAL SHOW MELONIX",
+        "14:30 - 15:00": "MELO BERKARAOKE!!!",
+        "15:00 - 16:00": "SPECIAL SOLO PERFORMER MELONIX MEMBER (WITH ONEGAIRU X SYNCRO WOTAGEI)",
+        "16:00 - 16:30": "MELONIX SESI 2 | ORIGINAL SONG SETLIST",
+        "16:30 - 17:00": "CHORUSELLA",
+        "17:00 - 19:00": "CHEKI CHEKI CHEKI!!!"
+      }
+    }
+  },
+  {
+    "Start Date": "20261206",
+    "Start Time": "",
+    "End Date": "20261206",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
     "Subject": "MITSU2YOU: Mitsukare 2nd Anniversary",
     "Location": "Marvel City Mall, Surabaya",
     "Comment": "Insert to J-Event List : 20261201 10:17:20\n",
@@ -61340,6 +61439,77 @@
     }
   },
   {
+    "Start Date": "20261210",
+    "Start Time": "20:00",
+    "End Date": "20261210",
+    "End Time": "22:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "J4FUN Presents: L'Arc~en~Ciel Tribute Night",
+    "Location": "Banko Music Store, Bandung",
+    "Comment": "Disiarkan secara langsung melalui TikTok Live (@j4fun.bdg) saat acara berlangsung.",
+    "Online/Offline": "Offline",
+    "status": "Finished",
+    "attended": "No",
+    "_id": "j4fun_larc_en_ciel_tribute_night_2026_banko_music_store_bandung",
+    "location_address": "Jl. Indah II No.11, Padasuka, Kec. Cimenyan, Kabupaten Bandung, Jawa Barat 40911",
+    "location_city": "Bandung",
+    "location_coordinate": "-6.893049926222114, 107.65455166486673",
+    "location_gmaps": "https://maps.app.goo.gl/GEXeKCcSyc9v6imB8",
+    "location_country": "Indonesia",
+    "links": [
+      "https://maps.app.goo.gl/HsHtKxmycnyDV8xr6?g_st=ic"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Band / Live Performance",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "J4FUN - Je For Fan (@j4fun.bdg)"
+      ],
+      "venue_partner": "Banko Music Store",
+      "theme": "L'Arc~en~Ciel Tribute Night (Just For Fun, Never Halfhearted)",
+      "performers": {
+        "tribute_performances": [
+          {
+            "name": "J4FUN",
+            "tribute_to": "L'Arc~en~Ciel",
+            "setlist": [
+              "Ready Steady Go",
+              "Good Luck My Way",
+              "Honey",
+              "Blurry Eyes",
+              "Sunadokei",
+              "New World",
+              "The Fourth Avenue Café",
+              "Daybreak's Bell",
+              "Niji",
+              "Hitomi no Jyuunin",
+              "My Heart Draws a Dream"
+            ]
+          }
+        ]
+      },
+      "events": [
+        "L'Arc~en~Ciel Tribute Live Performance (11 Lagu Setlist)",
+        "Live Streaming di TikTok (@j4fun.bdg)"
+      ],
+      "social_media": {
+        "instagram": [
+          "@j4fun.bdg"
+        ],
+        "tiktok": [
+          "@j4fun.bdg"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20261211",
     "Start Time": "",
     "End Date": "20261213",
@@ -61352,7 +61522,7 @@
     "Location": "CGV Pakuwon Mall Jogja",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "japanese_film_festival_2026_jogja",
     "location_address": "Hartono Mall, Jl. Ring Road Utara, Kaliwaru, Condongcatur, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281",
@@ -61394,7 +61564,7 @@
     "Location": "CGV Panakkukang Square",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "japanese_film_festival_2026_makassar",
     "location_address": "RCRX+PF6, Jl. Adiyaksa, Pandang, Kec. Panakkukang, Kota Makassar, Sulawesi Selatan 90231",
@@ -61436,7 +61606,7 @@
     "Location": "Kumi Ramen, Sumedang",
     "Comment": "Insert to J-Event List : 20261210 11:12:53\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "karaokuy_tribute_to_larc_en_ciel_2026_kumi_ramen_sumedang",
     "location_address": "Jalan Gunung puyuh Lingkungan Ciloa, Sukajaya, Kec. Sumedang Sel., Kabupaten Sumedang, Jawa Barat 45311",
@@ -61977,10 +62147,12 @@
     "location_country": "Indonesia",
     "links": [
       "https://www.instagram.com/p/DgGbRqhE--s/",
-      "https://www.instagram.com/p/Df43Lwqy3qV/"
+      "https://www.instagram.com/p/Df43Lwqy3qV/",
+      "https://www.instagram.com/p/Dgyfa19yhFX/",
+      "https://www.instagram.com/p/Dgy0iGIyp6l/"
     ],
     "date_precision": "day",
-    "source_status": "Finished",
+    "source_status": "archived",
     "Content": {
       "category": [
         "Festival / Matsuri",
@@ -62028,6 +62200,106 @@
           "#BagiKopi",
           "#EventJejepangan",
           "#BandungEvent"
+        ]
+      },
+      "rundown": {
+        "13.00": "OPEN GATE & PEMBUKAAN",
+        "14.00": "ANIME QUIZ & GAMES",
+        "15.00": "ISHOMA",
+        "15.30": "KAZUKI ARUTO",
+        "16.00": "SILENT BULLET",
+        "16.30": "DAILY NOTE",
+        "17.00": "SECRET HOPE",
+        "17.30": "COSWALK COMPETITION",
+        "18.00": "ISHOMA",
+        "18.30": "ANSR",
+        "19.00": "PENGUMUMAN PEMENANG COSWALK",
+        "19.15": "ISHOMA",
+        "19.30": "AVENUE J",
+        "20.00": "NAZU B2B & COPICAT SUNDAY"
+      }
+    }
+  },
+  {
+    "Start Date": "20261212",
+    "Start Time": "16:00",
+    "End Date": "20261212",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "AKIBA-JAM: IM4GI After Party",
+    "Location": "The Galeria Mall Lt. 1, Banjar",
+    "Comment": "Insert to J-Event List : 20261211 18:01:26\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "akiba_jam_im4gi_after_party_2026_the_galeria_mall_banjar",
+    "location_address": "Banua Hanyar, Kec. Kertak Hanyar, Kabupaten Banjar, Kalimantan Selatan 70654",
+    "location_city": "Banjar",
+    "location_country": "Indonesia",
+    "location_coordinate": "-3.389751477228236, 114.65533868575001",
+    "location_gmaps": "https://maps.app.goo.gl/jP4PATo3WSB3dmt9A",
+    "links": [
+      "https://www.instagram.com/p/DgxRvMMRg0U/",
+      "https://mytix.id/event/akibajam-galeria"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Musik - Idol / Dance Cover",
+        "Musik - DJ / Anisong",
+        "Gathering / Komunitas",
+        "Festival / Matsuri"
+      ],
+      "organizer": [
+        "IMAGI (@weareimagi)",
+        "AKIBA-JAM"
+      ],
+      "venue_partner": "The Galeria Mall Lt. 1",
+      "parent_event": "Pekan Raya Kuliner Galeria (@pekanrayagaleria)",
+      "timeline": {
+        "open_gate": "16:00 WIB",
+        "utattemita_session": "16:15 WIB",
+        "noir_macaron": "18:45 WIB",
+        "lluvia": "19:20 WIB",
+        "lunavelle": "19:55 WIB",
+        "odottemita_random_play_dance": "20:30 WIB",
+        "dj_cemonk": "21:10 WIB",
+        "gmtrcs": "21:40 WIB"
+      },
+      "ticket_info": {
+        "htm": "Rp 19.000",
+        "platform": "mytix.id/event/akibajam-galeria"
+      },
+      "performers": {
+        "idol_groups": [
+          "Noir Macaron",
+          "Lluvia",
+          "Lunavelle"
+        ],
+        "dj_and_anisong": [
+          "DJ Cemonk",
+          "GMTRCS"
+        ]
+      },
+      "events": [
+        "Utattemita Session",
+        "Idol Performance (Noir Macaron, Lluvia, Lunavelle)",
+        "Odottemita (Random Play Dance)",
+        "DJ / Anisong Performance (DJ Cemonk & GMTRCS)"
+      ],
+      "sponsors_and_partners": {
+        "collaborators": [
+          "Pekan Raya Kuliner Galeria (@pekanrayagaleria)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@weareimagi",
+          "@pekanrayagaleria"
         ]
       }
     }
@@ -62616,6 +62888,124 @@
   },
   {
     "Start Date": "20261219",
+    "Start Time": "09:00",
+    "End Date": "20261219",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "SATOSHI 2026 (さようなら今年 / Sayounara Kotoshi)",
+    "Location": "Gazebo Raden Wijaya, Universitas Brawijaya, Malang",
+    "Comment": "Insert to J-Event List : 20261211 18:01:26\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "satoshi_2026_gazebo_raden_wijaya_universitas_brawijaya_malang",
+    "location_address": "Jl. Veteran, Ketawanggede, Kec. Lowokwaru, Kota Malang, Jawa Timur 65145",
+    "location_city": "Malang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.955732562369898, 112.6125804319412",
+    "location_gmaps": "https://maps.app.goo.gl/szMxWyUcbnEABWvV6",
+    "links": [
+      "https://www.instagram.com/p/DgZg_v9y4zR/",
+      "https://www.instagram.com/satoshi.fibub/",
+      "https://www.instagram.com/p/DgPvftdthEL/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - Singing / Anisong Competition",
+        "Musik - Band / Live Performance",
+        "Musik - Idol / Dance Cover"
+      ],
+      "organizer": [
+        "SATOSHI (@satoshi.fibub)",
+        "NIKOGA FIB Universitas Brawijaya (@nikoga.fibub)"
+      ],
+      "venue_partner": "Gazebo Raden Wijaya, Universitas Brawijaya",
+      "theme": "さようなら今年 (Sayounara Kotoshi / Goodbye This Year)",
+      "ticket_info": {
+        "presale": "Rp 10.000",
+        "ots": "Rp 15.000"
+      },
+      "performers": {
+        "featured_performers": [
+          "VIEOS",
+          "SAM Project",
+          "Ave Mujaer",
+          "Aozora",
+          "Xeryne",
+          "Kazoku Band",
+          "Mozalelly x Limoon27",
+          "Kosmik",
+          "Aminus",
+          "Lyria",
+          "Niko Keion",
+          "Hanagatsu Wotagei"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Lomba Coswalk",
+            "judges": [
+              "Hirota",
+              "Diordivaine"
+            ]
+          },
+          {
+            "name": "Lomba J-Song",
+            "judges": [
+              "Anindityadana",
+              "Vandha"
+            ]
+          }
+        ]
+      },
+      "events": [
+        "Cosplay",
+        "Lomba Coswalk",
+        "Lomba J-Song",
+        "Live Music, Idol & Wotagei Performances",
+        "Hanabi (Kembang Api)"
+      ],
+      "sponsors_and_partners": {
+        "supported_by": [
+          "Kyou Hobby Shop",
+          "BCA",
+          "EXA",
+          "Memento"
+        ],
+        "media_partners": [
+          "OtaX",
+          "Media Formasi"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@satoshi.fibub",
+          "@nikoga.fibub"
+        ],
+        "tiktok": [
+          "@satoshi.fibub"
+        ],
+        "hashtags": [
+          "#SATOSHI",
+          "#SATOSHI2026",
+          "#さようならことし",
+          "#InfoLomba",
+          "#infoevent",
+          "#EventMalang"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261219",
     "Start Time": "15:30",
     "End Date": "20261219",
     "End Time": "",
@@ -62848,6 +63238,100 @@
           "#cosplaysemarang",
           "#eventcosplay",
           "#eventsemarang"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261220",
+    "Start Time": "",
+    "End Date": "20261220",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "EXPERIA 2026: Cosplay Competition",
+    "Location": "Universitas Ciputra Surabaya, Surabaya",
+    "Comment": "Insert to J-Event List : 20261211 18:01:26\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "experia_2026_cosplay_competition_universitas_ciputra_surabaya",
+    "location_address": "CitraLand CBD Boulevard, Jl. Waterpark Boulevard, Made, Kec. Sambikerep, Surabaya, Jawa Timur 60219",
+    "location_city": "Surabaya",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.285585459232354, 112.63159954277155",
+    "location_gmaps": "https://maps.app.goo.gl/chLjwfwbabpK7vfV8",
+    "links": [
+      "https://www.instagram.com/p/DgwQXTSs4Bk/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Festival / Matsuri"
+      ],
+      "organizer": [
+        "Universitas Ciputra Surabaya",
+        "EXPERIA 2026 (@ucexperia.id)"
+      ],
+      "venue_partner": "Universitas Ciputra Surabaya",
+      "parent_event": "EXPERIA 2026",
+      "theme": "Experience Memorabilia",
+      "performers": {
+        "special_guest_star": [
+          "BABYMETAL SURABAYA",
+          "HTONE"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Cosplay Competition",
+            "registration_fee": "Rp 50.000",
+            "prizes": {
+              "total_prize_pool": "Rp 2.400.000",
+              "juara_1": "Rp 1.000.000",
+              "juara_2": "Rp 800.000",
+              "juara_3": "Rp 600.000"
+            }
+          }
+        ]
+      },
+      "events": [
+        "Cosplay Competition",
+        "Special Guest Star Performance (BABYMETAL SURABAYA & HTONE)"
+      ],
+      "sponsors_and_partners": {
+        "sponsors": [
+          "Zaitun Food"
+        ]
+      },
+      "contact": {
+        "phone": [
+          "0882-0096-40001 (Lucy)",
+          "0877-5984-0871 (Clara)"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@ucexperia.id"
+        ],
+        "tiktok": [
+          "@ucexperia.id"
+        ],
+        "threads": [
+          "@ucexperia.id"
+        ],
+        "hashtags": [
+          "#ExperienceMemorabilia",
+          "#SmileOnExperia",
+          "#ZaitunFoodMakesMeGood",
+          "#UniversitasCiputraSurabaya",
+          "#EXPERIA2026"
         ]
       }
     }
