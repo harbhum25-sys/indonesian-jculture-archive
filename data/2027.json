@@ -1,5 +1,77 @@
 [
   {
+    "Start Date": "20270102",
+    "Start Time": "",
+    "End Date": "20270102",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Music for Humanity Present: Hatsu-Mori Collective (初森コレクティブ)",
+    "Location": "Synersialoka Creative Space, Sumedang",
+    "Comment": "Insert to J-Event List : 20261213 17:34:56\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "hatsu_mori_collective_2027_synersialoka_sumedang",
+    "location_address": "Jl. Gunung Puyuh, Sukajaya, Kec. Sumedang Selatan, Kabupaten Sumedang, Jawa Barat 45311",
+    "location_city": "Sumedang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.8719903798038615, 107.91947877781253",
+    "location_gmaps": "https://maps.app.goo.gl/gLVSMvYnHeKep1Eb8",
+    "links": [
+      "https://www.instagram.com/p/Dg313WDo7qi/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Gathering / Komunitas",
+        "Musik - Band / Live Performance",
+        "Musik - DJ / Anisong",
+        "Budaya Tradisional Jepang",
+        "Cosplay - Competition / Coswalk"
+      ],
+      "organizer": [
+        "Music for Humanity"
+      ],
+      "venue_partner": "Synersialoka Creative Space",
+      "theme": "New Year, New Roots. Grow together, give back to nature!",
+      "events": [
+        "Aksi Penanaman Pohon (Green Movement)",
+        "Anime & Cosplay",
+        "Music",
+        "Bon Odori",
+        "Karaoke Anisong"
+      ],
+      "sponsors_and_partners": {
+        "media_and_community_partners": [
+          "Japan Festival Sumedang",
+          "IMAGINE.ID",
+          "Klub Karya",
+          "Lokalangit",
+          "Klik Sumedang",
+          "Sumedang Event",
+          "Asli Sumedang",
+          "Kejabar",
+          "Putih Entertainment",
+          "Synersialoka",
+          "Inimah Sumedang"
+        ]
+      },
+      "social_media": {
+        "hashtags": [
+          "#HatsuMori",
+          "#GreenMovement",
+          "#PlantATree",
+          "#penanamanpohon",
+          "#sumedang"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270103",
     "Start Time": "",
     "End Date": "20270103",
@@ -161,6 +233,64 @@
           "Sun Bell"
         ]
       }
+    }
+  },
+  {
+    "Start Date": "20270123",
+    "Start Time": "14:00",
+    "End Date": "20270123",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "NEXTANATIVE Eight Year Anniversary Concert: UN8OUND",
+    "Location": "Mangga 2 Square Lt. 2A, Jakarta Utara",
+    "Comment": "Insert to J-Event List : 20261217 16:59:58\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "nextanative_eight_year_anniversary_concert_un8ound_2027_mangga_2_square_jakarta",
+    "location_address": "Jl. Gn. Sahari No.1, RT.1/RW.13, Pademangan Bar., Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14420",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.139010141620753, 106.83184489283629",
+    "location_gmaps": "https://maps.app.goo.gl/YZrXEmM7xUxJL4dD9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DhAVrYIzExr/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Konser / Live Music",
+        "Musik - Idol / Dance Cover"
+      ],
+      "organizer": [
+        "NEXTANATIVE"
+      ],
+      "venue_partner": "Mangga 2 Square Lt. 2A",
+      "edition": "8th Anniversary Concert",
+      "theme": "UN8OUND (8 Years of Journey / The Recording Continues)",
+      "timeline": {
+        "open_gate": "14:00 WIB"
+      },
+      "performers": {
+        "main_act": [
+          "NEXTANATIVE"
+        ],
+        "featured_songs": [
+          "Prologue: Enigma",
+          "Takkan Pernah",
+          "Sudah Saatnya",
+          "Burn It Down",
+          "Langit dan Bumi",
+          "Untuk Kita"
+        ]
+      },
+      "events": [
+        "NEXTANATIVE Eight Year Anniversary Concert: UN8OUND"
+      ]
     }
   },
   {
@@ -344,6 +474,97 @@
           "#AflahaLiveArchitects",
           "#SaccaProduction",
           "#jakartatoysfair"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270130",
+    "Start Time": "",
+    "End Date": "20270131",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "The Weekend Idol Fest (TWIF) 2027",
+    "Location": "WTC Mangga Dua, Jakarta Utara",
+    "Comment": "Insert to J-Event List : 20261213 20:27:06\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "the_weekend_idol_fest_twif_2027_wtc_mangga_dua_jakarta",
+    "location_address": "Jl. Mangga Dua Raya No.8, Ancol, Kec. Pademangan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14430",
+    "location_city": "Jakarta Utara",
+    "location_coordinate": "-6.134009468516035, 106.83084912366922",
+    "location_gmaps": "https://maps.app.goo.gl/iC9Tx1NTUsX5NpgA9",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/Dgu4qlQEnKp/",
+      "https://www.instagram.com/p/Df7r08Ikp1X/",
+      "https://bit.ly/earlybirdTWIF2027"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - Idol / Dance Cover"
+      ],
+      "organizer": [
+        "Casual Culture Creative (@casualculture.creative)",
+        "Here Us Music (@hereusmusic)"
+      ],
+      "venue_partner": "WTC Mangga Dua",
+      "ticket_info": {
+        "platform": "Celeparty (bit.ly/earlybirdTWIF2027)",
+        "early_bird": {
+          "1_day_pass": "Rp 35.000",
+          "2_day_pass": "Rp 50.000"
+        },
+        "presale": {
+          "1_day_pass": "Rp 40.000",
+          "2_day_pass": "Rp 70.000",
+          "notes": "Limited quantities"
+        },
+        "regular": "TBA"
+      },
+      "performers": {
+        "phase_1_lineup": [
+          "AKENOHOSHI",
+          "AKIRAMENA",
+          "AURORA DREAM",
+          "CRESCENDO",
+          "DELUNA",
+          "GOCHIKARA",
+          "HIRA DAZZLE",
+          "LABELLE",
+          "MAGIC KOI",
+          "MIKAZUKI MUSES",
+          "NEXTANATIVE",
+          "SORA HIKARI",
+          "STELLAR LUNA",
+          "STELLARIA",
+          "TOMOSHIBI",
+          "YUME MIRAGE",
+          "YUME PALETTE"
+        ],
+        "notes": "Lineup fase berikutnya masih akan diumumkan (and many more to be announced)."
+      },
+      "events": [
+        "Chika Idol Festival & Live Performance"
+      ],
+      "social_media": {
+        "instagram": [
+          "@casualculture.creative",
+          "@hereusmusic"
+        ],
+        "hashtags": [
+          "#TheWeekendIdolFest",
+          "#TWIF2027",
+          "#ChikaIdol",
+          "#IdolFest",
+          "#EventJejepangan"
         ]
       }
     }
