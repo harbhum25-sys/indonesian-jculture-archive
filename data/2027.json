@@ -236,6 +236,68 @@
     }
   },
   {
+    "Start Date": "20270117",
+    "Start Time": "13:00",
+    "End Date": "20270117",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Tahu Isi Project (Touhou Project Indonesia) Community Gathering at WCC",
+    "Location": "Maitri Cafe & Social Hub, Malang",
+    "Comment": "Insert to J-Event List : 20261218 17:35:17\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "tahu_isi_project_community_gathering_wcc_2027_maitri_cafe_malang",
+    "location_address": "Jl. Simpang Balapan No.7, Oro-oro Dowo, Kec. Klojen, Kota Malang, Jawa Timur 65113",
+    "location_city": "Malang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.966135957482218, 112.62534113522267",
+    "location_gmaps": "https://maps.app.goo.gl/CUCFS92RS8JhteE59",
+    "links": [
+      "https://www.instagram.com/p/DhC6wHIRH7f/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "description": "Community Gathering Tahu Isi Project (Touhou Project Indonesia) Cabang Jawa Timur yang merupakan bagian dari acara Wibufest Cosplay Competition (WCC) di Maitri Cafe & Social Hub, Malang.",
+      "category": [
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Tahu Isi Project (Touhou Project Indonesia) Cabang Jatim"
+      ],
+      "venue_partner": "Maitri Cafe & Social Hub",
+      "parent_event": "Wibufest Cosplay Competition (WCC)",
+      "timeline": {
+        "start_time": "13:00 WIB - selesai"
+      },
+      "events": [
+        "Community Gathering Touhou Project Indonesia",
+        "Showcase Merchandise Touhou"
+      ],
+      "social_media": {
+        "facebook": [
+          "Tahu Isi Project"
+        ],
+        "instagram": [
+          "Tahu Isi Project"
+        ],
+        "discord": [
+          "Tahu Isi Project"
+        ],
+        "hashtags": [
+          "#wcc",
+          "#touhou",
+          "#gathering",
+          "#malang"
+        ]
+      }
+    }
+  },
+  {
     "Start Date": "20270123",
     "Start Time": "14:00",
     "End Date": "20270123",
@@ -760,6 +822,84 @@
           "#AreaCreator8",
           "#Surabaya",
           "#EventCreator"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270206",
+    "Start Time": "",
+    "End Date": "20270207",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Hitsuji Matsuri 2027",
+    "Location": "ITC Depok, Depok",
+    "Comment": "Insert to J-Event List : 20261218 17:35:17\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "hitsuji_matsuri_2027_itc_depok",
+    "location_address": "Jl. Margonda, Depok, Kec. Pancoran Mas, Kota Depok, Jawa Barat 16431",
+    "location_city": "Depok",
+    "location_coordinate": "-6.392704524156228, 106.823214511036",
+    "location_gmaps": "https://maps.app.goo.gl/6NpjB8udg53kpPWB7",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DhEd8aSD5s3/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Musik - DJ / Anisong",
+        "Musik - Idol / Dance Cover",
+        "Cosplay - Competition / Coswalk",
+        "Bazaar / Market"
+      ],
+      "organizer": [
+        "FAMS Organizer (@fams.eventorganizer)"
+      ],
+      "venue_partner": "ITC Depok",
+      "ticket_info": {
+        "htm": "TBA"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition"
+          }
+        ]
+      },
+      "events": [
+        "DJ Performance",
+        "Cosplay Showcase",
+        "Coswalk Competition",
+        "Idol Performance",
+        "Bazar Food & Beverage",
+        "Bazar Merchandise"
+      ],
+      "contact": {
+        "whatsapp": [
+          "0889-0501-4181"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@fams.eventorganizer"
+        ],
+        "threads": [
+          "@fams.eventorganizer"
+        ],
+        "hashtags": [
+          "#HitsujiMatsuri2027",
+          "#FAMSOrganizer",
+          "#EventDepok",
+          "#CosplayIndonesia",
+          "#FestivalJepang"
         ]
       }
     }

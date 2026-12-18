@@ -62964,7 +62964,7 @@
     "Location": "SMAN 6 Garut, Garut",
     "Comment": "Insert to J-Event List : 20261215 17:21:17\n",
     "Online/Offline": "Offline",
-    "status": "Ongoing",
+    "status": "Finished",
     "attended": "No",
     "_id": "bunkasai_x_2026_fushigi_na_mori_no_matsuri_sman_6_garut",
     "location_address": "Jl. Guntur Melati No. 12, Kel. Haurpanggung, Kec. Tarogong Kidul, Kabupaten Garut, Jawa Barat 44151",
@@ -63052,7 +63052,7 @@
     "Location": "CGV 23 Paskal Shopping Center",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "japanese_film_festival_2026_bdg",
     "location_address": "23 Paskal Shopping Center, Jl. Pasir Kaliki, Kb. Jeruk, Kec. Andir, Kota Bandung, Jawa Barat 40182",
@@ -63094,7 +63094,7 @@
     "Location": "CGV Social Market",
     "Comment": "Insert to J-Event List : 20261001 11:11:07\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "japanese_film_festival_2026_palembang",
     "location_address": "Social Market Citywalk, Jl. Veteran No.999 Lt. 2, 9 Ilir, Kec. Ilir Tim. II, Kota Palembang, Sumatera Selatan 30113",
@@ -63136,7 +63136,7 @@
     "Location": "Kantin Taman Ismail Marzuki, Cikini, Jakarta Pusat",
     "Comment": "Insert to J-Event List : 20261217 16:59:58\n",
     "Online/Offline": "Offline",
-    "status": "Scheduled",
+    "status": "Ongoing",
     "attended": "No",
     "_id": "blue_hour_vol_3_2026_kantin_taman_ismail_marzuki_jakarta",
     "location_address": "Selasar Ali Sadikin 3, Taman Ismail Marzuki Jl. Cikini Raya No.73, RT.8/RW.2, Cikini, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10330",
@@ -64594,6 +64594,55 @@
     }
   },
   {
+    "Start Date": "20261225",
+    "Start Time": "14:00",
+    "End Date": "20261225",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Cosplay Parade - Pesta Rakjat Tempo Doeloe 2026",
+    "Location": "Museum Brawijaya, Malang",
+    "Comment": "Insert to J-Event List : 20261218 17:35:17\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "cosplay_parade_pesta_rakjat_tempo_doeloe_2026_museum_brawijaya_malang",
+    "location_address": "Jl. Besar Ijen No.25A, Gading Kasri, Kec. Klojen, Kota Malang, Jawa Timur 65115",
+    "location_city": "Malang",
+    "location_country": "Indonesia",
+    "location_coordinate": "-7.97212869703869, 112.62120772641548",
+    "location_gmaps": "https://maps.app.goo.gl/medFfvwseV1YZtgHA",
+    "links": [
+      "https://www.instagram.com/p/DhDUz-gtFTP/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "description": "Cosplay Parade yang merupakan bagian dari rangkaian acara Pesta Rakjat Tempo Doeloe 2026 (24 - 31 Desember 2026) di Museum Brawijaya, Malang.",
+      "category": [
+        "Cosplay - Competition / Coswalk",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "Kreasindo Business Solution"
+      ],
+      "venue_partner": "Museum Brawijaya",
+      "parent_event": "Pesta Rakjat Tempo Doeloe 2026",
+      "timeline": {
+        "open_gate": "14:00 WIB",
+        "start_time": "16:30 WIB - selesai"
+      },
+      "ticket_info": {
+        "htm": "Gratis (Free)"
+      },
+      "events": [
+        "Cosplay Parade"
+      ]
+    }
+  },
+  {
     "Start Date": "20261226",
     "Start Time": "",
     "End Date": "20261227",
@@ -64920,6 +64969,107 @@
         "instagram": [
           "@rafcreative",
           "@revo_mall"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20261231",
+    "Start Time": "18:00",
+    "End Date": "20261231",
+    "End Time": "21:00",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Anime Kazoku Festive: New Year's Eve 2027",
+    "Location": "Beringin Meeting Room, Lantai 1, BW Express Jakarta",
+    "Comment": "Insert to J-Event List : 20261218 17:35:17\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "anime_kazoku_festive_nye_2027_bw_express_jakarta",
+    "location_address": "Jl. H. Hasbi No.1, RT.8/RW.3, Kp. Bali, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10250",
+    "location_city": "Jakarta",
+    "location_country": "Indonesia",
+    "location_coordinate": "-6.182872158283527, 106.81419595396135",
+    "location_gmaps": "",
+    "links": [
+      "https://www.instagram.com/p/DhDf9LFB_6x/",
+      "https://anievo.id/events?e=OARBzzVG"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "category": [
+        "Festival / Matsuri",
+        "Cosplay - Competition / Coswalk",
+        "Musik - DJ / Anisong",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "AniEvo ID Community",
+        "BW Express Jakarta"
+      ],
+      "venue_partner": "Beringin Meeting Room, Lantai 1, BW Express Jakarta",
+      "theme": "New Year's Eve 2027",
+      "ticket_info": {
+        "regular": "Rp 199.000",
+        "community_and_cosplayer_anievo": "Rp 159.000",
+        "quota": "200 orang",
+        "platform": "WhatsApp Hotel (0811 8888 0730), Tokowibu, anievo.id/events?e=OARBzzVG"
+      },
+      "performers": {
+        "dj_and_anisong": [
+          "DJ Anikuma"
+        ],
+        "guest_cosplayers": [
+          "@miyuki.yoruna",
+          "@xi.ons"
+        ]
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Contest (Best Costume)",
+            "format": "Peserta difoto, diunggah ke anirank.id untuk voting publik. Pemenang diumumkan 7 Januari 2027."
+          }
+        ]
+      },
+      "events": [
+        "Japanese Buffet Dinner",
+        "Coswalk Contest (Best Costume)",
+        "Games & Blind Date",
+        "Karaoke",
+        "DJ Anikuma (Anime Music)",
+        "Doorprize"
+      ],
+      "contact": {
+        "whatsapp": [
+          "0811 8888 0730 (Reservasi Hotel)",
+          "0878 5633 2905 (PIC Billy)"
+        ],
+        "phone": [
+          "021 2359 0888"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@miyuki.yoruna",
+          "@xi.ons"
+        ],
+        "website": [
+          "https://anievo.id/events?e=OARBzzVG",
+          "https://anirank.id"
+        ],
+        "hashtags": [
+          "#AniEvoID",
+          "#AnimeKazokuFestive",
+          "#NYE2027",
+          "#Cosplay",
+          "#CosplayIndonesia",
+          "#AnimeIndonesia",
+          "#BWExpressJakarta"
         ]
       }
     }
