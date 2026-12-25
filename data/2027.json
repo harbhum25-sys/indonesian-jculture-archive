@@ -2,6 +2,85 @@
   {
     "Start Date": "20270102",
     "Start Time": "",
+    "End Date": "20270103",
+    "End Time": "",
+    "Reminder On/Off": "No",
+    "Reminder Date": "",
+    "Reminder Time": "",
+    "Importance": "",
+    "Subject": "Cosplay Attack",
+    "Location": "Main Atrium GF, Mall Bassura, Jakarta Timur",
+    "Comment": "Insert to J-Event List : 20261225 17:14:07\n",
+    "Online/Offline": "Offline",
+    "status": "Scheduled",
+    "attended": "No",
+    "_id": "cosplay_attack_2027_mall_bassura_jakarta",
+    "location_address": "Cipinang Besar Sel., Kecamatan Jatinegara, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13410",
+    "location_city": "Jakarta Timur",
+    "location_coordinate": "-6.223361616824525, 106.88094583840649",
+    "location_gmaps": "https://goo.gl/maps/GUeYpkrExKGBaamZ7",
+    "location_country": "Indonesia",
+    "links": [
+      "https://www.instagram.com/p/DhUiC6nufgF/"
+    ],
+    "date_precision": "day",
+    "source_status": "archived",
+    "Content": {
+      "description": "Two days multiverse of cosplay (anime, super heroes, comic & movie char).",
+      "category": [
+        "Cosplay - Competition / Coswalk",
+        "Musik - Idol / Dance Cover",
+        "Bazaar / Market",
+        "Seminar / Talkshow",
+        "Gathering / Komunitas"
+      ],
+      "organizer": [
+        "RAF Creative (@rafcreative)"
+      ],
+      "venue_partner": "Mall Bassura (Main Atrium GF) (@mallbassura)",
+      "theme": "Two Days Multiverse of Cosplay (Anime - Super Heroes - Comic & Movie Char)",
+      "ticket_info": {
+        "htm": "Gratis (Gratis masuk & terbuka untuk umum)"
+      },
+      "competition": {
+        "categories": [
+          {
+            "name": "Coswalk Competition"
+          }
+        ]
+      },
+      "events": [
+        "Cosplay Parade",
+        "Coswalk Competition",
+        "Idol Performance",
+        "Pop Up Market / Bazaar",
+        "Random Play Dance",
+        "Talk Show"
+      ],
+      "sponsors_and_partners": {
+        "powered_by": [
+          "Mall Bassura (@mallbassura)"
+        ]
+      },
+      "contact": {
+        "whatsapp": [
+          "0858-9181-6962"
+        ],
+        "email": [
+          "RAFCREATIVEPRO@GMAIL.COM"
+        ]
+      },
+      "social_media": {
+        "instagram": [
+          "@rafcreative",
+          "@mallbassura"
+        ]
+      }
+    }
+  },
+  {
+    "Start Date": "20270102",
+    "Start Time": "",
     "End Date": "20270102",
     "End Time": "",
     "Reminder On/Off": "No",
